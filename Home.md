@@ -26,7 +26,7 @@ Plot: Long time ago, started the story of the east. There, the culture of the na
 
 **Q&A:** Alexandrum 
 * GitHub:
-
+## **Team Photo**
 ## Index
 * [General analysis](https://github.com/AlexandruC5/Project-1/wiki/General-Analysis)
 * [Design](https://github.com/AlexandruC5/Project-1/wiki/Design)
@@ -34,3 +34,4 @@ Plot: Long time ago, started the story of the east. There, the culture of the na
 * [Audio](https://github.com/AlexandruC5/Project-1/wiki/Audio)
 * [Art](https://github.com/AlexandruC5/Project-1/wiki/Art)
 
+## **References**
