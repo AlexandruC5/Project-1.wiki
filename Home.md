@@ -31,8 +31,8 @@ Plot: Long time ago, started the story of the east. There, the culture of the na
 
 ## Index
 * [General analysis](https://github.com/AlexandruC5/Project-1/wiki/General-Analysis)
-* [Design]
-* [UI]
-* [Audio]
-* [Art]
+* [Design] (https://github.com/AlexandruC5/Project-1/wiki/Design)
+* [UI] (https://github.com/AlexandruC5/Project-1/wiki/UI)
+* [Audio] (https://github.com/AlexandruC5/Project-1/wiki/Audio)
+* [Art] (https://github.com/AlexandruC5/Project-1/wiki/Art)
 
