@@ -6,7 +6,7 @@
 
 
 
-# **Game Title**
+# **Game Title**  
 ![Tengai](https://github.com/CarlosUPC/P1-Game/blob/master/docs/tengai.png)        
 >*Tengai Logo*  
 
