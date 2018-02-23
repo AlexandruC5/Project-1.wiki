@@ -16,7 +16,7 @@ Plot: Long time ago, started the story of the east. There, the culture of the na
 ## **Members**
 
  **Management:** Carlos Peña
-* GitHub:
+* GitHub:  [CarlosUPC](https://github.com/CarlosUPC)
 
 **Art/Design:** Gerard Berenguer
 * GitHub:
