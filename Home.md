@@ -41,3 +41,5 @@ Tengai was praised from his unique graphical style and detail and compared the g
 * [Art](https://github.com/AlexandruC5/Project-1/wiki/Art)
 
 ## **References**
+ https://en.wikipedia.org/wiki/Sengoku_Blade   
+https://www.arcade-museum.com/game_detail.php?game_id=10070
