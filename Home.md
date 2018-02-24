@@ -24,7 +24,7 @@ Plot: Long time ago, started the story of the east. There, the culture of the na
 **Code:** Gerard Clotet
 * GitHub:
 
-**Q&A:** Alexandrum 
+**Q&A:** Alexandru Cercel
 * GitHub:
 ## **Team Photo**
 ## Index
