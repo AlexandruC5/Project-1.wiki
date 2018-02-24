@@ -28,7 +28,7 @@ Tengai was praised from his unique graphical style and detail and compared the g
 * GitHub:
 
 **Code:** Gerard Clotet
-* GitHub:[GerardClotet](https://github.com/GerardClotet)
+* GitHub: [GerardClotet](https://github.com/GerardClotet)
 
 **Q&A:** Alexandru Cercel
 * GitHub:
