@@ -8,7 +8,7 @@
 
 ## **Game Description**
 
-Sengoku Blade, also popularity known as Tengai, is an horizontal-scrolling shoot'em up game produced by Psikyo and originally released in Japanese arcades in 1996 as a sequel to Sengoku Ace (1993). Psikyo made another machines during the time period Tengai was produced include Sengoku Ace Episode 2, Hot Gimmick, Sol Divide, Zero Gunner, Strikers 1945 II, Strikers 1945, Battle K-Road, Gunbird, and Sengoku Ace. 
+Sengoku Blade, also popularly known as Tengai, is an horizontal-scrolling shoot'em up game produced by Psikyo and originally released in Japanese arcades in 1996 as a sequel to Sengoku Ace (1993). Psikyo made another machines during the time period Tengai was produced include Sengoku Ace Episode 2, Hot Gimmick, Sol Divide, Zero Gunner, Strikers 1945 II, Strikers 1945, Battle K-Road, Gunbird, and Sengoku Ace. 
 
 Later, a home console version was also released for the Sega Saturn on November 22 of that same year. Tengai also was ported together with Sengoku Ace as a collection edition to playStation in 2004 and released for Android and IOS mobiles devices ten years later. As a curiosity, Tengai also had manga adaptation which was published on August 4, 1996.
 
