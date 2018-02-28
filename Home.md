@@ -31,7 +31,7 @@ Tengai was praised from his unique graphical style and detail and compared the g
 * GitHub: [GerardClotet](https://github.com/GerardClotet)
 
 **Q&A:** Alexandru Cercel
-* GitHub:
+* GitHub: [AlexandruC5](https://github.com/AlexandruC5)
 ## **Team Photo**
 ![Team](https://github.com/CarlosUPC/P1-Game/blob/master/docs/IMG-20180226-WA0000.jpg)
 ## Index
