@@ -6,4 +6,6 @@
 **Market Positioning:** The games was released for arcade Machines, so it was positioned as a 
 challenging game that could make a lot of people leave all their coins into the machine. 
 
+**History of the Game** The Game was released in 1996 as a sequel, It is set in a fanstasy version of the Sengoku Ace.
+
 
