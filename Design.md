@@ -36,3 +36,31 @@ There are two types of routes that the user can choose once he reachs the final 
 ![](http://www.vgmuseum.com/end/arcade/c/tengmiko-toproute1.png) ![](http://www.vgmuseum.com/end/arcade/c/tengmiko-toproute2.png) ![](http://www.vgmuseum.com/end/arcade/c/tengmiko-toproute3.png)
 ![](http://www.vgmuseum.com/end/arcade/c/tengmiko-toproute4.png) ![](http://www.vgmuseum.com/end/arcade/c/tengmiko-toproute5.png) ![](http://www.vgmuseum.com/end/arcade/c/tengmiko-toproute6.png)
 ![](http://www.vgmuseum.com/end/arcade/c/tengmiko-toproute7.png) ![](http://www.vgmuseum.com/end/arcade/c/tengmiko-toproute9.png) ![](http://www.vgmuseum.com/end/arcade/c/tengmiko-toproute10.png)
+
+**Ending 2**
+
+![](http://www.vgmuseum.com/end/arcade/c/tengmiko-bottomroute1.png) 
+![](http://www.vgmuseum.com/end/arcade/c/tengmiko-bottomroute2.png) 
+![](http://www.vgmuseum.com/end/arcade/c/tengmiko-bottomroute3.png)
+![](http://www.vgmuseum.com/end/arcade/c/tengmiko-bottomroute4.png)
+![](http://www.vgmuseum.com/end/arcade/c/tengmiko-bottomroute5.png)
+![](http://www.vgmuseum.com/end/arcade/c/tengmiko-bottomroute6.png)
+![](http://www.vgmuseum.com/end/arcade/c/tengmiko-bottomroute7.png)
+![](http://www.vgmuseum.com/end/arcade/c/tengmiko-bottomroute8.png)
+
+### Tengai's endings
+
+**Ending 1**
+
+![](http://www.vgmuseum.com/end/arcade/c/tengtengai-toproute1.png)
+![](http://www.vgmuseum.com/end/arcade/c/tengtengai-toproute2.png)
+![](http://www.vgmuseum.com/end/arcade/c/tengtengai-toproute3.png)
+![](http://www.vgmuseum.com/end/arcade/c/tengtengai-toproute4.png)
+![](http://www.vgmuseum.com/end/arcade/c/tengtengai-toproute5.png)
+
+**Ending 2**
+
+![](http://www.vgmuseum.com/end/arcade/c/tengtengai-bottomroute1.png)
+![](http://www.vgmuseum.com/end/arcade/c/tengtengai-bottomroute2.png)
+![](http://www.vgmuseum.com/end/arcade/c/tengtengai-bottomroute3.png)
+![](http://www.vgmuseum.com/end/arcade/c/tengtengai-bottomroute4.png)
