@@ -1,6 +1,8 @@
 ## Narrative Structure
 
-# Characters
+### Characters
+
+Sengoku Blade boasts a roster of colorful characters. Things are a bit different this time, though. Instead of the cast of characters piloting various planes, here they instead fly about the screen all by themselves and call upon familiars to enhance their attacks. From Sengoku Ace, we can enjoy again with characters like Miko, Tengai and Ayin and meet new ones like Shoi, Junis and Katana.
 
 | Character  | Name | Description |
 | --- | ---| --- |
@@ -11,7 +13,10 @@
 | ![](http://www.hardcoregaming101.net/wp-content/uploads/2017/12/sengokublade-char-hagane.png) | Hagane / Katana | a samurai robot attempting recover its human body. Katana is really a swordswoman called Hagane and during his ending with Junis, she reveals her first name: Kirie. |
 | ![](http://www.hardcoregaming101.net/wp-content/uploads/2017/12/sengokublade-char-ayin.png) | Ayin / Kain |  a one-eyed archer samurai from the previous game, now as a secret character, who is looking for his sister Asuka again.
 
-# Special Characters 
+### Special Characters 
+
+At this time, Sengoku Blade contains several characters which come from another Psyko game like Gunbird. This characters are Marion and Ash.
+
 
 |  Special Character  | Name | Description |
 | --- | ---| --- |
