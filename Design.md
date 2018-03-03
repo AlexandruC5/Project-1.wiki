@@ -169,18 +169,21 @@ There are two types of routes that the user can choose once he reachs the final 
 ### Team endings
 
 **Miko-Ayin**
-![]()
-![]()
-![]()
-![]()
-![]()
-![]()
-![]()
-![]()
-![]()
-![]()
-![]()
+
+![](http://www.vgmuseum.com/end/arcade/c/tengmiko-ayin1.png)
+![](http://www.vgmuseum.com/end/arcade/c/tengmiko-ayin2.png)
+![](http://www.vgmuseum.com/end/arcade/c/tengmiko-ayin3.png)
+![](http://www.vgmuseum.com/end/arcade/c/tengmiko-ayin4.png)
+![](http://www.vgmuseum.com/end/arcade/c/tengmiko-ayin5.png)
+![](http://www.vgmuseum.com/end/arcade/c/tengmiko-ayin6.png)
+![](http://www.vgmuseum.com/end/arcade/c/tengmiko-ayin7.png)
+![](http://www.vgmuseum.com/end/arcade/c/tengmiko-ayin8.png)
+![](http://www.vgmuseum.com/end/arcade/c/tengmiko-ayin9.png)
+![](http://www.vgmuseum.com/end/arcade/c/tengmiko-ayin10.png)
+![](http://www.vgmuseum.com/end/arcade/c/tengmiko-ayin11.png)
+
 **Miko-Katana**
+![]()
 **Miko-Tengai**
 
 **Katana-Ayin**
