@@ -238,6 +238,28 @@ There are two types of routes that the user can choose once he reachs the final 
 ![](http://www.vgmuseum.com/end/arcade/c/tengkatana-junis17.png)
 
 **Katana-Sho**
+
+![](http://www.vgmuseum.com/end/arcade/c/tengkatana-sho1.png)
+![](http://www.vgmuseum.com/end/arcade/c/tengkatana-sho2.png)
+![](http://www.vgmuseum.com/end/arcade/c/tengkatana-sho3.png)
+![](http://www.vgmuseum.com/end/arcade/c/tengkatana-sho4.png)
+![](http://www.vgmuseum.com/end/arcade/c/tengkatana-sho5.png)
+![](http://www.vgmuseum.com/end/arcade/c/tengkatana-sho6.png)
+![](http://www.vgmuseum.com/end/arcade/c/tengkatana-sho7.png)
+![](http://www.vgmuseum.com/end/arcade/c/tengkatana-sho8.png)
+![](http://www.vgmuseum.com/end/arcade/c/tengkatana-sho9.png)
+![](http://www.vgmuseum.com/end/arcade/c/tengkatana-sho10.png)
+![](http://www.vgmuseum.com/end/arcade/c/tengkatana-sho11.png)
+![](http://www.vgmuseum.com/end/arcade/c/tengkatana-sho12.png)
+![](http://www.vgmuseum.com/end/arcade/c/tengkatana-sho13.png)
+
+**Tengai-Katana**
+
+![]()
+![]()
+![]()
+![]()
+![]()
 ![]()
 ![]()
 ![]()
@@ -248,15 +270,8 @@ There are two types of routes that the user can choose once he reachs the final 
 ![]()
 ![]()
 
-**Tengai-Katana**
-![]()
-![]()
-![]()
-![]()
-![]()
-![]()
-![]()
 **Tengai-Sho**
+
 **Tengai-Junis**
 
 **Junis-Ayin**
