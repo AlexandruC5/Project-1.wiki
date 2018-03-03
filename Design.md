@@ -64,3 +64,28 @@ There are two types of routes that the user can choose once he reachs the final 
 ![](http://www.vgmuseum.com/end/arcade/c/tengtengai-bottomroute2.png)
 ![](http://www.vgmuseum.com/end/arcade/c/tengtengai-bottomroute3.png)
 ![](http://www.vgmuseum.com/end/arcade/c/tengtengai-bottomroute4.png)
+
+### Junis' endings
+
+**Ending 1**
+
+![](http://www.vgmuseum.com/end/arcade/c/tengjunis-toproute1.png)
+![](http://www.vgmuseum.com/end/arcade/c/tengjunis-toproute2.png)
+![](http://www.vgmuseum.com/end/arcade/c/tengjunis-toproute3.png)
+![](http://www.vgmuseum.com/end/arcade/c/tengjunis-toproute4.png)
+![](http://www.vgmuseum.com/end/arcade/c/tengjunis-toproute5.png)
+![](http://www.vgmuseum.com/end/arcade/c/tengjunis-toproute6.png)
+![](http://www.vgmuseum.com/end/arcade/c/tengjunis-toproute7.png)
+![](http://www.vgmuseum.com/end/arcade/c/tengjunis-toproute8.png)
+![](http://www.vgmuseum.com/end/arcade/c/tengjunis-toproute9.png)
+
+**Ending 2**
+
+![](http://www.vgmuseum.com/end/arcade/c/tengjunis-bottomroute3.png)
+![](http://www.vgmuseum.com/end/arcade/c/tengjunis-bottomroute4.png)
+![](http://www.vgmuseum.com/end/arcade/c/tengjunis-bottomroute5.png)
+![](http://www.vgmuseum.com/end/arcade/c/tengjunis-bottomroute6.png)
+![](http://www.vgmuseum.com/end/arcade/c/tengjunis-bottomroute7.png)
+![](http://www.vgmuseum.com/end/arcade/c/tengjunis-bottomroute8.png)
+![](http://www.vgmuseum.com/end/arcade/c/tengjunis-bottomroute9.png)
+![](http://www.vgmuseum.com/end/arcade/c/tengjunis-bottomroute10.png)
