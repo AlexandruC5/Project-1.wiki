@@ -255,27 +255,63 @@ There are two types of routes that the user can choose once he reachs the final 
 
 **Tengai-Katana**
 
-![]()
-![]()
-![]()
-![]()
-![]()
-![]()
-![]()
-![]()
-![]()
-![]()
-![]()
-![]()
-![]()
-![]()
+![](http://www.vgmuseum.com/end/arcade/c/tengtengai-katana1.png)
+![](http://www.vgmuseum.com/end/arcade/c/tengtengai-katana2.png)
+![](http://www.vgmuseum.com/end/arcade/c/tengtengai-katana3.png)
+![](http://www.vgmuseum.com/end/arcade/c/tengtengai-katana4.png)
+![](http://www.vgmuseum.com/end/arcade/c/tengtengai-katana5.png)
+![](http://www.vgmuseum.com/end/arcade/c/tengtengai-katana6.png)
+![](http://www.vgmuseum.com/end/arcade/c/tengtengai-katana7.png)
+![](http://www.vgmuseum.com/end/arcade/c/tengtengai-katana8.png)
+![](http://www.vgmuseum.com/end/arcade/c/tengtengai-katana9.png)
+![](http://www.vgmuseum.com/end/arcade/c/tengtengai-katana10.png)
+![](http://www.vgmuseum.com/end/arcade/c/tengtengai-katana11.png)
 
 **Tengai-Sho**
 
+![](http://www.vgmuseum.com/end/arcade/c/tengtengai-sho1.png)
+![](http://www.vgmuseum.com/end/arcade/c/tengtengai-sho2.png)
+![](http://www.vgmuseum.com/end/arcade/c/tengtengai-sho3.png)
+![](http://www.vgmuseum.com/end/arcade/c/tengtengai-sho4.png)
+![](http://www.vgmuseum.com/end/arcade/c/tengtengai-sho5.png)
+![](http://www.vgmuseum.com/end/arcade/c/tengtengai-sho6.png)
+![](http://www.vgmuseum.com/end/arcade/c/tengtengai-sho7.png)
+
 **Tengai-Junis**
 
+![](http://www.vgmuseum.com/end/arcade/c/tengtengai-junis1.png)
+![](http://www.vgmuseum.com/end/arcade/c/tengtengai-junis2.png)
+![](http://www.vgmuseum.com/end/arcade/c/tengtengai-junis3.png)
+![](http://www.vgmuseum.com/end/arcade/c/tengtengai-junis4.png)
+![](http://www.vgmuseum.com/end/arcade/c/tengtengai-junis5.png)
+![](http://www.vgmuseum.com/end/arcade/c/tengtengai-junis6.png)
+![](http://www.vgmuseum.com/end/arcade/c/tengtengai-junis7.png)
+![](http://www.vgmuseum.com/end/arcade/c/tengtengai-junis8.png)
+![](http://www.vgmuseum.com/end/arcade/c/tengtengai-junis9.png)
+
 **Junis-Ayin**
+
+![](http://www.vgmuseum.com/end/arcade/c/tengjunis-ayin1.png)
+![](http://www.vgmuseum.com/end/arcade/c/tengjunis-ayin2.png)
+![](http://www.vgmuseum.com/end/arcade/c/tengjunis-ayin3.png)
+![](http://www.vgmuseum.com/end/arcade/c/tengjunis-ayin4.png)
+![](http://www.vgmuseum.com/end/arcade/c/tengjunis-ayin5.png)
+![](http://www.vgmuseum.com/end/arcade/c/tengjunis-ayin6.png)
+![](http://www.vgmuseum.com/end/arcade/c/tengjunis-ayin7.png)
+![](http://www.vgmuseum.com/end/arcade/c/tengjunis-ayin8.png)
+![](http://www.vgmuseum.com/end/arcade/c/tengjunis-ayin9.png)
+
 **Junis-Miko**
+
+![](http://www.vgmuseum.com/end/arcade/c/tengmiko-junis1.png)
+![](http://www.vgmuseum.com/end/arcade/c/tengmiko-junis2.png)
+![](http://www.vgmuseum.com/end/arcade/c/tengmiko-junis3.png)
+![](http://www.vgmuseum.com/end/arcade/c/tengmiko-junis4.png)
+![](http://www.vgmuseum.com/end/arcade/c/tengmiko-junis5.png)
+![](http://www.vgmuseum.com/end/arcade/c/tengmiko-junis6.png)
+![]()
+![]()
+![]()
 
 **Sho-Miko**
 **Sho-Junis**
