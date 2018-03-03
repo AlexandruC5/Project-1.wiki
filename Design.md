@@ -111,3 +111,51 @@ There are two types of routes that the user can choose once he reachs the final 
 ![](http://www.vgmuseum.com/end/arcade/c/tengkatana-bottom4.png)
 ![](http://www.vgmuseum.com/end/arcade/c/tengkatana-bottom5.png)
 ![](http://www.vgmuseum.com/end/arcade/c/tengkatana-bottom6.png)
+
+### Sho's endings
+
+**Ending 1**
+
+![](http://www.vgmuseum.com/end/arcade/c/tengsho-toproute1.png)
+![](http://www.vgmuseum.com/end/arcade/c/tengsho-toproute2.png)
+![](http://www.vgmuseum.com/end/arcade/c/tengsho-toproute3.png)
+![](http://www.vgmuseum.com/end/arcade/c/tengsho-toproute4.png)
+![](http://www.vgmuseum.com/end/arcade/c/tengsho-toproute5.png)
+![](http://www.vgmuseum.com/end/arcade/c/tengsho-toproute6.png)
+![](http://www.vgmuseum.com/end/arcade/c/tengsho-toproute7.png)
+![](http://www.vgmuseum.com/end/arcade/c/tengsho-toproute7.png)
+![](http://www.vgmuseum.com/end/arcade/c/tengsho-toproute8.png)
+![](http://www.vgmuseum.com/end/arcade/c/tengsho-toproute9.png)
+
+**Ending 2**
+
+![](http://www.vgmuseum.com/end/arcade/c/tengsho-bottomroute1.png)
+![](http://www.vgmuseum.com/end/arcade/c/tengsho-bottomroute2.png)
+![](http://www.vgmuseum.com/end/arcade/c/tengsho-bottomroute3.png)
+![](http://www.vgmuseum.com/end/arcade/c/tengsho-bottomroute4.png)
+
+
+## Ayin's Endings
+
+**Ending 1**
+
+![](http://www.vgmuseum.com/end/arcade/c/tengayin-toproute1.png)
+![](http://www.vgmuseum.com/end/arcade/c/tengayin-toproute2.png)
+![](http://www.vgmuseum.com/end/arcade/c/tengayin-toproute3.png)
+![](http://www.vgmuseum.com/end/arcade/c/tengayin-toproute4.png)
+![](http://www.vgmuseum.com/end/arcade/c/tengayin-toproute5.png)
+![](http://www.vgmuseum.com/end/arcade/c/tengayin-toproute6.png)
+![](http://www.vgmuseum.com/end/arcade/c/tengayin-toproute7.png)
+![](http://www.vgmuseum.com/end/arcade/c/tengayin-toproute8.png)
+![](http://www.vgmuseum.com/end/arcade/c/tengayin-toproute9.png)
+
+
+**Ending 2**
+
+![](http://www.vgmuseum.com/end/arcade/c/tengayin-bottomroute1.png)
+![](http://www.vgmuseum.com/end/arcade/c/tengayin-bottomroute2.png)
+![](http://www.vgmuseum.com/end/arcade/c/tengayin-bottomroute3.png)
+![](http://www.vgmuseum.com/end/arcade/c/tengayin-bottomroute4.png)
+![](http://www.vgmuseum.com/end/arcade/c/tengayin-bottomroute5.png)
+![](http://www.vgmuseum.com/end/arcade/c/tengayin-bottomroute6.png)
+![](http://www.vgmuseum.com/end/arcade/c/tengayin-bottomroute7.png)
