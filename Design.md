@@ -18,7 +18,7 @@ Sengoku Blade boasts a roster of colorful characters. Things are a bit different
 At this time, Sengoku Blade contains several characters which come from another Psyko game like Gunbird. This characters are Marion and Ash.
 
 
-|  Special Character  | Name | Description |
+|   Character  | Name | Description |
 | --- | ---| --- |
 | ![](https://vignette.wikia.nocookie.net/psikyo/images/6/67/GunbirdMarion.png/revision/latest/scale-to-width-down/185?cb=20160528015047) | Marion | a 13 years old witch from England. She flies on a boomstick and is always together with his magic bunny who talks a lot with her called Pomme-Pomme, that frequently suffers mistreats and abuses verbally and physically. Marion is an important character from Gunbird but appears as a playable character in Sengoku blade. To unlock Marion you have to beat the game with all the characters (including Ayin) in a one-player mode without switching characters on any difficulty level during each game. After that, go to the far right Random Select symbol and press Up. Marion will appear as a playable character (only in Sega Saturn version of the game).  |
 | ![](https://vignette.wikia.nocookie.net/psikyo/images/a/a1/GunbirdAsh.png/revision/latest/scale-to-width-down/185?cb=20160528015047) | Ash | a 28 year old German inventor. He flies thanks to a Jetpack. He is an important character from  Gunbird but has another appearances to Tengai. He appears in all the team endings with Marion (only in Sega Saturn version of the game). Therefore, he is not a playable character and, as we can see in his appearances, he has an insane interest for Marion because he is attracted to young girls.
@@ -27,7 +27,11 @@ At this time, Sengoku Blade contains several characters which come from another 
 
 As it mentioned above, Every character of the game has his own plotline and there are two ending for each one. The cooperative mode of the game have several alternative plotlines according to combination of two characters. In the final stage, the user will have to decide which way he faces and get his respective ending.
 
+There are two types of routes that the user can choose once he reachs the final stage. In first hand, there is the *"Break Through The Front Gate"* route, which user picks if he if he follows in a straight line and he will fight to main boss. In second hand, there is the *"The Secret Passage At The Bottom"* route, which user picks if he entered into the secret path and he will be redirected into an alternative ending which ends in a completely different way than the main one.
+
 ### Miko's endings
+
+**Ending 1**
 
 ![](http://www.vgmuseum.com/end/arcade/c/tengmiko-toproute1.png) ![](http://www.vgmuseum.com/end/arcade/c/tengmiko-toproute2.png) ![](http://www.vgmuseum.com/end/arcade/c/tengmiko-toproute3.png)
 ![](http://www.vgmuseum.com/end/arcade/c/tengmiko-toproute4.png) ![](http://www.vgmuseum.com/end/arcade/c/tengmiko-toproute5.png) ![](http://www.vgmuseum.com/end/arcade/c/tengmiko-toproute6.png)
