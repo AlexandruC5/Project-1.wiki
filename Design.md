@@ -206,7 +206,17 @@ There are two types of routes that the user can choose once he reachs the final 
 ![]()
 
 **Katana-Ayin**
+
+![]()
+![]()
+![]()
+![]()
+![]()
+![]()
+![]()
 **Katana-Junis**
+![]()
+![]()![]()
 **Katana-Sho**
 
 **Tengai-Katana**
