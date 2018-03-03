@@ -2,7 +2,7 @@
 
 ### Characters
 
-Sengoku Blade boasts a roster of colorful characters. Things are a bit different this time, though. Instead of the cast of characters piloting various planes, here they instead fly about the screen all by themselves and call upon familiars to enhance their attacks. From Sengoku Ace, we can enjoy again with characters like Miko, Tengai and Ayin and meet new ones like Sho, Junis and Katana.
+Sengoku Blade boasts a roster of colorful characters. Things are a bit different this time, though. Instead of the cast of characters piloting various planes, here they instead fly about the screen all by themselves and call upon familiars to enhance their attacks. From Sengoku Ace, we can enjoy again with characters like Miko, Tengai and Ayin and meet new ones like Sho, Junis and Katana. Each one of these characters has its own storyline with different endings.
 
 | Character  | Name | Description |
 | --- | ---| --- |
