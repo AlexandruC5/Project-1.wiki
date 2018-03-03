@@ -183,8 +183,27 @@ There are two types of routes that the user can choose once he reachs the final 
 ![](http://www.vgmuseum.com/end/arcade/c/tengmiko-ayin11.png)
 
 **Miko-Katana**
-![]()
+
+![](http://www.vgmuseum.com/end/arcade/c/tengmiko-katana1.png)
+![](http://www.vgmuseum.com/end/arcade/c/tengmiko-katana2.png)
+![](http://www.vgmuseum.com/end/arcade/c/tengmiko-katana3.png)
+![](http://www.vgmuseum.com/end/arcade/c/tengmiko-katana4.png)
+![](http://www.vgmuseum.com/end/arcade/c/tengmiko-katana5.png)
+![](http://www.vgmuseum.com/end/arcade/c/tengmiko-katana6.png)
+![](http://www.vgmuseum.com/end/arcade/c/tengmiko-katana7.png)
+![](http://www.vgmuseum.com/end/arcade/c/tengmiko-katana8.png)
+
 **Miko-Tengai**
+
+![](http://www.vgmuseum.com/end/arcade/c/tengmiko-tengai1.png)
+![](http://www.vgmuseum.com/end/arcade/c/tengmiko-tengai2.png)
+![](http://www.vgmuseum.com/end/arcade/c/tengmiko-tengai3.png)
+![](http://www.vgmuseum.com/end/arcade/c/tengmiko-tengai4.png)
+![](http://www.vgmuseum.com/end/arcade/c/tengmiko-tengai5.png)
+![](http://www.vgmuseum.com/end/arcade/c/tengmiko-tengai6.png)
+![](http://www.vgmuseum.com/end/arcade/c/tengmiko-tengai7.png)
+![](http://www.vgmuseum.com/end/arcade/c/tengmiko-tengai8.png)
+![]()
 
 **Katana-Ayin**
 **Katana-Junis**
