@@ -89,3 +89,23 @@ There are two types of routes that the user can choose once he reachs the final 
 ![](http://www.vgmuseum.com/end/arcade/c/tengjunis-bottomroute8.png)
 ![](http://www.vgmuseum.com/end/arcade/c/tengjunis-bottomroute9.png)
 ![](http://www.vgmuseum.com/end/arcade/c/tengjunis-bottomroute10.png)
+
+### Katana's endings
+
+**Ending 1**
+![]()
+![]()
+![]()
+![]()
+![]()
+![]()
+![]()
+![]()
+
+**Ending 2**
+![]()
+![]()
+![]()
+![]()
+![]()
+![]()
