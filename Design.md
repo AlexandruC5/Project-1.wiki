@@ -93,19 +93,21 @@ There are two types of routes that the user can choose once he reachs the final 
 ### Katana's endings
 
 **Ending 1**
-![]()
-![]()
-![]()
-![]()
-![]()
-![]()
-![]()
-![]()
+
+![](http://www.vgmuseum.com/end/arcade/c/tengkatana-toproute1.png)
+![](http://www.vgmuseum.com/end/arcade/c/tengkatana-toproute2.png)
+![](http://www.vgmuseum.com/end/arcade/c/tengkatana-toproute4.png)
+![](http://www.vgmuseum.com/end/arcade/c/tengkatana-toproute4.png)
+![](http://www.vgmuseum.com/end/arcade/c/tengkatana-toproute5.png)
+![](http://www.vgmuseum.com/end/arcade/c/tengkatana-toproute6.png)
+![](http://www.vgmuseum.com/end/arcade/c/tengkatana-toproute7.png)
+
 
 **Ending 2**
-![]()
-![]()
-![]()
-![]()
-![]()
-![]()
+
+![](http://www.vgmuseum.com/end/arcade/c/tengkatana-bottom1.png)
+![](http://www.vgmuseum.com/end/arcade/c/tengkatana-bottom2.png)
+![](http://www.vgmuseum.com/end/arcade/c/tengkatana-bottom3.png)
+![](http://www.vgmuseum.com/end/arcade/c/tengkatana-bottom4.png)
+![](http://www.vgmuseum.com/end/arcade/c/tengkatana-bottom5.png)
+![](http://www.vgmuseum.com/end/arcade/c/tengkatana-bottom6.png)
