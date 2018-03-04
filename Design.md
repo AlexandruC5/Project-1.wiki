@@ -397,7 +397,7 @@ If the player touches an enemy ship, he will drop one power-up shot item and wil
 ## Tengai
 
 ![](https://media.giphy.com/media/BonQa9LK7O6FGGVm1Q/giphy.gif)
-![](https://giphy.com/gifs/9PgAhvVZOBqhfU3CgO)
+![](https://media.giphy.com/media/9PgAhvVZOBqhfU3CgO/giphy.gif)
 
 ## Katana
 
