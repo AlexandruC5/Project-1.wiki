@@ -378,7 +378,9 @@ There are two types of routes that the user can choose once he reachs the final 
 
 * **Air's stage**
 
-* **Final stage**
+* **MidBoss stage**
+
+* ** Castle's stage**
 
 * **Routes**
 
@@ -390,9 +392,9 @@ There are two types of routes that the user can choose once he reachs the final 
 
 |   Item  | Name | Description | Bonus |
 |--------|----------|-------|------|
-| ![](https://raw.githubusercontent.com/CarlosUPC/P1-Game/master/docs/mame64%202018-03-04%2014-31-18-73.bmp)| Power Up | When the player grabs the power up, the normal shot of the character gets an upgrade that allows them to shoot more lasers or shoot special lasers (for example, Marion shoots homing stars). |----|
-| ![](https://raw.githubusercontent.com/CarlosUPC/P1-Game/master/docs/mame64%202018-03-04%2014-31-48-73.bmp) | Powerful ability| --- |----|
-|![](https://raw.githubusercontent.com/CarlosUPC/P1-Game/master/docs/mame64%202018-03-04%2014-33-24-26.bmp) | Coin | The purpose of grabbing the coin is just to obtain points. | 200 points |
+| ![](https://raw.githubusercontent.com/CarlosUPC/P1-Game/master/docs/mame64%202018-03-04%2014-31-18-73.bmp)| Power-Up | When the player grabs the power up, the normal shot of the character gets an upgrade that allows them to shoot more lasers or shoot special lasers (for example, Marion shoots homing stars). |----|
+| ![](https://raw.githubusercontent.com/CarlosUPC/P1-Game/master/docs/mame64%202018-03-04%2014-31-48-73.bmp) | Bomb | --- |----|
+|![](https://raw.githubusercontent.com/CarlosUPC/P1-Game/master/docs/mame64%202018-03-04%2014-33-24-26.bmp) | Coin | The purpose of grabbing the coin is just to obtain points. | 500 points |
 
 # Gameplay
 
