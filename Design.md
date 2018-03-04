@@ -419,6 +419,8 @@ If the player touches an enemy ship, he will drop one power-up shot item and wil
 
 # Controls
 
+![](https://www.google.es/search?tbm=isch&sa=1&ei=EvCbWu-RB8z6Uo2-qeAF&q=imagenes+200x600&oq=imagenes+200x600&gs_l=psy-ab.3...2882.5040.0.5331.7.7.0.0.0.0.101.558.6j1.7.0....0...1c.1.64.psy-ab..0.4.338...0j0i30k1j0i19k1j0i30i19k1j0i8i30i19k1.0.SHaSiNrvfAU#imgrc=UPCCmBsOV1mfPM:)
+
 The controls of the game are very simple and intuitive which get familiar quickly with the user. At first, on left of arcade machine table, you got a stick to move the player in any direction. In its right side, there are two buttons. A button called "fire" for executing the normal shots when being pressed once and executing a charged shot when being held and released. also there is a "bomb" button for basicly throwing bombs. There is a third button but it doesn't work. At Second, we can see that this game can be played for two players, so that there are on the right side of arcade machine table the controls for the second player exactly the same as player one's controls. At last, there are obviusly a "start" button to start the game and a "coin" button to play again the game after having paid.
  
 ![](http://www.gamesdatabase.org/Media/SYSTEM/Arcade/Controls/Big/Controls_Sengoku_Blade-_Sengoku_Ace_Episode_II_-_Tengai_-_1996_-_Psikyo.png)
