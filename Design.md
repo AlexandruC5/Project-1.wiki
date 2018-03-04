@@ -386,6 +386,9 @@ There are two types of routes that the user can choose once he reachs the final 
 
 # Gameplay
 
+Tengai Sengoku Blade is an arcade horizontal scrolling shoot 'em up with a much more complex gameplay system than his predecessor (Sengoku Ace) including impressive parallax scrolling effects and detailed and well-animated characters and backgrounds, in which there are five playable characters fly around on the screen by themselves. The mainly objective is getting through the stage killing as many enemies inside as possible and gainning as many points as possible in each stage to obtain the best possible score. There are three types of shots: the standard shot, powerful shot if user holding down the standard shot button and the bomb button. Scattered items by the stages include a power-up to increase standard shot power level in number of shots and that can be upgraded up to four times, bombs, and bonus coins to increase score.
+If the player touches an enemy ship, he will drop one power-up shot item and will lose a life if he get a hit by an enemy bullet until lose all lifes and insert coins to play again in the same place player dies.
+
 ## Miko
 
 ## Tengai
