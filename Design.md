@@ -44,7 +44,7 @@ At this time, Sengoku Blade contains several characters which come from another 
 As it mentioned above, Every character of the game has his own plotline and there are two ending for each one. The cooperative mode of the game have several alternative plotlines according to combination of two characters. In the final stage, the user will have to decide which way he faces and get his respective ending.
 
 There are two types of routes that the user can choose once he reachs the final stage. In first hand, there is the *"Break Through The Front Gate"* route, which user picks if he if he follows in a straight line and he will fight to main boss. In second hand, there is the *"The Secret Passage At The Bottom"* route, which user picks if he entered into the secret path and he will be redirected into an alternative ending which ends in a completely different way than the main one.
-![](https://github.com/CarlosUPC/P1-Game/blob/master/docs/Esquema%20tengai.jpg)
+![](https://github.com/CarlosUPC/P1-Game/blob/master/docs/Esquema%20tengai.jpg= 250x250)
 
 ### Miko's endings
 
