@@ -396,6 +396,8 @@ There are two types of routes that the user can choose once he reachs the final 
 | ![](https://raw.githubusercontent.com/CarlosUPC/P1-Game/master/docs/enemies/Temple/mame64%202018-03-04%2017-25-27-78.bmp) | ---| --- | ---- | ---- | ----- | 
 | ![](https://raw.githubusercontent.com/CarlosUPC/P1-Game/master/docs/enemies/Temple/mame64%202018-03-04%2017-26-06-88.bmp) | ---| --- | ---- | ---- | ----- | 
 
+[Return to enemies](https://github.com/AlexandruC5/Project-1/wiki/Design#enemies)
+
 ### Water's Stage
 
 |   Image | Name | Description | Score | Hit points | Item |
@@ -407,6 +409,8 @@ There are two types of routes that the user can choose once he reachs the final 
 | ![](https://raw.githubusercontent.com/CarlosUPC/P1-Game/master/docs/enemies/Water/mame64%202018-03-04%2018-00-55-04.bmp) | ---| --- | ---- | ---- | ----- | 
 | ![](https://raw.githubusercontent.com/CarlosUPC/P1-Game/master/docs/enemies/Water/mame64%202018-03-04%2018-01-44-89.bmp) | ---| --- | ---- | ---- | ----- | 
 | ![](https://raw.githubusercontent.com/CarlosUPC/P1-Game/master/docs/enemies/Water/mame64%202018-03-04%2018-01-51-27.bmp) | ---| --- | ---- | ---- | ----- | 
+
+[Return to enemies](https://github.com/AlexandruC5/Project-1/wiki/Design#enemies)
 
 ### Forest's Stage
 
@@ -421,6 +425,8 @@ There are two types of routes that the user can choose once he reachs the final 
 | ![](https://raw.githubusercontent.com/CarlosUPC/P1-Game/master/docs/enemies/Forest/mame64%202018-03-04%2017-30-28-25.bmp) | ---| --- | ---- | ---- | ----- |  
 | ![](https://raw.githubusercontent.com/CarlosUPC/P1-Game/master/docs/enemies/Forest/mame64%202018-03-04%2016-45-19-64.bmp) | ---| --- | ---- | ---- | ----- | 
 
+[Return to enemies](https://github.com/AlexandruC5/Project-1/wiki/Design#enemies)
+
 ### Air's Stage
 
 |   Image | Name | Description | Score | Hit points | Item |
@@ -433,6 +439,8 @@ There are two types of routes that the user can choose once he reachs the final 
 | ![](https://raw.githubusercontent.com/CarlosUPC/P1-Game/master/docs/enemies/Air/mame64%202018-03-04%2017-59-54-61.bmp) | ---| --- | ---- | ---- | ----- | 
 | ![](https://raw.githubusercontent.com/CarlosUPC/P1-Game/master/docs/enemies/Air/mame64%202018-03-04%2016-49-19-28.bmp) | ---| --- | ---- | ---- | ----- | 
 
+[Return to enemies](https://github.com/AlexandruC5/Project-1/wiki/Design#enemies)
+
 ### 4th/MidBoss Stage
 |   Image | Name | Description | Score | Hit points | Item |
 | --- | ---| --- | ---- | ---- | ----- |
@@ -443,6 +451,7 @@ There are two types of routes that the user can choose once he reachs the final 
 | --- | ---| --- | ---- | ---- | ----- |
 | --- | ---| --- | ---- | ---- | ----- |
 
+[Return to enemies](https://github.com/AlexandruC5/Project-1/wiki/Design#enemies)
 
 ### Castle's Stage
 
