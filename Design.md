@@ -474,6 +474,7 @@ There are two types of routes that the user can choose once he reachs the final 
 
 ### Castle's Stage
 
+
 ### *Break Through The Front Gate* Route
 
 * **Caste's Outside stage**
