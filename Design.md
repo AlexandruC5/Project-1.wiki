@@ -8,10 +8,13 @@
 4. [Controls](https://github.com/AlexandruC5/Project-1/wiki/Design#controls)
 
 
-
-
-
 ## Narrative Structure
+
+1.1. [Characters](https://github.com/AlexandruC5/Project-1/wiki/Design#characters)
+
+1.2. [Special Characters](https://github.com/AlexandruC5/Project-1/wiki/Design/_edit#special-characters)
+
+1.3. [Game's Plotline](https://github.com/AlexandruC5/Project-1/wiki/Design/_edit#games-plotline)
 
 ### Characters
 
