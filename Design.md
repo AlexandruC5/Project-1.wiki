@@ -488,6 +488,9 @@ There are two types of routes that the user can choose once he reachs the final 
 
 ## Difficulty
 
+In Sengoku Blade's Sega Saturn version, there is an option to choose a difficulty between 1 and 7. If user completed all stages at first loop, when he jumps to sencond loop, each one of enemies player faced to before increase their difficult to kill them and their bullets patterns will be more dynamic and difficult to avoid them.
+
+
 
 
 # Gameplay
