@@ -373,44 +373,42 @@ There are two types of routes that the user can choose once he reachs the final 
 *  **Temple's stage**
 
 |   Image | Name | Description | Score | Hit points | Item |
-| --- | ---| --- | ---- | ---- | ----- | 
+| --- | ---| --- | ---- | ---- | ----- |
+| ![](https://raw.githubusercontent.com/CarlosUPC/P1-Game/master/docs/enemies/Temple/mame64%202018-03-04%2017-24-06-31.bmp) | ---| --- | ---- | ---- | ----- | 
 | ![](https://raw.githubusercontent.com/CarlosUPC/P1-Game/master/docs/enemies/Temple/mame64%202018-03-04%2014-31-35-73.bmp) | ---| --- | ---- | ---- | ----- | 
 | ![](https://raw.githubusercontent.com/CarlosUPC/P1-Game/master/docs/enemies/Temple/mame64%202018-03-04%2014-31-34-73.bmp) | ---| --- | ---- | ---- | ----- | 
 | ![](https://raw.githubusercontent.com/CarlosUPC/P1-Game/master/docs/enemies/Temple/mame64%202018-03-04%2014-31-38-73.bmp) | ---| --- | ---- | ---- | ----- | 
-| --- | ---| --- | ---- | ---- | ----- | 
-| --- | ---| --- | ---- | ---- | ----- | 
-| --- | ---| --- | ---- | ---- | ----- | 
-| --- | ---| --- | ---- | ---- | ----- | 
-| --- | ---| --- | ---- | ---- | ----- | 
-| --- | ---| --- | ---- | ---- | ----- | 
+| ![](https://raw.githubusercontent.com/CarlosUPC/P1-Game/master/docs/enemies/Temple/mame64%202018-03-04%2017-24-53-02.bmp) | ---| --- | ---- | ---- | ----- | 
+| ![](https://raw.githubusercontent.com/CarlosUPC/P1-Game/master/docs/enemies/Temple/mame64%202018-03-04%2014-31-57-74.bmp) | ---| --- | ---- | ---- | ----- |
+| ![](https://raw.githubusercontent.com/CarlosUPC/P1-Game/master/docs/enemies/Temple/mame64%202018-03-04%2017-25-27-78.bmp) | ---| --- | ---- | ---- | ----- | 
+| ![](https://raw.githubusercontent.com/CarlosUPC/P1-Game/master/docs/enemies/Temple/mame64%202018-03-04%2017-26-06-88.bmp) | ---| --- | ---- | ---- | ----- | 
 
 * **Water's stage**
 
 |   Image | Name | Description | Score | Hit points | Item |
-| ---| --- | ---- | ---- | ----- | ---- |
-| ![](https://raw.githubusercontent.com/CarlosUPC/P1-Game/master/docs/enemies/Water/mame64%202018-03-04%2014-33-34-26.bmp) | ---| --- | ---- | ---- | ----- | 
+| ![](https://raw.githubusercontent.com/CarlosUPC/P1-Game/master/docs/enemies/Water/mame64%202018-03-04%2018-00-53-04.bmp)| --- | ---- | ---- | ----- | ---- |
+| ![](https://raw.githubusercontent.com/CarlosUPC/P1-Game/master/docs/enemies/Water/mame64%202018-03-04%2014-33-34-26.bmp) | ![](https://raw.githubusercontent.com/CarlosUPC/P1-Game/master/docs/enemies/Water/mame64%202018-03-04%2014-33-34-26.bmp) | --- | ---- | ---- | ----- | 
 | ![](https://raw.githubusercontent.com/CarlosUPC/P1-Game/master/docs/enemies/Water/mame64%202018-03-04%2014-33-30-28.bmp) | ---| --- | ---- | ---- | ----- | 
 | --- | ---| --- | ---- | ---- | ----- | 
 | ![](https://raw.githubusercontent.com/CarlosUPC/P1-Game/master/docs/enemies/Water/mame64%202018-03-04%2014-33-47-27.bmp) | ---| --- | ---- | ---- | ----- | 
 | --- | ---| --- | ---- | ---- | ----- | 
 | --- | ---| --- | ---- | ---- | ----- | 
 | --- | ---| --- | ---- | ---- | ----- | 
-| --- | ---| --- | ---- | ---- | ----- | 
-| --- | ---| --- | ---- | ---- | ----- | 
-| --- | ---| --- | ---- | ---- | ----- | 
+| ![](https://raw.githubusercontent.com/CarlosUPC/P1-Game/master/docs/enemies/Water/mame64%202018-03-04%2018-00-55-04.bmp) | ---| --- | ---- | ---- | ----- | 
+| ![](https://raw.githubusercontent.com/CarlosUPC/P1-Game/master/docs/enemies/Water/mame64%202018-03-04%2018-01-44-89.bmp) | ---| --- | ---- | ---- | ----- | 
+| ![](https://raw.githubusercontent.com/CarlosUPC/P1-Game/master/docs/enemies/Water/mame64%202018-03-04%2018-01-51-27.bmp) | ---| --- | ---- | ---- | ----- | 
 
 * **Forest's stage**
 
 |   Image | Name | Description | Score | Hit points | Item |
 | --- | ---| --- | ---- | ---- | ----- | 
-| --- | ---| --- | ---- | ---- | ----- | 
-| --- | ---| --- | ---- | ---- | ----- | 
-| --- | ---| --- | ---- | ---- | ----- | 
-| --- | ---| --- | ---- | ---- | ----- | 
-| --- | ---| --- | ---- | ---- | ----- | 
-| --- | ---| --- | ---- | ---- | ----- | 
-| --- | ---| --- | ---- | ---- | ----- | 
-| --- | ---| --- | ---- | ---- | ----- | 
+| ![](https://raw.githubusercontent.com/CarlosUPC/P1-Game/master/docs/enemies/Forest/mame64%202018-03-04%2017-30-54-17.bmp) | ---| --- | ---- | ---- | ----- | 
+| ![](https://raw.githubusercontent.com/CarlosUPC/P1-Game/master/docs/enemies/Forest/mame64%202018-03-04%2017-30-48-48.bmp) | ---| --- | ---- | ---- | ----- | 
+| ![](https://raw.githubusercontent.com/CarlosUPC/P1-Game/master/docs/enemies/Forest/mame64%202018-03-04%2017-29-14-42.bmp) | ---| --- | ---- | ---- | ----- | 
+| ![](https://raw.githubusercontent.com/CarlosUPC/P1-Game/master/docs/enemies/Forest/mame64%202018-03-04%2017-29-21-12.bmp) | ---| --- | ---- | ---- | ----- | 
+| ![](https://raw.githubusercontent.com/CarlosUPC/P1-Game/master/docs/enemies/Forest/mame64%202018-03-04%2017-29-58-23.bmp) | ---| --- | ---- | ---- | ----- | 
+| ![](https://raw.githubusercontent.com/CarlosUPC/P1-Game/master/docs/enemies/Forest/mame64%202018-03-04%2017-30-21-24.bmp) | ---| --- | ---- | ---- | ----- | 
+| ![](https://raw.githubusercontent.com/CarlosUPC/P1-Game/master/docs/enemies/Forest/mame64%202018-03-04%2017-30-28-25.bmp) | ---| --- | ---- | ---- | ----- |  
 | ![](https://raw.githubusercontent.com/CarlosUPC/P1-Game/master/docs/enemies/Forest/mame64%202018-03-04%2016-45-19-64.bmp) | ---| --- | ---- | ---- | ----- | 
 
 * **Air's stage**
