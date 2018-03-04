@@ -473,6 +473,16 @@ There are two types of routes that the user can choose once he reachs the final 
 [Return to enemies](https://github.com/AlexandruC5/Project-1/wiki/Design#enemies)
 
 ### Castle's Stage
+|   Image | Name | Description | Score | Type | Item |
+| --- | ---| --- | ---- | ---- | ----- |
+| --- | ---| --- | ---- | ---- | ----- |
+| --- | ---| --- | ---- | ---- | ----- |
+| --- | ---| --- | ---- | ---- | ----- |
+| --- | ---| --- | ---- | ---- | ----- |
+| --- | ---| --- | ---- | ---- | ----- |
+| --- | ---| --- | ---- | ---- | ----- |
+
+[Return to enemies](https://github.com/AlexandruC5/Project-1/wiki/Design#enemies)
 
 
 ### *Break Through The Front Gate* Route
@@ -487,7 +497,18 @@ There are two types of routes that the user can choose once he reachs the final 
 
 * **Caste's Inside stage (FINAL STAGE)**
 
-## Mid-bosses
+## Mid-bosses (Random enemy)
+
+|   Image | Name | Description | Score | Type | Item |
+| --- | ---| --- | ---- | ---- | ----- |
+| --- | ---| --- | ---- | ---- | ----- |
+| --- | ---| --- | ---- | ---- | ----- |
+| --- | ---| --- | ---- | ---- | ----- |
+| --- | ---| --- | ---- | ---- | ----- |
+| --- | ---| --- | ---- | ---- | ----- |
+| --- | ---| --- | ---- | ---- | ----- |
+
+[Return to enemies](https://github.com/AlexandruC5/Project-1/wiki/Design#enemies)
 
 
 
