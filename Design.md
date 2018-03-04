@@ -364,6 +364,10 @@ There are two types of routes that the user can choose once he reachs the final 
 
 # Analysis of each level
 
+2.1 [Enemies]
+2.2 [Items]
+
+
 ## Enemies:
 
 *  **Temple's stage**
