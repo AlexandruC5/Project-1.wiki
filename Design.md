@@ -414,7 +414,7 @@ If the player touches an enemy ship, he will drop one power-up shot item and wil
 ![](https://media.giphy.com/media/3BZV0IVMydlA2U3pA8/giphy.gif)
 
 ## Ayin
-![](https://media.giphy.com/media/3BZV0IVMydlA2U3pA8/giphy.gif)
+![](https://media.giphy.com/media/enrKfa87nYPBs5zzfX/giphy.gif)
 ![](https://media.giphy.com/media/3bhequkG7RdGuv92Ma/giphy.gif)
 
 # Controls
