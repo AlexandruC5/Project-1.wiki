@@ -387,7 +387,7 @@ There are two types of routes that the user can choose once he reachs the final 
 * **Water's stage**
 
 |   Image | Name | Description | Score | Hit points | Item |
-| ---| --- | ---- | ---- | ----- | 
+| ---| --- | ---- | ---- | ----- | ---- |
 | ![](https://raw.githubusercontent.com/CarlosUPC/P1-Game/master/docs/enemies/Water/mame64%202018-03-04%2014-33-34-26.bmp) | ---| --- | ---- | ---- | ----- | 
 | ![](https://raw.githubusercontent.com/CarlosUPC/P1-Game/master/docs/enemies/Water/mame64%202018-03-04%2014-33-30-28.bmp) | ---| --- | ---- | ---- | ----- | 
 | --- | ---| --- | ---- | ---- | ----- | 
