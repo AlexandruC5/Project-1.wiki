@@ -370,7 +370,7 @@ There are two types of routes that the user can choose once he reachs the final 
 
 ## Enemies:
 
-### Temple's stage
+### Temple's Stage
 
 |   Image | Name | Description | Score | Hit points | Item |
 | --- | ---| --- | ---- | ---- | ----- |
@@ -383,7 +383,7 @@ There are two types of routes that the user can choose once he reachs the final 
 | ![](https://raw.githubusercontent.com/CarlosUPC/P1-Game/master/docs/enemies/Temple/mame64%202018-03-04%2017-25-27-78.bmp) | ---| --- | ---- | ---- | ----- | 
 | ![](https://raw.githubusercontent.com/CarlosUPC/P1-Game/master/docs/enemies/Temple/mame64%202018-03-04%2017-26-06-88.bmp) | ---| --- | ---- | ---- | ----- | 
 
-### Water's stage
+### Water's Stage
 
 |   Image | Name | Description | Score | Hit points | Item |
 | --- | ---- | ---- | ----- | ---- | ----- |
@@ -395,7 +395,7 @@ There are two types of routes that the user can choose once he reachs the final 
 | ![](https://raw.githubusercontent.com/CarlosUPC/P1-Game/master/docs/enemies/Water/mame64%202018-03-04%2018-01-44-89.bmp) | ---| --- | ---- | ---- | ----- | 
 | ![](https://raw.githubusercontent.com/CarlosUPC/P1-Game/master/docs/enemies/Water/mame64%202018-03-04%2018-01-51-27.bmp) | ---| --- | ---- | ---- | ----- | 
 
-### Forest's stage
+### Forest's Stage
 
 |   Image | Name | Description | Score | Hit points | Item |
 | --- | ---| --- | ---- | ---- | ----- | 
@@ -408,7 +408,7 @@ There are two types of routes that the user can choose once he reachs the final 
 | ![](https://raw.githubusercontent.com/CarlosUPC/P1-Game/master/docs/enemies/Forest/mame64%202018-03-04%2017-30-28-25.bmp) | ---| --- | ---- | ---- | ----- |  
 | ![](https://raw.githubusercontent.com/CarlosUPC/P1-Game/master/docs/enemies/Forest/mame64%202018-03-04%2016-45-19-64.bmp) | ---| --- | ---- | ---- | ----- | 
 
-### Air's stage
+### Air's Stage
 
 |   Image | Name | Description | Score | Hit points | Item |
 | --- | ---| --- | ---- | ---- | ----- | 
@@ -420,7 +420,7 @@ There are two types of routes that the user can choose once he reachs the final 
 | ![](https://raw.githubusercontent.com/CarlosUPC/P1-Game/master/docs/enemies/Air/mame64%202018-03-04%2017-59-54-61.bmp) | ---| --- | ---- | ---- | ----- | 
 | ![](https://raw.githubusercontent.com/CarlosUPC/P1-Game/master/docs/enemies/Air/mame64%202018-03-04%2016-49-19-28.bmp) | ---| --- | ---- | ---- | ----- | 
 
-### 4th/MidBoss stage
+### 4th/MidBoss Stage
 |   Image | Name | Description | Score | Hit points | Item |
 | --- | ---| --- | ---- | ---- | ----- |
 | --- | ---| --- | ---- | ---- | ----- |
@@ -431,7 +431,7 @@ There are two types of routes that the user can choose once he reachs the final 
 | --- | ---| --- | ---- | ---- | ----- |
 
 
-### Castle's stage
+### Castle's Stage
 
 * **Routes**
 
