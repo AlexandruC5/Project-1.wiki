@@ -392,30 +392,48 @@ If the player touches an enemy ship, he will drop one power-up shot item and wil
 ## Miko
 
 ![](https://media.giphy.com/media/e6aJBaaimTnMo1ZOrf/giphy.gif)
+>*Miko's standard attack*
+
 ![](https://media.giphy.com/media/LpFLH0GMexGGmfnWWI/giphy.gif)
+>*Miko's powerful attack*
 
 ## Tengai
 
 ![](https://media.giphy.com/media/BonQa9LK7O6FGGVm1Q/giphy.gif)
+>*Tengai's standard attack*
+
 ![](https://media.giphy.com/media/9PgAhvVZOBqhfU3CgO/giphy.gif)
+>*Tengai's powerful attack*
 
 ## Katana
 
 ![](https://media.giphy.com/media/BctJubZuzantk7joUA/giphy.gif)
+>*Katana's standard attack*
+
 ![](https://media.giphy.com/media/9VczWeSiOzVR51Z3bE/giphy.gif)
+>*Katana's powerful attack*
 
 ## Sho
 
 ![](https://media.giphy.com/media/2aSmqXJvmASIeLS26p/giphy.gif)
+>*Sho's standard attack*
+
 ![](https://media.giphy.com/media/8L0xT62Q0Nygvo7Euu/giphy.gif)
+>*Sho's powerful attack*
 
 ## Junis
 ![](https://media.giphy.com/media/27IZf70EK8Ho3Su67Q/giphy.gif)
+>*Junis' standard attack*
+
 ![](https://media.giphy.com/media/3BZV0IVMydlA2U3pA8/giphy.gif)
+>*Junis' powerful attack*
 
 ## Ayin
 ![](https://media.giphy.com/media/enrKfa87nYPBs5zzfX/giphy.gif)
+>*Ayin's standard attack*
+
 ![](https://media.giphy.com/media/3bhequkG7RdGuv92Ma/giphy.gif)
+>*Ayin's powerful attack*
 
 # Controls
 
