@@ -382,6 +382,7 @@ There are two types of routes that the user can choose once he reachs the final 
 
 * 2.1 [Enemies](https://github.com/AlexandruC5/Project-1/wiki/Design#enemies)
 * 2.2 [Items](https://github.com/AlexandruC5/Project-1/wiki/Design#items)
+* 2.3 [Difficulty](https://github.com/AlexandruC5/Project-1/wiki/Design#difficulty)
 
 
 ## Enemies:
@@ -484,6 +485,10 @@ There are two types of routes that the user can choose once he reachs the final 
 | ![](https://raw.githubusercontent.com/CarlosUPC/P1-Game/master/docs/mame64%202018-03-04%2014-31-18-73.bmp) | Power up | When the player grabs the power up, the normal shot of the character gets an upgrade that allows them to shoot more lasers or shoot special lasers (for example, Marion shoots homing stars). | 2000 |
 | ![](https://raw.githubusercontent.com/CarlosUPC/P1-Game/master/docs/mame64%202018-03-04%2014-31-48-73.bmp) | Bomb | When this power up is grabs, the player obtains one extra bomb. The player starts with two bombs after each life. The bombs are the most powerful attack in the game, but are limited. | 10000 |
 |![](https://raw.githubusercontent.com/CarlosUPC/P1-Game/master/docs/mame64%202018-03-04%2014-33-23-26.bmp) | Coin | The purpose of grabbing the coin is just to obtain points. | 500 points |
+
+## Difficulty
+
+
 
 # Gameplay
 
