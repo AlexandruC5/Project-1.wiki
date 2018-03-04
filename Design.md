@@ -401,7 +401,7 @@ There are two types of routes that the user can choose once he reachs the final 
 
 ### Temple's Stage
 
-|   Image | Name | Description | Score | Hit points | Item |
+|   Image | Name | Description | Score | Type | Item |
 | --- | ---| --- | ---- | ---- | ----- |
 | ![](https://raw.githubusercontent.com/CarlosUPC/P1-Game/master/docs/enemies/Temple/mame64%202018-03-04%2017-24-06-31.bmp) | Green ship | --- | ---- | ---- | ----- | 
 | ![](https://raw.githubusercontent.com/CarlosUPC/P1-Game/master/docs/enemies/Temple/mame64%202018-03-04%2014-31-35-73.bmp) | Red ship | --- | ---- | ---- | ----- | 
@@ -416,7 +416,7 @@ There are two types of routes that the user can choose once he reachs the final 
 
 ### Water's Stage
 
-|   Image | Name | Description | Score | Hit points | Item |
+|   Image | Name | Description | Score | Type | Item |
 | --- | ---- | ---- | ----- | ---- | ----- |
 | ![](https://raw.githubusercontent.com/CarlosUPC/P1-Game/master/docs/enemies/Water/mame64%202018-03-04%2018-00-53-04.bmp)| Red ship | ---- | ---- | ----- | ---- |
 ![](https://raw.githubusercontent.com/CarlosUPC/P1-Game/master/docs/enemies/Water/mame64%202018-03-04%2014-33-34-26.bmp) | Green ship | ---- | ---- | ----- |----| 
@@ -430,7 +430,7 @@ There are two types of routes that the user can choose once he reachs the final 
 
 ### Forest's Stage
 
-|   Image | Name | Description | Score | Hit points | Item |
+|   Image | Name | Description | Score | Type | Item |
 | --- | ---| --- | ---- | ---- | ----- | 
 | ![](https://raw.githubusercontent.com/CarlosUPC/P1-Game/master/docs/enemies/Forest/mame64%202018-03-04%2017-30-54-17.bmp) | Green ship | --- | ---- | ---- | ----- | 
 | ![](https://raw.githubusercontent.com/CarlosUPC/P1-Game/master/docs/enemies/Forest/mame64%202018-03-04%2017-30-48-48.bmp) | Velociraptor robot | --- | ---- | ---- | ----- | 
@@ -445,7 +445,7 @@ There are two types of routes that the user can choose once he reachs the final 
 
 ### Air's Stage
 
-|   Image | Name | Description | Score | Hit points | Item |
+|   Image | Name | Description | Score | Type | Item |
 | --- | ---| --- | ---- | ---- | ----- | 
 | ![](https://raw.githubusercontent.com/CarlosUPC/P1-Game/master/docs/enemies/Air/mame64%202018-03-04%2017-58-23-06.bmp) | Double dagger drone | --- | ---- | ---- | ----- | 
 | ![](https://raw.githubusercontent.com/CarlosUPC/P1-Game/master/docs/enemies/Air/mame64%202018-03-04%2017-58-29-92.bmp) | Bee drone | --- | ---- | ---- | ----- | 
@@ -458,7 +458,7 @@ There are two types of routes that the user can choose once he reachs the final 
 [Return to enemies](https://github.com/AlexandruC5/Project-1/wiki/Design#enemies)
 
 ### 4th/MidBoss Stage
-|   Image | Name | Description | Score | Hit points | Item |
+|   Image | Name | Description | Score | Type | Item |
 | --- | ---| --- | ---- | ---- | ----- |
 | --- | ---| --- | ---- | ---- | ----- |
 | --- | ---| --- | ---- | ---- | ----- |
