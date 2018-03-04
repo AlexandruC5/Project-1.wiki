@@ -429,7 +429,7 @@ There are two types of routes that the user can choose once he reachs the final 
 
 * **MidBoss stage**
 
-* ** Castle's stage**
+* **Castle's stage**
 
 * **Routes**
 
