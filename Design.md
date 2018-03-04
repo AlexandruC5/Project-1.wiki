@@ -369,7 +369,7 @@ There are two types of routes that the user can choose once he reachs the final 
 
 
 ## Enemies:
-2.1.1. [Temple's Stage](https://github.com/AlexandruC5/Project-1/wiki/Design/_edit#temples-stage)
+2.1.1. [Temple's Stage](https://github.com/AlexandruC5/Project-1/wiki/Design#temples-stage)
 
 2.1.2. [Water's Stage](https://github.com/AlexandruC5/Project-1/wiki/Design#waters-stage)
 
