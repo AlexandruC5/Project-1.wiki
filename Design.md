@@ -403,14 +403,14 @@ There are two types of routes that the user can choose once he reachs the final 
 
 |   Image | Name | Description | Score | Hit points | Item |
 | --- | ---| --- | ---- | ---- | ----- |
-| ![](https://raw.githubusercontent.com/CarlosUPC/P1-Game/master/docs/enemies/Temple/mame64%202018-03-04%2017-24-06-31.bmp) | ---| --- | ---- | ---- | ----- | 
-| ![](https://raw.githubusercontent.com/CarlosUPC/P1-Game/master/docs/enemies/Temple/mame64%202018-03-04%2014-31-35-73.bmp) | ---| --- | ---- | ---- | ----- | 
-| ![](https://raw.githubusercontent.com/CarlosUPC/P1-Game/master/docs/enemies/Temple/mame64%202018-03-04%2014-31-34-73.bmp) | ---| --- | ---- | ---- | ----- | 
-| ![](https://raw.githubusercontent.com/CarlosUPC/P1-Game/master/docs/enemies/Temple/mame64%202018-03-04%2014-31-38-73.bmp) | ---| --- | ---- | ---- | ----- | 
-| ![](https://raw.githubusercontent.com/CarlosUPC/P1-Game/master/docs/enemies/Temple/mame64%202018-03-04%2017-24-53-02.bmp) | ---| --- | ---- | ---- | ----- | 
-| ![](https://raw.githubusercontent.com/CarlosUPC/P1-Game/master/docs/enemies/Temple/mame64%202018-03-04%2014-31-57-74.bmp) | ---| --- | ---- | ---- | ----- |
-| ![](https://raw.githubusercontent.com/CarlosUPC/P1-Game/master/docs/enemies/Temple/mame64%202018-03-04%2017-25-27-78.bmp) | ---| --- | ---- | ---- | ----- | 
-| ![](https://raw.githubusercontent.com/CarlosUPC/P1-Game/master/docs/enemies/Temple/mame64%202018-03-04%2017-26-06-88.bmp) | ---| --- | ---- | ---- | ----- | 
+| ![](https://raw.githubusercontent.com/CarlosUPC/P1-Game/master/docs/enemies/Temple/mame64%202018-03-04%2017-24-06-31.bmp) | Green ship | --- | ---- | ---- | ----- | 
+| ![](https://raw.githubusercontent.com/CarlosUPC/P1-Game/master/docs/enemies/Temple/mame64%202018-03-04%2014-31-35-73.bmp) | Red ship | --- | ---- | ---- | ----- | 
+| ![](https://raw.githubusercontent.com/CarlosUPC/P1-Game/master/docs/enemies/Temple/mame64%202018-03-04%2014-31-34-73.bmp) | Demon wheel | --- | ---- | ---- | ----- | 
+| ![](https://raw.githubusercontent.com/CarlosUPC/P1-Game/master/docs/enemies/Temple/mame64%202018-03-04%2014-31-38-73.bmp) | Demon peg-top | --- | ---- | ---- | ----- | 
+| ![](https://raw.githubusercontent.com/CarlosUPC/P1-Game/master/docs/enemies/Temple/mame64%202018-03-04%2017-24-53-02.bmp) | Pagoda | --- | ---- | ---- | ----- | 
+| ![](https://raw.githubusercontent.com/CarlosUPC/P1-Game/master/docs/enemies/Temple/mame64%202018-03-04%2014-31-57-74.bmp) | Demon cannontank | --- | ---- | ---- | ----- |
+| ![](https://raw.githubusercontent.com/CarlosUPC/P1-Game/master/docs/enemies/Temple/mame64%202018-03-04%2017-25-27-78.bmp) | Wolf's float | --- | ---- | ---- | ----- | 
+| ![](https://raw.githubusercontent.com/CarlosUPC/P1-Game/master/docs/enemies/Temple/mame64%202018-03-04%2017-26-06-88.bmp) | BOSS: DEVIL'S FACE | --- | ---- | ---- | ----- | 
 
 [Return to enemies](https://github.com/AlexandruC5/Project-1/wiki/Design#enemies)
 
