@@ -392,7 +392,7 @@ If the player touches an enemy ship, he will drop one power-up shot item and wil
 ## Miko
 
 ## Tengai
-![Video](https://www.youtube.com/watch?v=N7XYbWQY6cI)
+
 ## Katana
 
 ## Sho
