@@ -45,7 +45,7 @@ As it mentioned above, Every character of the game has his own plotline and ther
 
 There are two types of routes that the user can choose once he reachs the final stage. In first hand, there is the *"Break Through The Front Gate"* route, which user picks if he if he follows in a straight line and he will fight to main boss. In second hand, there is the *"The Secret Passage At The Bottom"* route, which user picks if he entered into the secret path and he will be redirected into an alternative ending which ends in a completely different way than the main one.
 ![](https://github.com/CarlosUPC/P1-Game/blob/master/docs/Esquema%20tengai.jpg)
-<img src="https://github.com/CarlosUPC/P1-Game/blob/master/docs/Esquema%20tengai.jpg" alt="" width="500" height="500">
+<img src="https://github.com/CarlosUPC/P1-Game/blob/master/docs/Esquema%20tengai.jpg" alt="" width="2912" height="1290">
 
 ### Miko's endings
 
