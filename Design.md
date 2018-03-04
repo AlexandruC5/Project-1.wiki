@@ -407,7 +407,7 @@ If the player touches an enemy ship, he will drop one power-up shot item and wil
 >*Miko's standard attack*
 
 ![](https://media.giphy.com/media/LpFLH0GMexGGmfnWWI/giphy.gif)
->*Miko's powerful attack*
+>*Miko's bomb attack*
 
 ## Tengai
 
@@ -417,7 +417,7 @@ He fires Shinto beads at his enemies and calls on the support of a hawk as his f
 >*Tengai's standard attack*
 
 ![](https://media.giphy.com/media/9PgAhvVZOBqhfU3CgO/giphy.gif)
->*Tengai's powerful attack*
+>*Tengai's bomb attack*
 
 ## Katana
 Katana shoots very small and ineffective lasers. Fortunately, his familiar is a magical spear that multiplies with his power level, creating an effect similar to Options in Gradius. When charged, the spears can be thrown forward with a very short range, but an immense amount of damage, usually killing anything it touches that isn’t at least a mid-boss. His bomb is a screen-filling lightning. Not related to the other robot samurai named Hagane.
@@ -426,7 +426,7 @@ Katana shoots very small and ineffective lasers. Fortunately, his familiar is a 
 >*Katana's standard attack*
 
 ![](https://media.giphy.com/media/9VczWeSiOzVR51Z3bE/giphy.gif)
->*Katana's powerful attack*
+>*Katana's bomb attack*
 
 ## Sho
 
@@ -436,7 +436,7 @@ Sho rapidly throws blades directly forward and his familiar is a pair of magic m
 >*Sho's standard attack*
 
 ![](https://media.giphy.com/media/8L0xT62Q0Nygvo7Euu/giphy.gif)
->*Sho's powerful attack*
+>*Sho's bomb attack*
 
 ## Junis
 Junis is similar to Sho, but she throws kunai and shuriken in a three-way spread. Unfortunately, the spread gives her some really big blind spots and it’s nearly impossible to focus your attack power on a single target long enough to kill it. Her charge attack calls upon Socrates, who breathes flames directly forward. Her bomb attack is a cinematic cherry blossom storm that showcases her preening for the audience.
@@ -445,7 +445,7 @@ Junis is similar to Sho, but she throws kunai and shuriken in a three-way spread
 >*Junis' standard attack*
 
 ![](https://media.giphy.com/media/3BZV0IVMydlA2U3pA8/giphy.gif)
->*Junis' powerful attack*
+>*Junis' bomb attack*
 
 ## Ayin
 Although his main weapons are his arrows, his familiar is a floating sword that shoots energy waves. His special attack shoots out an enlarged projection across the screen.
@@ -454,7 +454,7 @@ Although his main weapons are his arrows, his familiar is a floating sword that 
 >*Ayin's standard attack*
 
 ![](https://media.giphy.com/media/3bhequkG7RdGuv92Ma/giphy.gif)
->*Ayin's powerful attack*
+>*Ayin's bomb attack*
 
 # Controls
 
