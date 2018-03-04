@@ -1,11 +1,11 @@
 
 1. [Narrative Structure](https://github.com/AlexandruC5/Project-1/wiki/Design#narrative-structure)
 
-2. [Analysis of each level](https://github.com/AlexandruC5/Project-1/wiki/Design/_edit#analysis-of-each-level)
+2. [Analysis of each level](https://github.com/AlexandruC5/Project-1/wiki/Design#analysis-of-each-level)
 
-3. [Gameplay](https://github.com/AlexandruC5/Project-1/wiki/Design/_edit#gameplay)
+3. [Gameplay](https://github.com/AlexandruC5/Project-1/wiki/Design#gameplay)
 
-4. [Controls](https://github.com/AlexandruC5/Project-1/wiki/Design/_edit#controls)
+4. [Controls](https://github.com/AlexandruC5/Project-1/wiki/Design#controls)
 
 
 
