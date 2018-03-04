@@ -369,6 +369,19 @@ There are two types of routes that the user can choose once he reachs the final 
 
 
 ## Enemies:
+2.1.1. [Temple's Stage](https://github.com/AlexandruC5/Project-1/wiki/Design/_edit#temples-stage)
+
+2.1.2. [Water's Stage](https://github.com/AlexandruC5/Project-1/wiki/Design#waters-stage)
+
+2.1.3. [Forest's Stage](https://github.com/AlexandruC5/Project-1/wiki/Design#forests-stage)
+
+2.1.4. [Air's Stage](https://github.com/AlexandruC5/Project-1/wiki/Design#airs-stage)
+
+2.1.5. [4th/MidBoss Stage](https://github.com/AlexandruC5/Project-1/wiki/Design#4thmidboss-stage)
+
+2.1.6. []
+2.1.7. []
+2.1.8. []
 
 ### Temple's Stage
 
