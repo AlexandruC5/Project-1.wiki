@@ -472,11 +472,15 @@ There are two types of routes that the user can choose once he reachs the final 
 
 ### Castle's Stage
 
-* **Routes**
+### *Break Through The Front Gate* Route
 
-* **MIDBOSSES**
+* **Caste's Outside stage**
 
-* **BOSSES**
+* **Caste's Inside stage (FINAL STAGE)**
+
+## Mid-bosses
+
+
 
 ## Items:
 
