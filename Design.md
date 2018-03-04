@@ -402,6 +402,8 @@ There are two types of routes that the user can choose once he reachs the final 
 
 2.1.8. ["The Secret Passage At The Bottom" Route](https://github.com/AlexandruC5/Project-1/wiki/Design#the-secret-passage-at-the-bottom-route)
 
+2.1.9. [Mid-Bosses](https://github.com/AlexandruC5/Project-1/wiki/Design#mid-bosses-random-enemy)
+
 ### Temple's Stage
 
 |   Image | Name | Description | Score | Type | Item |
