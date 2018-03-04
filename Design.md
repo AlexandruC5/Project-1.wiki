@@ -396,9 +396,11 @@ There are two types of routes that the user can choose once he reachs the final 
 
 2.1.5. [4th/MidBoss Stage](https://github.com/AlexandruC5/Project-1/wiki/Design#4thmidboss-stage)
 
-2.1.6. []
-2.1.7. []
-2.1.8. []
+2.1.6. [Castle's Stage](https://github.com/AlexandruC5/Project-1/wiki/Design#castles-stage)
+
+2.1.7. ["Break Through The Front Gate" Route](https://github.com/AlexandruC5/Project-1/wiki/Design#break-through-the-front-gate-route)
+
+2.1.8. ["The Secret Passage At The Bottom" Route](https://github.com/AlexandruC5/Project-1/wiki/Design#the-secret-passage-at-the-bottom-route)
 
 ### Temple's Stage
 
@@ -473,6 +475,12 @@ There are two types of routes that the user can choose once he reachs the final 
 ### Castle's Stage
 
 ### *Break Through The Front Gate* Route
+
+* **Caste's Outside stage**
+
+* **Caste's Inside stage (FINAL STAGE)**
+
+### *The Secret Passage At The Bottom* Route
 
 * **Caste's Outside stage**
 
