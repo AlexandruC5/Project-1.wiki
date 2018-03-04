@@ -407,7 +407,7 @@ If the player touches an enemy ship, he will drop one power-up shot item and wil
 ## Sho
 
 ![](https://media.giphy.com/media/2aSmqXJvmASIeLS26p/giphy.gif)
-![](https://media.giphy.com/media/WS3iRzgruLlXDNp4fT/giphy.gif)
+![](https://media.giphy.com/media/8L0xT62Q0Nygvo7Euu/giphy.gif)
 
 ## Junis
 
