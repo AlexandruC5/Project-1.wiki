@@ -391,6 +391,8 @@ If the player touches an enemy ship, he will drop one power-up shot item and wil
 
 ## Miko
 
+ She still fires ofuda at her enemies, but this time calls upon a strange monkey creature made of water to launch homing bubbles at her enemies. When her shot is charged, the monkey will release a small, slow-moving projectile with varying potency. Her bomb attack creates a huge sphere of electricity with symbols appearing inside it in a rapid sequence.
+
 ![](https://media.giphy.com/media/e6aJBaaimTnMo1ZOrf/giphy.gif)
 >*Miko's standard attack*
 
@@ -399,6 +401,8 @@ If the player touches an enemy ship, he will drop one power-up shot item and wil
 
 ## Tengai
 
+He fires Shinto beads at his enemies and calls on the support of a hawk as his familiar. When charged, it becomes a phoenix and lunges forward. The side of the phoenix depends on Tengai’s power level. His extremely effective bomb attack sends huge, glowing kanji streaming forward for a few seconds.
+
 ![](https://media.giphy.com/media/BonQa9LK7O6FGGVm1Q/giphy.gif)
 >*Tengai's standard attack*
 
@@ -406,6 +410,7 @@ If the player touches an enemy ship, he will drop one power-up shot item and wil
 >*Tengai's powerful attack*
 
 ## Katana
+Katana shoots very small and ineffective lasers. Fortunately, his familiar is a magical spear that multiplies with his power level, creating an effect similar to Options in Gradius. When charged, the spears can be thrown forward with a very short range, but an immense amount of damage, usually killing anything it touches that isn’t at least a mid-boss. His bomb is a screen-filling lightning. Not related to the other robot samurai named Hagane.
 
 ![](https://media.giphy.com/media/BctJubZuzantk7joUA/giphy.gif)
 >*Katana's standard attack*
@@ -415,6 +420,8 @@ If the player touches an enemy ship, he will drop one power-up shot item and wil
 
 ## Sho
 
+Sho rapidly throws blades directly forward and his familiar is a pair of magic mirrors with the image of his beloved in them. When charged, the mirrors will stay in place wherever the button was released and fire beams forward continually for a few seconds. For his bomb attack, he sends a massive hail of giant swords at his enemies.
+
 ![](https://media.giphy.com/media/2aSmqXJvmASIeLS26p/giphy.gif)
 >*Sho's standard attack*
 
@@ -422,6 +429,8 @@ If the player touches an enemy ship, he will drop one power-up shot item and wil
 >*Sho's powerful attack*
 
 ## Junis
+Junis is similar to Sho, but she throws kunai and shuriken in a three-way spread. Unfortunately, the spread gives her some really big blind spots and it’s nearly impossible to focus your attack power on a single target long enough to kill it. Her charge attack calls upon Socrates, who breathes flames directly forward. Her bomb attack is a cinematic cherry blossom storm that showcases her preening for the audience.
+
 ![](https://media.giphy.com/media/27IZf70EK8Ho3Su67Q/giphy.gif)
 >*Junis' standard attack*
 
@@ -429,6 +438,8 @@ If the player touches an enemy ship, he will drop one power-up shot item and wil
 >*Junis' powerful attack*
 
 ## Ayin
+Although his main weapons are his arrows, his familiar is a floating sword that shoots energy waves. His special attack shoots out an enlarged projection across the screen.
+
 ![](https://media.giphy.com/media/enrKfa87nYPBs5zzfX/giphy.gif)
 >*Ayin's standard attack*
 
