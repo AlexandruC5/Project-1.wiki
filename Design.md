@@ -361,3 +361,42 @@ There are two types of routes that the user can choose once he reachs the final 
 ![](http://www.vgmuseum.com/end/arcade/c/tengtengai-ayin9.png)
 ![](http://www.vgmuseum.com/end/arcade/c/tengtengai-ayin10.png)
 
+
+# Analysis of each level
+
+## Enemies:
+
+*  **Temple's stage**
+
+* **Water's stage**
+
+* **Forest's stage**
+
+* **Air's stage**
+
+* **Final stage**
+
+* **Routes**
+
+* **MIDBOSSES**
+
+* **BOSSES**
+
+## Items:
+
+# Gameplay
+
+## Miko
+
+## Tengai
+
+## Katana
+
+## Sho
+
+## Junis
+
+## Ayin
+
+# Controls
+
