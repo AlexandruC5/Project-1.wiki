@@ -410,6 +410,8 @@ If the player touches an enemy ship, he will drop one power-up shot item and wil
 ![](https://media.giphy.com/media/8L0xT62Q0Nygvo7Euu/giphy.gif)
 
 ## Junis
+![](https://media.giphy.com/media/27IZf70EK8Ho3Su67Q/giphy.gif)
+![](https://media.giphy.com/media/3BZV0IVMydlA2U3pA8/giphy.gif)
 
 ## Ayin
 
