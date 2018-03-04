@@ -364,8 +364,8 @@ There are two types of routes that the user can choose once he reachs the final 
 
 # Analysis of each level
 
-* 2.1 [Enemies]
-* 2.2 [Items]
+* 2.1 [Enemies](https://github.com/AlexandruC5/Project-1/wiki/Design#enemies)
+* 2.2 [Items](https://github.com/AlexandruC5/Project-1/wiki/Design#items)
 
 
 ## Enemies:
