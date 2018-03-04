@@ -421,7 +421,7 @@ There are two types of routes that the user can choose once he reachs the final 
 | ![](https://raw.githubusercontent.com/CarlosUPC/P1-Game/master/docs/enemies/Water/mame64%202018-03-04%2018-00-53-04.bmp)| Red ship | ---- | ---- | ----- | ---- |
 ![](https://raw.githubusercontent.com/CarlosUPC/P1-Game/master/docs/enemies/Water/mame64%202018-03-04%2014-33-34-26.bmp) | Green ship | ---- | ---- | ----- |----| 
 | ![](https://raw.githubusercontent.com/CarlosUPC/P1-Game/master/docs/enemies/Water/mame64%202018-03-04%2014-33-30-28.bmp) | Green rooster ship | --- | ---- | ---- | ----- | 
-| ![](https://raw.githubusercontent.com/CarlosUPC/P1-Game/master/docs/enemies/Water/mame64%202018-03-04%2014-33-47-27.bmp) | Samurai robot | --- | ---- | ---- | ----- | 
+| ![](https://raw.githubusercontent.com/CarlosUPC/P1-Game/master/docs/enemies/Water/mame64%202018-03-04%2014-33-47-27.bmp) | Samurai cannonmen | --- | ---- | ---- | ----- | 
 | ![](https://raw.githubusercontent.com/CarlosUPC/P1-Game/master/docs/enemies/Water/mame64%202018-03-04%2018-00-55-04.bmp) | Oriental genie | --- | ---- | ---- | ----- | 
 | ![](https://raw.githubusercontent.com/CarlosUPC/P1-Game/master/docs/enemies/Water/mame64%202018-03-04%2018-01-44-89.bmp) | Robot Fish| --- | ---- | ---- | ----- | 
 | ![](https://raw.githubusercontent.com/CarlosUPC/P1-Game/master/docs/enemies/Water/mame64%202018-03-04%2018-01-51-27.bmp) |BOSS: TURTLETANK | --- | ---- | ---- | ----- | 
@@ -449,7 +449,7 @@ There are two types of routes that the user can choose once he reachs the final 
 | --- | ---| --- | ---- | ---- | ----- | 
 | ![](https://raw.githubusercontent.com/CarlosUPC/P1-Game/master/docs/enemies/Air/mame64%202018-03-04%2017-58-23-06.bmp) | Double dagger drone | --- | ---- | ---- | ----- | 
 | ![](https://raw.githubusercontent.com/CarlosUPC/P1-Game/master/docs/enemies/Air/mame64%202018-03-04%2017-58-29-92.bmp) | Bee drone | --- | ---- | ---- | ----- | 
-| ![](https://raw.githubusercontent.com/CarlosUPC/P1-Game/master/docs/enemies/Air/mame64%202018-03-04%2017-58-32-92.bmp) | samurai archer | --- | ---- | ---- | ----- | 
+| ![](https://raw.githubusercontent.com/CarlosUPC/P1-Game/master/docs/enemies/Air/mame64%202018-03-04%2017-58-32-92.bmp) | Samurai archer | --- | ---- | ---- | ----- | 
 | ![](https://raw.githubusercontent.com/CarlosUPC/P1-Game/master/docs/enemies/Air/mame64%202018-03-04%2016-47-13-50.bmp) | Death's ship | --- | ---- | ---- | ----- | 
 | ![](https://raw.githubusercontent.com/CarlosUPC/P1-Game/master/docs/enemies/Air/mame64%202018-03-04%2017-59-50-70.bmp) | Balloon | --- | ---- | ---- | ----- | 
 | ![](https://raw.githubusercontent.com/CarlosUPC/P1-Game/master/docs/enemies/Air/mame64%202018-03-04%2017-59-54-61.bmp) | Crystal Gunner | --- | ---- | ---- | ----- | 
