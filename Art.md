@@ -93,6 +93,8 @@ Tengai art mood sets in mainly of science fiction or science fantasy genre that 
 
 # Level Art
 
+## First Three Random Levels
+
 First of all, after we have chosen a character, the system randomly selects one of the four possible maps. During the game, we will only play in a total of three, chosen randomly.
 
 ### Forest
@@ -102,3 +104,10 @@ First of all, after we have chosen a character, the system randomly selects one 
 ### Water
 
 ### Air
+
+## 4th Level (MID-BOSSES BATTLE)
+
+### Feudal Japan
+
+
+
