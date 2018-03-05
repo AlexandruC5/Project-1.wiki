@@ -13,7 +13,7 @@ Tengai art mood basicly
 ### PCB Manual
 
 ### Instruction Material
-![](http://gamaboy.ken-shin.net/1121-/1170-ML-Sengoku/96-age52.jpg "" {width=40px height=400px})
+
 
 <img src="http://gamaboy.ken-shin.net/1121-/1170-ML-Sengoku/96-age52.jpg" width="1800">
 
