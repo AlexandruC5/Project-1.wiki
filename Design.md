@@ -600,6 +600,8 @@ The controls of the game are very simple and intuitive which get familiar quickl
  
 ![](http://www.gamesdatabase.org/Media/SYSTEM/Arcade/Controls/Big/Controls_Sengoku_Blade-_Sengoku_Ace_Episode_II_-_Tengai_-_1996_-_Psikyo.png)
 
+![](https://scontent-sea1-1.cdninstagram.com/vp/795944bbd2459eaff527a73d47f16942/5B35E56F/t51.2885-15/e35/26337016_864865330373324_2717168578292875264_n.jpg?ig_cache_key=MTY5OTM5Mjk5MzU4ODIzODEwOQ%3D%3D.2)
+
 
 
 
