@@ -1,6 +1,8 @@
 
 1. [Art Style](https://github.com/AlexandruC5/Project-1/wiki/Artt#art-style)
+
 2. [Sprites](https://github.com/AlexandruC5/Project-1/wiki/Art/_edit#sprites)
+
 3. [Level Art](https://github.com/AlexandruC5/Project-1/wiki/Art/_edit#level-art)
 
 
@@ -11,7 +13,17 @@ Tengai art mood basicly
 
 ## *Concept Art*
 
-### ArtWork
+1.1. [Artwork](https://github.com/AlexandruC5/Project-1/wiki/Art#artwork)
+
+1.2. [Sketches](https://github.com/AlexandruC5/Project-1/wiki/Art#sketches)
+
+1.3. [Instruction Material](https://github.com/AlexandruC5/Project-1/wiki/Art#instruction-material)
+
+1.4. [Promotion Material](https://github.com/AlexandruC5/Project-1/wiki/Art#promotion-material)
+
+1.5. [Additional Illustrations](https://github.com/AlexandruC5/Project-1/wiki/Art#additional-illustrations)
+
+### Artwork
 
 * **Characters**
 
