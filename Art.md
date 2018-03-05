@@ -105,9 +105,28 @@ First of all, after we have chosen a character, the system randomly selects one 
 
 ### Air
 
-## 4th Level (MID-BOSSES BATTLE)
+## Mid-boss Levels
+
+This are the previous levels which player must beat several mid-bosses before choose a different path.
 
 ### Feudal Japan
 
+###  Feudal Castle
+
+## *"Break Through The Front Gate"* Route: Two Last Levels (Alternative Ending)
+
+If the player chooses first route, he will enter to this final levels.
+
+### Outside Castle
+
+### Inside Castle
+
+## *"The Secret Passage At The Botto"*  Route: Two Last Levels (Alternative Ending)
+
+If the player chooses first route, he will enter to this final levels.
+
+### Outside Castle
+
+### Inside Castle
 
 
