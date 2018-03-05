@@ -1,14 +1,14 @@
-# Tengai/Sengoku Blade Ace II
-**Genre:** Scrolling Shoot 'em up.
+# # Tengai/Sengoku Blade Ace II
+## **Genre:** Scrolling Shoot 'em up.
 
-**Similar Games:** Samurai Aces, Strikers 1945 1 and 2, Gunbird 2, Last Resort and Terra Diver. 
+## **Similar Games:** Samurai Aces, Strikers 1945 1 and 2, Gunbird 2, Last Resort and Terra Diver. 
 
-**Market Positioning:** The games was released for arcade Machines, so it was positioned as a 
+## **Market Positioning:** The games was released for arcade Machines, so it was positioned as a 
 challenging game that could make a lot of people leave all their coins into the machine. 
 
-**History of the Game** The Game was released in 1996 as a sequel, It is set in a fanstasy version of the Sengoku Ace.
+## **History of the Game** The Game was released in 1996 as a sequel, It is set in a fanstasy version of the Sengoku Ace.
 
-**Technical Profile:** 
+## **Technical Profile:** 
 
 Of the first generation of games of the company Pshikyo, the game arose for the recreational machines of that moment, between 1993 and 1996.
 
