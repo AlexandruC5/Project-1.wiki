@@ -43,6 +43,9 @@ As a microprocessor, they used the **Z80**, an 8-bit microprocessor, register-me
 
 The first versions worked at 2.5 MHz. **The most used version was the Z80A** operating at 3.58 MHz (one quarter of the PAL or NTSC frequency) being the factory speed of 4.2 MHz.
 
+![Z80](https://github.com/AlexandruC5/Project-1/blob/master/docs/Ic-photo-zilog-Z0840008PSC-Z80-CPU%20(1).png)        
+>*Z80 Image*
+
 The Z80 had eight fundamental improvements over the Intel 8080:
 
 * An improved set of instructions, including the new IX and IY index registers and the instructions needed to manage them.
