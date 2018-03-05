@@ -113,7 +113,7 @@ This are the previous levels which player must beat several mid-bosses before ch
 
 ###  Feudal Castle
 
-## *"Break Through The Front Gate"* Route: Two Last Levels (Alternative Ending)
+## "Break Through The Front Gate" Route: Two Last Levels (Alternative Ending)
 
 If the player chooses first route, he will enter to this final levels.
 
@@ -121,7 +121,7 @@ If the player chooses first route, he will enter to this final levels.
 
 ### Inside Castle
 
-## *"The Secret Passage At The Botto"*  Route: Two Last Levels (Alternative Ending)
+## "The Secret Passage At The Botto" Route: Two Last Levels (Alternative Ending)
 
 If the player chooses first route, he will enter to this final levels.
 
