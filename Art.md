@@ -29,16 +29,13 @@ Tengai art mood basicly
 ### PCB Manual
 
 ### Instruction Material
-
-
 <img src="http://gamaboy.ken-shin.net/1121-/1170-ML-Sengoku/96-age52.jpg" width="1800">
 
 ### Promotion Material
 ![](https://i.ytimg.com/vi/-FMBPFBQXD4/maxresdefault.jpg)
 ![](https://github.com/CarlosUPC/P1-Game/blob/master/docs/Captura%20de%20pantalla%20(60).png)
 
-#Fan Art
-
+### Fan Art
 ![](https://scontent-sea1-1.cdninstagram.com/vp/d41f5751483c03b56446440347d424c6/5B34C2D2/t51.2885-15/e35/15876374_1805721929682207_6402890541402423296_n.jpg?se=7&ig_cache_key=MTQyMTc5Nzk0NTQ4NTgxOTM4NA%3D%3D.2)
 
 ![](https://scontent-sea1-1.cdninstagram.com/vp/45f09c32048e5129066228c98ec09d2b/5B4A0162/t51.2885-15/e35/16583811_378909462489971_2986639748476436480_n.jpg?se=7&ig_cache_key=MTQ0OTM2OTQ3NzE3OTc0MTI0Ng%3D%3D.2)
