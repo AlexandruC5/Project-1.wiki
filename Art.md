@@ -15,6 +15,8 @@ Tengai art mood basicly
 ### Instruction Material
 ![](http://gamaboy.ken-shin.net/1121-/1170-ML-Sengoku/96-age52.jpg "" {width=40px height=400px})
 
+<img src="http://gamaboy.ken-shin.net/1121-/1170-ML-Sengoku/96-age52.jpg" width="1800">
+
 ### Promotion Material
 ![](https://i.ytimg.com/vi/-FMBPFBQXD4/maxresdefault.jpg)
 
