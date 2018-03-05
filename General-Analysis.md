@@ -19,6 +19,7 @@ These arcade machines, worked with two processors:
 The **68EC020** and as optional MCU, the **PIC16C57**.
 
 On this CPU only 5 titles worked:
+
 * Battle K-Road
 * Gunbird
 * Sengoku Ace / Samurai Aces
@@ -26,11 +27,13 @@ On this CPU only 5 titles worked:
 * 1945 Strikers
 
 **Microprocessor:**
+
 As a microprocessor, they used the **Z80**, an 8-bit microprocessor, register-memory, designed to be compatible with a level of code with Intel 8080, so that most of the programs for the 8080 worked on it, especially the operating system CP / M.
 
 The first versions worked at 2.5 MHz. **The most used version was the Z80A** operating at 3.58 MHz (one quarter of the PAL or NTSC frequency) being the factory speed of 4.2 MHz.
 
 The Z80 had eight fundamental improvements over the Intel 8080:
+
 * An improved set of instructions, including the new IX and IY index registers and the instructions needed to manage them.
 * Two registers banks that can be changed quickly to accelerate the response to interruptions.
 * Instructions for block movement, block I / O and byte search.
@@ -42,12 +45,15 @@ The Z80 had eight fundamental improvements over the Intel 8080:
 * A special type of reboot that only restarts the program counter so that the Z80 can be used in an ICE development system (circuit emulator).
 
 **Sound chip:**
+
 The sound chips are about two combinations:
+
 The **Z80A + YM2610** or the **LZ8420M (Z80 core) + YMF286-K**
 
 For example, the Yamaha YM2151, also known as the OP-M (M-Type FM Operator), has **eight voices, with four operators per voice**.
 
 The sound chip could be customized with other sound chips like:
+
 * PS2001B
 * PS3103
 * PS3204
