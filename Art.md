@@ -13,7 +13,7 @@ Tengai art mood basicly
 
 
 ![](https://static.giantbomb.com/uploads/original/8/86598/1311326-tji_040.jpg)
-
+![](https://static.giantbomb.com/uploads/original/8/86598/1316158-057___sengoku_blade.jpg)
 
 
 ### PCB Manual
