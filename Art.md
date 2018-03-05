@@ -1,3 +1,9 @@
+
+1. [Art Style](https://github.com/AlexandruC5/Project-1/wiki/Artt#art-style)
+2. [Sprites](https://github.com/AlexandruC5/Project-1/wiki/Art/_edit#sprites)
+3. [Level Art](https://github.com/AlexandruC5/Project-1/wiki/Art/_edit#level-art)
+
+
 # Art Style
 
 Tengai art mood basicly
@@ -63,4 +69,4 @@ Tengai art mood basicly
 
 # Sprites
 
-#Level Art
+# Level Art
