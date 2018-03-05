@@ -1,9 +1,9 @@
 
-1. [Art Style](https://github.com/AlexandruC5/Project-1/wiki/Artt#art-style)
+1. [Art Style](https://github.com/AlexandruC5/Project-1/wiki/Art#art-style)
 
-2. [Sprites](https://github.com/AlexandruC5/Project-1/wiki/Art/_edit#sprites)
+2. [Sprites](https://github.com/AlexandruC5/Project-1/wiki/Art#sprites)
 
-3. [Level Art](https://github.com/AlexandruC5/Project-1/wiki/Art/_edit#level-art)
+3. [Level Art](https://github.com/AlexandruC5/Project-1/wiki/Art#level-art)
 
 
 # Art Style
