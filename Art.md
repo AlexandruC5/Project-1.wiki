@@ -12,7 +12,11 @@ Tengai art mood basicly
 
 ![](http://www.hardcoregaming101.net/wp-content/uploads/2017/12/bladeart-a9.png)
 >*Sho's Art*
+![]()
+>*Tengai's Art*
 
+![](https://mywaifulist.s3-us-west-1.amazonaws.com/waifus/5924/efddc5e99da6b8719cfdbd4e78090b6e6d537c49245049fffc0842523fa4d394_thumb.png)
+>*Junis's Art*
 
 ![](https://static.giantbomb.com/uploads/original/8/86598/1311326-tji_040.jpg)
 ![](https://static.giantbomb.com/uploads/original/8/86598/1316158-057___sengoku_blade.jpg)
