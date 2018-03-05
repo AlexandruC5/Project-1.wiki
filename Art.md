@@ -56,6 +56,7 @@ Tengai art mood basicly
 ![](https://github.com/CarlosUPC/P1-Game/blob/master/docs/Captura%20de%20pantalla%20(69).png)
 >*Kuro's Art*
 
+[Return to Concept Art](https://github.com/AlexandruC5/Project-1/wiki/Art#concept-art)
 
 ### Sketches
 
@@ -64,12 +65,18 @@ Tengai art mood basicly
 ![](https://static.giantbomb.com/uploads/original/8/86598/1316158-057___sengoku_blade.jpg)
 ![](http://www.hardcoregaming101.net/wp-content/uploads/2017/12/bladeart-a6.png)
 
+[Return to Concept Art](https://github.com/AlexandruC5/Project-1/wiki/Art#concept-art)
+
 ### Instruction Material
 <img src="http://gamaboy.ken-shin.net/1121-/1170-ML-Sengoku/96-age52.jpg" width="1800">
+
+[Return to Concept Art](https://github.com/AlexandruC5/Project-1/wiki/Art#concept-art)
 
 ### Promotion Material
 ![](https://i.ytimg.com/vi/-FMBPFBQXD4/maxresdefault.jpg)
 ![](https://github.com/CarlosUPC/P1-Game/blob/master/docs/Captura%20de%20pantalla%20(60).png)
+
+[Return to Concept Art](https://github.com/AlexandruC5/Project-1/wiki/Art#concept-art)
 
 ### Additional Illustrations
 
@@ -78,6 +85,8 @@ Tengai art mood basicly
 ![](https://scontent-sea1-1.cdninstagram.com/vp/45f09c32048e5129066228c98ec09d2b/5B4A0162/t51.2885-15/e35/16583811_378909462489971_2986639748476436480_n.jpg?se=7&ig_cache_key=MTQ0OTM2OTQ3NzE3OTc0MTI0Ng%3D%3D.2)
 
 ![](https://static.giantbomb.com/uploads/original/8/86598/1316155-069___sengoku_blade.jpg)
+
+[Return to Concept Art](https://github.com/AlexandruC5/Project-1/wiki/Art#concept-art)
 
 # Sprites
 
