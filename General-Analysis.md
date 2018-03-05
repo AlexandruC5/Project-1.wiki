@@ -13,7 +13,9 @@ challenging game that could make a lot of people leave all their coins into the 
 Of the first generation of games of the company Pshikyo, the game arose for the recreational machines of that moment, between 1993 and 1996.
 
 **Arcade CPU:**
+
 These arcade machines, worked with two processors:
+
 The **68EC020** and as optional MCU, the **PIC16C57**.
 
 On this CPU only 5 titles worked:
