@@ -8,8 +8,9 @@ Tengai art mood basicly
 ### ArtWork
 
 ![](http://www.hardcoregaming101.net/wp-content/uploads/2017/12/bladeart-a4.png)
+>*Miko's Art*
 ![](http://www.hardcoregaming101.net/wp-content/uploads/2017/12/bladeart-a9.png)
-
+>*Sho's Art*
 
 
 ![](https://static.giantbomb.com/uploads/original/8/86598/1311326-tji_040.jpg)
