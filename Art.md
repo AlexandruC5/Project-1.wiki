@@ -123,7 +123,7 @@ If the player chooses first route, he will enter to this final levels.
 
 ## "The Secret Passage At The Botto" Route: Two Last Levels (Alternative Ending)
 
-If the player chooses first route, he will enter to this final levels.
+If the player chooses second route, he will enter to this final levels.
 
 ### Outside Castle
 
