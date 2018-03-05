@@ -34,6 +34,9 @@ On this CPU only 5 titles worked:
 * Sengoku Blade: Sengoku Ace Episode II / Tengai
 * 1945 Strikers
 
+![CPU](https://github.com/AlexandruC5/Project-1/blob/master/docs/s1945_pcb.jpg)        
+>*CPU Image* 
+
 **Microprocessor:**
 
 As a microprocessor, they used the **Z80**, an 8-bit microprocessor, register-memory, designed to be compatible with a level of code with Intel 8080, so that most of the programs for the 8080 worked on it, especially the operating system CP / M.
