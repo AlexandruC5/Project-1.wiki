@@ -8,7 +8,9 @@ challenging game that could make a lot of people leave all their coins into the 
 
 **History of the Game** The Game was released in 1996 as a sequel, It is set in a fanstasy version of the Sengoku Ace.
 
-**Technical Profile:** Of the first generation of games of the company Pshikyo, the game arose for the recreational machines of that moment, between 1993 and 1996.
+**Technical Profile:** 
+
+Of the first generation of games of the company Pshikyo, the game arose for the recreational machines of that moment, between 1993 and 1996.
 
 **Arcade CPU:**
 These arcade machines, worked with two processors:
