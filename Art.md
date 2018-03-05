@@ -91,6 +91,8 @@ Tengai art mood sets in mainly of science fiction or science fantasy genre that 
 
 # Sprites
 
+In Progress
+
 # Level Art
 
 ## First Three Random Levels
