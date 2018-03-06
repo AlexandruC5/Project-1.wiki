@@ -106,8 +106,16 @@ In Progress
 
 ## First Three Random Levels
 
-First of all, after we have chosen a character, the system randomly selects one of the four possible maps. During the game, we will only play in a total of three, chosen randomly.
+Overall all the levels have the same style and colour saturation but they differ from each other in details. In fact, in the second loop of the game there's a colour change in all the levels to indicate that the difficulty has been increased.
 
+First of all, the first three levels fo Tengai are random levels so, after we have chosen a character, the game's system  randomly selects three of the four possible levels and distributes them in a messy manner. That it makes that visual narrative of each stage expressed with art keep away from his plotline In summary, during the game we will only play in a total of three levels, chosen randomly. 
+
+But the last two route's levels intensify his cyberpunk thematic with awesome robot samurai bosses blended with impressive feudal architecture building from Japan and it gives you a sensation of increased difficulty. Except the last level, the most levels are different because each one of them have a environmental thematic with particulary details but they coincide with the same saturation and hue color. 
+
+It may be that anyone of three first random levels change its background color to a  red's hue. In the Level analysis there are any visual examples that confirm this.
+Finally, in the second loop of the game there is a change in some enemy to a blue or violet color's hue.
+
+ 
 ### Forest
 
 ![](https://raw.githubusercontent.com/CarlosUPC/P1-Game/master/docs/ezgif.com-resize.bmp) ![](https://github.com/CarlosUPC/P1-Game/blob/master/docs/forest.bmp)
