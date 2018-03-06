@@ -150,7 +150,7 @@ You can check the map of this level.
 
 ### Air
 
-At the beginning of this level, the mainly colors are grey representing the clouds and green representing the forest with low saturation that it can contrast with a saturated enemy colors. Later, when the player ascends until cross the clouds, the background colors start to increase in saturation that it gives a scenario with a tonal contrast because most of enemy colors are loud and warm.
+At the beginning of this level, the mainly colors are grey representing the clouds and green representing the forest with low saturation that it can contrast with a saturated enemies colors. Later, when the player ascends until cross the clouds, the background colors start to increase in saturation that it gives a scenario with a tonal contrast because most of enemy colors are loud and warm.
 
 
 You can check the map of this level. 
