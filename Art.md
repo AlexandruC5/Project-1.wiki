@@ -103,6 +103,8 @@ First of all, after we have chosen a character, the system randomly selects one 
 
 ### Forest
 
+![](https://raw.githubusercontent.com/CarlosUPC/P1-Game/master/docs/ezgif.com-resize.bmp)
+
 ### Temple
 
 ### Water
