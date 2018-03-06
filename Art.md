@@ -5,7 +5,9 @@
 
 3. [Level Art](https://github.com/AlexandruC5/Project-1/wiki/Art#level-art)
    * [Forest](https://github.com/AlexandruC5/Project-1/wiki/Art#forest)
-
+   * [Temple](https://github.com/AlexandruC5/Project-1/wiki/Art#temple)
+   * [Water](https://github.com/AlexandruC5/Project-1/wiki/Art#water)
+   * [Air](https://github.com/AlexandruC5/Project-1/wiki/Art#air)
 
 # Art Style
 
