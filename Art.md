@@ -135,9 +135,11 @@ This are the previous levels which player must beat several mid-bosses before ch
 
 If the player chooses first route, he will enter to this final levels.
 
-### Outside Castle
+### Mecha's Stage
+![](https://raw.githubusercontent.com/CarlosUPC/P1-Game/master/docs/outside.bmp) ![](https://github.com/CarlosUPC/P1-Game/blob/master/docs/outside%20(2).bmp)
 
 ### Inside Castle
+![](https://github.com/CarlosUPC/P1-Game/blob/master/docs/Inside%20(2).bmp) ![](https://github.com/CarlosUPC/P1-Game/blob/master/docs/Inside.bmp)
 
 ## "The Secret Passage At The Bottom" Route: Two Last Levels (Alternative Ending)
 
