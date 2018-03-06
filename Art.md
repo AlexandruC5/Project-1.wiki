@@ -118,11 +118,16 @@ Finally, in the second loop of the game there is a change in some enemy to a blu
  
 ### Forest
 
-At this stage, it's using a archived tonal contrast with tree's brown color and grass' green color combinated with a degraded green tones fo the background that it gives profundity to game. The stage has a tipical feudal thematic from Japan with the view of traditional japan elements like its temples at the beginning of level. Then, you enter to the forest area where you end up facing the boss of stage who gets a lot of priority with his warm orange color tone that stand out above degraded background.
+At this stage, it's using a archived tonal contrast with tree's brown color and grass' green color combinated with a degraded green tones fo the background that it gives profundity to game. The stage has a tipical feudal thematic from Japan with the view of traditional japan elements like its temples at the beginning of level. Then, you enter to the forest area where you end up facing the boss of stage who gets a lot of priority with his warm orange color tone that stand out above degraded background. As we mentioned before, this level also have different background color hue.
 
 ![](https://raw.githubusercontent.com/CarlosUPC/P1-Game/master/docs/ezgif.com-resize.bmp) ![](https://github.com/CarlosUPC/P1-Game/blob/master/docs/forest.bmp)
 
 ### Temple
+
+The Temple's stage is symbolized culturally in a traditional architecture building from feudal Japan that uses at beginning of level a simple palette of grey and brown color's hue to represent it. The enemy colors inside temple have not got contrast with the temple's background because they are colored with a blen fo red and orange colors to represent infernal enemies that curiosity fits with its steampunk machine theme. Then, when you enter to the hell area untill battle boss, a variety of red and orange color shades is used that cause a visual enrichment that makes you situate in hell itself.
+
+
+
 ![](https://github.com/CarlosUPC/P1-Game/blob/master/docs/Temple.bmp) [](https://github.com/CarlosUPC/P1-Game/blob/master/docs/temple2.bmp) ![](https://github.com/CarlosUPC/P1-Game/blob/master/docs/temple2.bmp)
 
 ### Water
