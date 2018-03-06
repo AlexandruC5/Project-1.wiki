@@ -149,6 +149,12 @@ You can check the map of this level.
 ![](https://github.com/CarlosUPC/P1-Game/blob/master/docs/Water.bmp) ![](https://github.com/CarlosUPC/P1-Game/blob/master/docs/water2.bmp)
 
 ### Air
+
+At the beginning of this level, the mainly colors are grey representing the clouds and green representing the forest with low saturation that it can contrast with a saturated enemy colors. Later, when the player ascends until cross the clouds, the background colors start to increase in saturation that it gives a scenario with a tonal contrast because most of enemy colors are loud and warm.
+
+
+You can check the map of this level. 
+
 ![](https://github.com/CarlosUPC/P1-Game/blob/master/docs/Air.bmp) ![](https://github.com/CarlosUPC/P1-Game/blob/master/docs/air2.bmp)
 
 ## Mid-boss Level
