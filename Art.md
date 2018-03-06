@@ -106,7 +106,7 @@ First of all, after we have chosen a character, the system randomly selects one 
 ![](https://raw.githubusercontent.com/CarlosUPC/P1-Game/master/docs/ezgif.com-resize.bmp) ![](https://github.com/CarlosUPC/P1-Game/blob/master/docs/forest.bmp)
 
 ### Temple
-![](https://github.com/CarlosUPC/P1-Game/blob/master/docs/Temple.bmp) [](https://github.com/CarlosUPC/P1-Game/blob/master/docs/temple2.bmp)
+![](https://github.com/CarlosUPC/P1-Game/blob/master/docs/Temple.bmp) [](https://github.com/CarlosUPC/P1-Game/blob/master/docs/temple2.bmp) ![](https://github.com/CarlosUPC/P1-Game/blob/master/docs/temple2.bmp)
 
 ### Water
 ![](https://github.com/CarlosUPC/P1-Game/blob/master/docs/Water.bmp) ![](https://github.com/CarlosUPC/P1-Game/blob/master/docs/water2.bmp)
