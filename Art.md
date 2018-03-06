@@ -122,6 +122,7 @@ This are the previous levels which player must beat several mid-bosses before ch
 ![](https://github.com/CarlosUPC/P1-Game/blob/master/docs/Moon.bmp) ![](https://github.com/CarlosUPC/P1-Game/blob/master/docs/moon%202.bmp)
 
 ###  Feudal Castle
+![](https://github.com/CarlosUPC/P1-Game/blob/master/docs/castle%20feudal.png) ![](https://github.com/CarlosUPC/P1-Game/blob/master/docs/caste%20feudal.png)
 
 ## "Break Through The Front Gate" Route: Two Last Levels (Alternative Ending)
 
