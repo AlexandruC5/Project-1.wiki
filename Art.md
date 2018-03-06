@@ -8,7 +8,8 @@
    * [Temple](https://github.com/AlexandruC5/Project-1/wiki/Art#temple)
    * [Water](https://github.com/AlexandruC5/Project-1/wiki/Art#water)
    * [Air](https://github.com/AlexandruC5/Project-1/wiki/Art#air)
-
+   * [Feudal City](https://github.com/AlexandruC5/Project-1/wiki/Art#feudal-city)
+   * [Feudal Castle](https://github.com/AlexandruC5/Project-1/wiki/Art#feudal-castle)
 # Art Style
 
 Tengai art mood sets in mainly of science fiction or science fantasy genre that incorporates technology and aesthetic designs, very similar to steampunk genre but inspirated in a feudal  Japan era and environmental features related to traditional Japan age. This blend makes a game with interesting and original methods of fight and combat styles with the combination of martials arts, steam-driven weapons, different type of warrior like samurais and ninjas, and a plotline story that provides content and gives meaning to art game. The game contributes with small humoristic details that stand out in certain characters and give more familiar art mood.
@@ -121,7 +122,7 @@ First of all, after we have chosen a character, the system randomly selects one 
 
 This are the previous levels which player must beat several mid-bosses before choose a different path.
 
-### Feudal Japan 
+### Feudal City
 ![](https://github.com/CarlosUPC/P1-Game/blob/master/docs/Moon.bmp) ![](https://github.com/CarlosUPC/P1-Game/blob/master/docs/moon%202.bmp)
 
 ###  Feudal Castle
