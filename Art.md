@@ -106,16 +106,20 @@ First of all, after we have chosen a character, the system randomly selects one 
 ![](https://raw.githubusercontent.com/CarlosUPC/P1-Game/master/docs/ezgif.com-resize.bmp)
 
 ### Temple
+![](https://github.com/CarlosUPC/P1-Game/blob/master/docs/Temple.bmp)
 
 ### Water
+![](https://github.com/CarlosUPC/P1-Game/blob/master/docs/Water.bmp)
 
 ### Air
+![](https://github.com/CarlosUPC/P1-Game/blob/master/docs/Air.bmp)
 
-## Mid-boss Levels
+## Mid-boss Level
 
 This are the previous levels which player must beat several mid-bosses before choose a different path.
 
-### Feudal Japan
+### Feudal Japan 
+![](https://github.com/CarlosUPC/P1-Game/blob/master/docs/Moon.bmp)
 
 ###  Feudal Castle
 
