@@ -143,8 +143,11 @@ If the player chooses first route, he will enter to this final levels.
 
 If the player chooses second route, he will enter to this final levels.
 
-### Outside Castle
+### Dungeon's Stage
+![](https://github.com/CarlosUPC/P1-Game/blob/master/docs/Dungeon%20stage.bmp) ![](https://github.com/CarlosUPC/P1-Game/blob/master/docs/dungeon2.bmp)
 
-### Inside Castle
+### Santuary's Stage
+![](https://github.com/CarlosUPC/P1-Game/blob/master/docs/Santuary.bmp)
+![](https://github.com/CarlosUPC/P1-Game/blob/master/docs/santuary2.bmp)
 
 
