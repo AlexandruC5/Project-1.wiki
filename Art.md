@@ -4,6 +4,7 @@
 2. [Sprites](https://github.com/AlexandruC5/Project-1/wiki/Art#sprites)
 
 3. [Level Art](https://github.com/AlexandruC5/Project-1/wiki/Art#level-art)
+   * [Forest](https://github.com/AlexandruC5/Project-1/wiki/Art#forest)
 
 
 # Art Style
