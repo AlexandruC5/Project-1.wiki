@@ -187,12 +187,18 @@ If the player chooses first route, he will enter to this final levels.
 
 ### Mecha's Stage
 
- This level uses very basic color palette of brown and gray representing stone structures
+In this level, the player starts on the outskirts of the castle and after defeat some first enemies, he ends up entering inside a engineering zone full of steampunk machines and where we can observe so many nuts machines working. It's an industrial workplace using a variety of shades of grey and brown to represent it. The use of colors in this level is a bit different than another ones by using a chromatic palette of browns and especially grey to make more real the place. Also in the final of this level there is a zone with stone walls that uses this time a basic palette of greys to represent it.
+
 
 ![](https://raw.githubusercontent.com/CarlosUPC/P1-Game/master/docs/outside.bmp) ![](https://github.com/CarlosUPC/P1-Game/blob/master/docs/outside%20(2).bmp)
 
 ### Inside Castle (FINAL STAGE)
+
+The stage is set indoors of castle where the player after defeat some first enemies ends up facing against the final boss (Sho's father). It uses mainly a blend of a variety of brown and red to represent the indoors and main hall that makes great tonal contrast with a loud and saturated violet color tone of some enemies (like ninja enemies in the visual example). During the fight, there is a plane change that ends up in a sky battle with the moon at the background. In this way, it generates a different lighting contrast between the dark blue tones of sky and shiny yellow tones representing the moon that makes the combat more trascendental and meaningful, worthy of being the final fight.
+
+
 ![](https://github.com/CarlosUPC/P1-Game/blob/master/docs/Inside%20(2).bmp) ![](https://github.com/CarlosUPC/P1-Game/blob/master/docs/Inside.bmp)
+
 
 ## "The Secret Passage At The Bottom" Route: Two Last Levels (Alternative Ending)
 
