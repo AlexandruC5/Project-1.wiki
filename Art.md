@@ -188,7 +188,7 @@ If the player chooses first route, he will enter to this final levels.
 ### Mecha's Stage
 ![](https://raw.githubusercontent.com/CarlosUPC/P1-Game/master/docs/outside.bmp) ![](https://github.com/CarlosUPC/P1-Game/blob/master/docs/outside%20(2).bmp)
 
-### Inside Castle
+### Inside Castle (FINAL STAGE)
 ![](https://github.com/CarlosUPC/P1-Game/blob/master/docs/Inside%20(2).bmp) ![](https://github.com/CarlosUPC/P1-Game/blob/master/docs/Inside.bmp)
 
 ## "The Secret Passage At The Bottom" Route: Two Last Levels (Alternative Ending)
@@ -198,7 +198,7 @@ If the player chooses second route, he will enter to this final levels.
 ### Dungeon's Stage
 ![](https://github.com/CarlosUPC/P1-Game/blob/master/docs/Dungeon%20stage.bmp) ![](https://github.com/CarlosUPC/P1-Game/blob/master/docs/dungeon2.bmp)
 
-### Santuary's Stage
+### Santuary's Stage (FINAL STAGE)
 ![](https://github.com/CarlosUPC/P1-Game/blob/master/docs/Santuary.bmp)
 ![](https://github.com/CarlosUPC/P1-Game/blob/master/docs/santuary2.bmp)
 
