@@ -10,7 +10,7 @@ The game starts with a looped sequence presenting the production company, the de
 ![](https://github.com/CarlosUPC/P1-Game/blob/master/docs/UI/option1.png) ![](https://github.com/CarlosUPC/P1-Game/blob/master/docs/UI/option2.png)
 
 ## In Game
-![](https://github.com/CarlosUPC/P1-Game/blob/master/docs/UI/better%20in%20game.bmp)
+![](https://github.com/CarlosUPC/P1-Game/blob/master/docs/UI/ezgif.com-resize%20(21).bmp)
 
 ## Monologue Dialogues
 ![](https://github.com/CarlosUPC/P1-Game/blob/master/docs/UI/mon%20miko.jpg) ![](https://github.com/CarlosUPC/P1-Game/blob/master/docs/UI/mon2.jpg)
