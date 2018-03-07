@@ -33,10 +33,19 @@ In the HUD there are different things that we can talk about. At the top left co
 ![](https://github.com/CarlosUPC/P1-Game/blob/master/docs/UI/ezgif.com-resize%20(21).bmp)
 
 ## Monologue & Team Dialogues
+
+After completing each stage a dialogue box with the character user is playing appears. In this dialogue box the character talks to himself doing in this way a monologue. The cooperative mode has this dialogue box too but in this case, appears the two characters users are playings keeping a conversation which sometimes is a bit humorous.
+
 ![](https://github.com/CarlosUPC/P1-Game/blob/master/docs/UI/mon%20miko.jpg) ![](https://github.com/CarlosUPC/P1-Game/blob/master/docs/UI/mon2.jpg)
 
 ## Game Over & Scores
+
+When the player has lost all his lifes int the game, it will be appear the "Game Over" title with a transparent screen that contains advice and tips text for the next game and a "Continue?" title if you want to play another time. Below this screen there is a contdown of nine seconds to insert a coin and play again. If the player doesn't insert any coin the game  ends and a ranking screen appears with the last games he played where we can see so much information like score of each game.
+
 ![](https://github.com/CarlosUPC/P1-Game/blob/master/docs/UI/game%20over.bmp) ![](https://github.com/CarlosUPC/P1-Game/blob/master/docs/UI/Ranking.bmp)
 
 ## Game Completed & End
+
+When the player ends up the second loop, instead of appearing the respective ending according to chosed route, a blue screen appears with the "End" message that makes the user understand that he has completed the game with the character he played.
+
 ![](https://github.com/CarlosUPC/P1-Game/blob/master/docs/UI/End.bmp)
