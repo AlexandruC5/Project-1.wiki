@@ -5,7 +5,7 @@
 
 3. [In Game](https://github.com/AlexandruC5/Project-1/wiki/UI#in-game)
 
-4. [Monologue Dialogues](https://github.com/AlexandruC5/Project-1/wiki/UIt#monologue-dialogues)
+4. [Monologue & Team Dialogues](https://github.com/AlexandruC5/Project-1/wiki/UIt#monologue--team-dialogues)
 
 5. [Game Over & Scores](https://github.com/AlexandruC5/Project-1/wiki/UIt#game-over--scores)
 
@@ -29,7 +29,7 @@ The game starts with a looped sequence presenting the production company, the de
 ## In Game
 ![](https://github.com/CarlosUPC/P1-Game/blob/master/docs/UI/ezgif.com-resize%20(21).bmp)
 
-## Monologue Dialogues
+## Monologue & Team Dialogues
 ![](https://github.com/CarlosUPC/P1-Game/blob/master/docs/UI/mon%20miko.jpg) ![](https://github.com/CarlosUPC/P1-Game/blob/master/docs/UI/mon2.jpg)
 
 ## Game Over & Scores
