@@ -163,12 +163,22 @@ You can check the map of this level.
 
 ## Mid-boss Level
 
-This are the previous levels which player must beat several mid-bosses before choose a different path.
+This are the previous levels which player must beat several mid-bosses before choose a different path to go ahead.
 
 ### Feudal City
+
+The level starts in a traditional japanese town with good-looking building where we can see simple tones of brown and black to represent them and there is using a beautiful tonal contrast with a basic palette of red, violet and blue color's hue (also green) that really fits with art mood to represent typical japanese people's clothing. Thanks to this tonal contrast of esencial with saturated colors make japanese people stand out above the buildings. Once the player toured the city, he ascends creating a different plane where we appreciate the dusk of the day and the entrance of moon as the main protagonist of the background that archieve a good contrast with dark sky and makes you feel difficult gameplay is coming. After this plane's transition the player faces several mid-bosses one by one until defeat them all and enter the castle.
+
+You can check the map of this level. 
+
 ![](https://github.com/CarlosUPC/P1-Game/blob/master/docs/Moon.bmp) ![](https://github.com/CarlosUPC/P1-Game/blob/master/docs/moon%202.bmp)
 
 ###  Feudal Castle
+
+In this level you starts in the outside of a typical feudal japanese castle with a big pagoda that we can apreciate with visual examples below the level analysis. In the castle's outdoors the player defeat several enemies and a terrifying boss to go forward and take one route of two that player can choose. This time, the use of colors is a little different than other ones. The level uses a few low-saturated colors in first plane that combinates with a black color representing the background that this time is even darker than before. Also the black color helps with shades of building elements that makes them more chaotic and murky.
+
+You can check the map of this level.
+
 ![](https://github.com/CarlosUPC/P1-Game/blob/master/docs/ezgif.com-resize.png) ![](https://github.com/CarlosUPC/P1-Game/blob/master/docs/ezgif.com-resize%20(1).png)
 
 ## "Break Through The Front Gate" Route: Two Last Levels (Alternative Ending)
