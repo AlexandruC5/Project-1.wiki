@@ -186,6 +186,9 @@ You can check the map of this level.
 If the player chooses first route, he will enter to this final levels.
 
 ### Mecha's Stage
+
+ This level uses very basic color palette of brown and gray representing stone structures
+
 ![](https://raw.githubusercontent.com/CarlosUPC/P1-Game/master/docs/outside.bmp) ![](https://github.com/CarlosUPC/P1-Game/blob/master/docs/outside%20(2).bmp)
 
 ### Inside Castle (FINAL STAGE)
