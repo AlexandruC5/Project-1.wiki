@@ -5,9 +5,9 @@
 
 3. [In Game](https://github.com/AlexandruC5/Project-1/wiki/UI#in-game)
 
-4. [Monologue & Team Dialogues](https://github.com/AlexandruC5/Project-1/wiki/UIt#monologue--team-dialogues)
+4. [Monologue & Team Dialogues](https://github.com/AlexandruC5/Project-1/wiki/UI#monologue--team-dialogues)
 
-5. [Game Over & Scores](https://github.com/AlexandruC5/Project-1/wiki/UIt#game-over--scores)
+5. [Game Over & Scores](https://github.com/AlexandruC5/Project-1/wiki/UI#game-over--scores)
 
 6. [Game Completed & End](https://github.com/AlexandruC5/Project-1/wiki/UI#game-completed--end)
 
