@@ -100,7 +100,9 @@ Tengai art mood sets in mainly of science fiction or science fantasy genre that 
 
 # Sprites
 
-In Progress
+We've used the emulator Mame and fraps to record the game and VirtualDub to split the game in frames so we could paste them in Photoshop or Paint.net to cut the necessary sprites.
+
+You can find all the sprites and backgrounds of the game here.
 
 # Level Art
 
@@ -161,7 +163,7 @@ You can check the map of this level.
 
 ![](https://github.com/CarlosUPC/P1-Game/blob/master/docs/Air.bmp) ![](https://github.com/CarlosUPC/P1-Game/blob/master/docs/air2.bmp)
 
-## Mid-boss Level
+## Mid-bosses Level
 
 This are the previous levels which player must beat several mid-bosses before choose a different path to go ahead.
 
