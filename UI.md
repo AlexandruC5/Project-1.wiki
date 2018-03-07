@@ -4,10 +4,17 @@ The game starts with a looped sequence presenting the production company, the de
 ![](https://github.com/CarlosUPC/P1-Game/blob/master/docs/UI/sc1.png) ![](https://github.com/CarlosUPC/P1-Game/blob/master/docs/UI/sc2.png)
 ![](https://github.com/CarlosUPC/P1-Game/blob/master/docs/UI/sc3.png) ![](https://github.com/CarlosUPC/P1-Game/blob/master/docs/UI/sc4.png)
 
+## UI Options
+![](https://github.com/CarlosUPC/P1-Game/blob/master/docs/UI/option1.png) ![](https://github.com/CarlosUPC/P1-Game/blob/master/docs/UI/option2.png)
+
 ## In Game
+![](https://github.com/CarlosUPC/P1-Game/blob/master/docs/UI/in%20game.png)
 
 ## Monologue Dialogues
+![](https://github.com/CarlosUPC/P1-Game/blob/master/docs/UI/mon%20miko.jpg) ![](https://github.com/CarlosUPC/P1-Game/blob/master/docs/UI/mon2.jpg)
 
 ## Game Over & Scores
+![](https://github.com/CarlosUPC/P1-Game/blob/master/docs/UI/game%20over.bmp) ![](https://github.com/CarlosUPC/P1-Game/blob/master/docs/UI/Ranking.bmp)
 
 ## Game Completed & End
+![](https://github.com/CarlosUPC/P1-Game/blob/master/docs/UI/End.bmp)
