@@ -106,8 +106,6 @@ In Progress
 
 ## First Three Random Levels
 
-Overall all the levels have the same style and colour saturation but they differ from each other in details. In fact, in the second loop of the game there's a colour change in all the levels to indicate that the difficulty has been increased.
-
 First of all, the first three levels fo Tengai are random levels so, after we have chosen a character, the game's system  randomly selects three of the four possible levels and distributes them in a messy manner. That it makes that visual narrative of each stage expressed with art keep away from his plotline In summary, during the game we will only play in a total of three levels, chosen randomly. 
 
 But the last two route's levels intensify his cyberpunk thematic with awesome robot samurai bosses blended with impressive feudal architecture building from Japan and it gives you a sensation of increased difficulty. Except the last level, the most levels are different because each one of them have a environmental thematic with particulary details but they coincide with the same saturation and hue color. 
