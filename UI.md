@@ -33,6 +33,10 @@ Once the player has inserted a coin to play Tengai, it will appear in the middle
 ![](https://github.com/CarlosUPC/P1-Game/blob/master/docs/UI/sc3.png) ![](https://github.com/CarlosUPC/P1-Game/blob/master/docs/UI/sc4.png)
 
 ## UI Options & Settings
+
+The Sega Saturn version provides an interestings options as choosing a difficulty level between 1 and 7, configure controls, set the amount of lives between 1 and 4, and more but MAME Emulator we have used can't show this setting screen so we don't know at all some options and can't confirm the following information we found is absolutely correct because we couldn't test it. 
+According with our search, The option "Game Level" in first image allows the user choose seven different difficulty levels. "Demo mode" contains three game modes that allows to set animations, illustrations, etc. In "Option" the user can choose the amount of lives he wants to have his character between 1 and 4 in section "Fighters". The section "Extend" is related to the kind of puntuation which the user wants to play. Also there is a section for "audio" with two different modes and a "Key config" to configurate the keys.
+
 ![](https://github.com/CarlosUPC/P1-Game/blob/master/docs/UI/option1.png) ![](https://github.com/CarlosUPC/P1-Game/blob/master/docs/UI/option2.png)
 
 ## In Game
