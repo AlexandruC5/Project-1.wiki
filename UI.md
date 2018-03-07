@@ -27,6 +27,9 @@ The game starts with a looped sequence presenting the production company, the de
 ![](https://github.com/CarlosUPC/P1-Game/blob/master/docs/UI/option1.png) ![](https://github.com/CarlosUPC/P1-Game/blob/master/docs/UI/option2.png)
 
 ## In Game
+
+In the HUD there are different things that we can talk about. At the top left corner we can see the score and lifes of the first player, but in the case that you are the second player the same will appear on the opposite side. However, while you are playing alone, the start button will be blinking at the top right corner. At the left bottom there are the special ammo that the character can use to fight against enemies. At the right bottom we can find the coins that the player has entered.
+
 ![](https://github.com/CarlosUPC/P1-Game/blob/master/docs/UI/ezgif.com-resize%20(21).bmp)
 
 ## Monologue & Team Dialogues
