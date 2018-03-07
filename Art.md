@@ -110,7 +110,7 @@ First of all, the first three levels fo Tengai are random levels so, after we ha
 
 But the last two route's levels intensify his cyberpunk thematic with awesome robot samurai bosses blended with impressive feudal architecture building from Japan and it gives you a sensation of increased difficulty. Except the last level, the most levels are different because each one of them have a environmental thematic with particulary details but they coincide with the same saturation and hue color. 
 
-It may be that anyone of three first random levels change its background color to a  red's hue. In the Level analysis there are any visual examples that confirm this.
+It may be the case that anyone of three first random levels change its background color to a  red's hue. In the Level analysis there are any visual examples that confirm this.
 Finally, in the second loop of the game there is a change in some enemy to a blue or violet color's hue.
 
  
