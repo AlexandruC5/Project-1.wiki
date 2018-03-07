@@ -33,7 +33,8 @@ Once the player has inserted a coin to play Tengai, it will appear in the middle
 
 ## In Game
 
-In the HUD there are different things that we can talk about. At the top left corner we can see the score and lifes of the first player, but in the case that you are the second player the same will appear on the opposite side. However, while you are playing alone, the start button will be blinking at the top right corner. At the left bottom there are the special ammo that the character can use to fight against enemies. At the right bottom we can find the coins that the player has entered.
+The UI elements that form the HUD of Tengai during the gameplay are the followings: At the top left corner we can see the number of the player (always is located the first player in this corner) with the score and his lifes respectively in his right side. In case that there are two players, the second player is located on the opposite side. Bombs icons are always located bellow the number of player in the case of one player and the case of two players. This icon represents the powerful attack of the character which the user can use it if appears in this zone. At the right bottom we can observe the coins that player has inserted. The start button will be appear on right top corner but in the cooperative mode the sart button doesn't appear because the zone is busy by second player UI icons like his score, lifes, etc.
+
 
 ![](https://github.com/CarlosUPC/P1-Game/blob/master/docs/UI/ezgif.com-resize%20(21).bmp)
 
