@@ -189,13 +189,15 @@ If the player chooses first route, he will enter to this final levels.
 
 In this level, the player starts on the outskirts of the castle and after defeat some first enemies, he ends up entering inside a engineering zone full of steampunk machines and where we can observe so many nuts machines working. It's an industrial workplace using a variety of shades of grey and brown to represent it. The use of colors in this level is a bit different than another ones by using a chromatic palette of browns and especially grey to make more real the place. Also in the final of this level there is a zone with stone walls that uses this time a basic palette of greys to represent it.
 
+You can check the map of this level.
 
 ![](https://raw.githubusercontent.com/CarlosUPC/P1-Game/master/docs/outside.bmp) ![](https://github.com/CarlosUPC/P1-Game/blob/master/docs/outside%20(2).bmp)
 
 ### Inside Castle (FINAL STAGE)
 
-The stage is set indoors of castle where the player after defeat some first enemies ends up facing against the final boss (Sho's father). It uses mainly a blend of a variety of brown and red to represent the indoors and main hall that makes great tonal contrast with a loud and saturated violet color tone of some enemies (like ninja enemies in the visual example). During the fight, there is a plane change that ends up in a sky battle with the moon at the background. In this way, it generates a different lighting contrast between the dark blue tones of sky and shiny yellow tones representing the moon that makes the combat more trascendental and meaningful, worthy of being the final fight.
+The stage is set indoors of castle where the player after defeat some first enemies ends up facing against the final boss (Sho's father). It uses mainly a blend of a variety of saturated brown and red colors to represent the indoors and main hall that makes great tonal contrast with a loud and saturated violet color tone of some enemies (like ninja enemies in the visual example). During the fight, there is a plane change that ends up in a sky battle with the moon at the background. In this way, it generates a different lighting contrast between the dark blue tones of sky and shiny yellow tones representing the moon that makes the combat more trascendental and meaningful, worthy of being the final fight.
 
+You can check the map of this level.
 
 ![](https://github.com/CarlosUPC/P1-Game/blob/master/docs/Inside%20(2).bmp) ![](https://github.com/CarlosUPC/P1-Game/blob/master/docs/Inside.bmp)
 
@@ -205,9 +207,22 @@ The stage is set indoors of castle where the player after defeat some first enem
 If the player chooses second route, he will enter to this final levels.
 
 ### Dungeon's Stage
+
+This level has two main parts. The first and  most important part, player enters in a musky dungeon that uses a basic palette of brown tones representing its buildings. It’s all a bit saturated and no color stands out. In second part, the player ends up facing against a difficult boss in a curios passage formed by stone structures using a basic color palette of gray and brown tones to represent it and a red area where this red is quite predominant above other colors as a loud and saturated tone.
+
+
+You can check the map of this level.
+
 ![](https://github.com/CarlosUPC/P1-Game/blob/master/docs/Dungeon%20stage.bmp) ![](https://github.com/CarlosUPC/P1-Game/blob/master/docs/dungeon2.bmp)
 
 ### Santuary's Stage (FINAL STAGE)
+
+This level has two main parts too. In the first part, the player enters to santuary zone where starts the final battle against the final boss (Sho's father) and this time we can observe in the middle of the hall a girl encapsulated in a green sphere that forms part of plotline. It uses a tonal contrast between saturated colors like brown, dark blue that tends to gray and a monochromatic variety of red tones. In second part, player ends up facing against a kind of dragon/dinosaur monster with epic combination of red and blue tones that makes an impressive scenario. There is so much contrast and it's perfectly undestood that this is the final stage.
+
+
+
+You can check the map of this level.
+
 ![](https://github.com/CarlosUPC/P1-Game/blob/master/docs/Santuary.bmp)
 ![](https://github.com/CarlosUPC/P1-Game/blob/master/docs/santuary2.bmp)
 
