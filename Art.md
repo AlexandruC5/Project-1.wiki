@@ -64,7 +64,7 @@ Tengai art mood sets in mainly of science fiction or science fantasy genre that 
 >*Enemies' Art*
 
 ![](https://github.com/CarlosUPC/P1-Game/blob/master/docs/Captura%20de%20pantalla%20(69).png)
->*Kuro's Art*
+>*Kaen's Art*
 
 [Return to Concept Art](https://github.com/AlexandruC5/Project-1/wiki/Art#concept-art)
 
