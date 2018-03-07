@@ -20,6 +20,11 @@ The game starts with a looped sequence presenting the production company, the de
 ![](https://github.com/CarlosUPC/P1-Game/blob/master/docs/UI/intro0.png) ![](https://github.com/CarlosUPC/P1-Game/blob/master/docs/UI/intro1.png)
 
 ## Start & Character Menu
+
+Once the player has inserted a coin to play Tengai, it will appear in the middle of the screen a red "Start" button to press to start the game. As soon as the user press the button the select character menu will be appear with a countdown of nine seconds at the bottom of screen to choose any of five characters (six or seven if the player has Ayin and/or Marion).
+
+
+
 ![](https://github.com/CarlosUPC/P1-Game/blob/master/docs/UI/sc1.png) ![](https://github.com/CarlosUPC/P1-Game/blob/master/docs/UI/sc2.png)
 ![](https://github.com/CarlosUPC/P1-Game/blob/master/docs/UI/sc3.png) ![](https://github.com/CarlosUPC/P1-Game/blob/master/docs/UI/sc4.png)
 
