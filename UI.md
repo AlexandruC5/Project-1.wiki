@@ -19,7 +19,6 @@ The game starts with a visual presentation of Psyko, the publisher and developer
 
  
 
-While you do not enter a coin, a video will appear showing the company logo "Psikyo", if you still don't enter the coin a gameplay will be shown introducing the main characters.
 
 
 ![](https://github.com/CarlosUPC/P1-Game/blob/master/docs/UI/intro0.png) ![](https://github.com/CarlosUPC/P1-Game/blob/master/docs/UI/intro1.png)
