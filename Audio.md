@@ -21,6 +21,23 @@ These music tracks are related to its respective levels
 | [Gloomy Air/Heavy atmosphere](https://github.com/CarlosUPC/P1-Game/blob/master/Audio/Music/10_Heavy_atmosphere.ogg) | 1:56| Outer Moat |---|
 | [CounterAttack](https://github.com/CarlosUPC/P1-Game/blob/master/Audio/Music/11_Counterattack.ogg)| 1:28 | Inside Castle |---|
 | [Approach of Dawn](https://github.com/CarlosUPC/P1-Game/blob/master/Audio/Music/12_Approach_of_Dawn.ogg) | 1:54| Castle Tower |---|
+
+### Stage Clear
+
+that moment is when their faces appear in the middle of the screen. Is it known as "stage clear" because it is related to the boss encounter.
+
+|   Name | Time | Event | Screenshoot |
+| --- | ---| --- |---|
+| Breakthrough/Destruction formation | 0:07 | Stage Clear |---|
+
+### Endings
+
+As we know, Tengai can have different ends depending on your route and character selection either if you play alone or coop. These are the three different tracks.
+
+|   Name | Time | Event | Screenshoot |
+| --- | ---| --- |---|
+| --- | ---| --- |---|
+| --- | ---| --- |---|
 | []() | ---| --- |---|
 
 
