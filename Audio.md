@@ -52,7 +52,7 @@ As we know, Tengai can have different ends depending on your route and character
 | --- | ---| --- |---|
 | [Then.../And...](https://github.com/CarlosUPC/P1-Game/blob/master/Audio/Music/17_And_.ogg) | 0:57| Ending 1 |![](https://camo.githubusercontent.com/e14c326555a9edecd737f959f2d5f6eccb505a29/687474703a2f2f7777772e76676d757365756d2e636f6d2f656e642f6172636164652f632f74656e676d696b6f2d626f74746f6d726f757465342e706e67)|
 | ["A-Re-Yo"/That One](https://github.com/CarlosUPC/P1-Game/blob/master/Audio/Music/18_That_one.ogg)| 0:37| Ending 2 |![](https://camo.githubusercontent.com/e516b149922a8ce58090bc569e6c0f484c41dcb6/687474703a2f2f7777772e76676d757365756d2e636f6d2f656e642f6172636164652f632f74656e676179696e2d626f74746f6d726f757465312e706e67)|
-| [Woe/Sorrow too](https://github.com/CarlosUPC/P1-Game/blob/master/Audio/Music/19_Woe.ogg) | 1:25| Ending 3 |![]()|
+| [Woe/Sorrow too](https://github.com/CarlosUPC/P1-Game/blob/master/Audio/Music/19_Woe.ogg) | 1:25| Ending 3 (Co-op |![](https://camo.githubusercontent.com/f9315622707df9844b460b2ff9e543861176ac19/687474703a2f2f7777772e76676d757365756d2e636f6d2f656e642f6172636164652f632f74656e676d696b6f2d73686f312e706e67)|
 
 ### Score ranking
 
