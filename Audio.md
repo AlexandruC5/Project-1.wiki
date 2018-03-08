@@ -23,7 +23,7 @@ These music tracks are related to its respective levels
 | [CounterAttack](https://github.com/CarlosUPC/P1-Game/blob/master/Audio/Music/11_Counterattack.ogg)| 1:28 | Inside Castle |![](https://raw.githubusercontent.com/CarlosUPC/P1-Game/master/docs/outside.bmp)|
 | [Approach of Dawn](https://github.com/CarlosUPC/P1-Game/blob/master/Audio/Music/12_Approach_of_Dawn.ogg) | 1:54| Castle Tower |![](https://github.com/CarlosUPC/P1-Game/raw/master/docs/Inside%20(2).bmp)|
 | [Trap](https://github.com/CarlosUPC/P1-Game/blob/master/Audio/Music/14_Trap.ogg) | 1:37| Basement |![](https://github.com/CarlosUPC/P1-Game/raw/master/docs/Dungeon%20stage.bmp)|
-| [Signs of ruin](https://github.com/CarlosUPC/P1-Game/blob/master/Audio/Music/15_Signs_of_ruin.ogg)| 1:18 | Hyakkirou |---|
+| [Signs of ruin](https://github.com/CarlosUPC/P1-Game/blob/master/Audio/Music/15_Signs_of_ruin.ogg)| 1:18 | Hyakkirou |![](https://github.com/CarlosUPC/P1-Game/raw/master/docs/Santuary.bmp)|
 
 
 ### Stage Clear
