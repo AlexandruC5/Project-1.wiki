@@ -47,7 +47,7 @@ that moment is when their faces appear in the middle of the screen. Is it known 
 | --- | ---| --- |---|
 | [Breakthrough/Destruction formation](https://github.com/CarlosUPC/P1-Game/blob/master/Audio/Music/05_Breakthrough.ogg) | 0:07 | Stage Clear |![](https://github.com/CarlosUPC/P1-Game/raw/master/docs/UI/mon%20miko.jpg)|
 
-## Bosses & Final Boss
+### Bosses & Final Boss
 
 When the player is facing against final boss at two different endings
 
