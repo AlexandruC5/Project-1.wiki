@@ -1,6 +1,19 @@
 
-## Music
-### 
+1. [Music](https://github.com/AlexandruC5/Project-1/wiki/Audio#music)
+
+   * [Levels](https://github.com/AlexandruC5/Project-1/wiki/Audio#levels)
+   * [Stage Clear](https://github.com/AlexandruC5/Project-1/wiki/Audio#stage-clear)
+   * [Boss & Final Boss](https://github.com/AlexandruC5/Project-1/wiki/Audio#bosses--final-boss)
+   * [Endings](https://github.com/AlexandruC5/Project-1/wiki/Audio#endings)
+   * [Score](https://github.com/AlexandruC5/Project-1/wiki/Audio#score-ranking)
+
+
+2. [Effects](https://github.com/AlexandruC5/Project-1/wiki/Audio#effects)
+
+
+
+# Music
+
 ### Levels
 
 This track songs sound just at the beginning of the game, including the coin insertion and character selection 
