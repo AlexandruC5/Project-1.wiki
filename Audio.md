@@ -40,7 +40,7 @@ When the player is facing against final boss at two different endings
 
 |   Name | Time | Event | Screenshoot |
 | --- | ---| --- |---|
-| ["De-A-E"/Dear]() | 1:17 | Boss |---|
+| ["De-A-E"/Dear]() | 1:17 | Boss |![](https://github.com/CarlosUPC/P1-Game/raw/master/docs/temple2.bmp)|
 | [Last Resort/Kakunaru Ueha](https://github.com/CarlosUPC/P1-Game/blob/master/Audio/Music/13_Kakunaru_Ueha.ogg) | 1:56| Final Boss 1 |![](https://github.com/CarlosUPC/P1-Game/raw/master/docs/Inside.bmp)|
 | [Enlightenment/Nirvana](https://github.com/CarlosUPC/P1-Game/blob/master/Audio/Music/16_Nirvana.ogg) | 1:17| Final Boss 2 |![](https://github.com/CarlosUPC/P1-Game/raw/master/docs/santuary2.bmp)|
 
