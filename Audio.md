@@ -36,8 +36,12 @@ As we know, Tengai can have different ends depending on your route and character
 
 |   Name | Time | Event | Screenshoot |
 | --- | ---| --- |---|
-| --- | ---| --- |---|
-| --- | ---| --- |---|
+| Then.../And... | 0:57| Ending 1 |---|
+| "A-Re-Yo"/That One| 0:37| Ending 2 |---|
+| Woe/Sorrow too | 1:25| Ending 3 |---|
+
+
+
 | []() | ---| --- |---|
 
 
