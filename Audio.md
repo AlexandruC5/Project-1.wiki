@@ -50,9 +50,9 @@ As we know, Tengai can have different ends depending on your route and character
 
 |   Name | Time | Event | Screenshoot |
 | --- | ---| --- |---|
-| [Then.../And...](https://github.com/CarlosUPC/P1-Game/blob/master/Audio/Music/17_And_.ogg) | 0:57| Ending 1 |---|
-| ["A-Re-Yo"/That One](https://github.com/CarlosUPC/P1-Game/blob/master/Audio/Music/18_That_one.ogg)| 0:37| Ending 2 |---|
-| [Woe/Sorrow too](https://github.com/CarlosUPC/P1-Game/blob/master/Audio/Music/19_Woe.ogg) | 1:25| Ending 3 |---|
+| [Then.../And...](https://github.com/CarlosUPC/P1-Game/blob/master/Audio/Music/17_And_.ogg) | 0:57| Ending 1 |![](https://camo.githubusercontent.com/e14c326555a9edecd737f959f2d5f6eccb505a29/687474703a2f2f7777772e76676d757365756d2e636f6d2f656e642f6172636164652f632f74656e676d696b6f2d626f74746f6d726f757465342e706e67)|
+| ["A-Re-Yo"/That One](https://github.com/CarlosUPC/P1-Game/blob/master/Audio/Music/18_That_one.ogg)| 0:37| Ending 2 |![]()|
+| [Woe/Sorrow too](https://github.com/CarlosUPC/P1-Game/blob/master/Audio/Music/19_Woe.ogg) | 1:25| Ending 3 |![]()|
 
 ### Score ranking
 
