@@ -49,7 +49,7 @@ As we know, Tengai can have different ends depending on your route and character
 | ["A-Re-Yo"/That One](https://github.com/CarlosUPC/P1-Game/blob/master/Audio/Music/18_That_one.ogg)| 0:37| Ending 2 |---|
 | [Woe/Sorrow too](https://github.com/CarlosUPC/P1-Game/blob/master/Audio/Music/19_Woe.ogg) | 1:25| Ending 3 |---|
 
-## Score ranking
+### Score ranking
 
 The last music track sounds when you have finished the playing session.
 
