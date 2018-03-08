@@ -60,7 +60,7 @@ The last music track sounds when you have finished the playing session.
 
 |   Name | Time | Event | Screenshoot |
 | --- | ---| --- |---|
-| [The king is evil too](https://github.com/CarlosUPC/P1-Game/blob/master/Audio/Music/20_The_king_is_evil_too.ogg) | 0:44 | High score |---|
+| [The king is evil too](https://github.com/CarlosUPC/P1-Game/blob/master/Audio/Music/20_The_king_is_evil_too.ogg) | 0:44 | High score |![](https://github.com/CarlosUPC/P1-Game/raw/master/docs/UI/Ranking.bmp)|
 
 
 
