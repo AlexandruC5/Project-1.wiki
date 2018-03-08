@@ -20,7 +20,7 @@ These music tracks are related to its respective levels
 | [Silence Breaker/Torn Silence](https://github.com/CarlosUPC/P1-Game/blob/master/Audio/Music/06_Torn_silence.ogg) | 2:13 | Canyon |![](https://raw.githubusercontent.com/CarlosUPC/P1-Game/master/docs/Water.bmp)|
 | [Orchestra practice](https://github.com/CarlosUPC/P1-Game/blob/master/Audio/Music/09_Orchestra_practice.ogg)| 1:22| Castle Town |![](https://github.com/CarlosUPC/P1-Game/raw/master/docs/Moon.bmp)|
 | [Gloomy Air/Heavy atmosphere](https://github.com/CarlosUPC/P1-Game/blob/master/Audio/Music/10_Heavy_atmosphere.ogg) | 1:56| Outer Moat |![](https://github.com/CarlosUPC/P1-Game/raw/master/docs/ezgif.com-resize.png)|
-| [CounterAttack](https://github.com/CarlosUPC/P1-Game/blob/master/Audio/Music/11_Counterattack.ogg)| 1:28 | Inside Castle |---|
+| [CounterAttack](https://github.com/CarlosUPC/P1-Game/blob/master/Audio/Music/11_Counterattack.ogg)| 1:28 | Inside Castle |![](https://raw.githubusercontent.com/CarlosUPC/P1-Game/master/docs/outside.bmp)|
 | [Approach of Dawn](https://github.com/CarlosUPC/P1-Game/blob/master/Audio/Music/12_Approach_of_Dawn.ogg) | 1:54| Castle Tower |---|
 | [Trap](https://github.com/CarlosUPC/P1-Game/blob/master/Audio/Music/14_Trap.ogg) | 1:37| Basement |---|
 | [Signs of ruin](https://github.com/CarlosUPC/P1-Game/blob/master/Audio/Music/15_Signs_of_ruin.ogg)| 1:18 | Hyakkirou |---|
