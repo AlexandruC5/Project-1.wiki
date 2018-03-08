@@ -17,10 +17,14 @@ These music tracks are related to its respective levels
 | [Dance of the Sky/ Sky Dance](https://github.com/CarlosUPC/P1-Game/blob/master/Audio/Music/03_Sky_dance.ogg) | 2:30 | Clouds sea |----|
 | [Somberness/Antique Fan](https://github.com/CarlosUPC/P1-Game/blob/master/Audio/Music/07_Antique_fan.ogg) | 1:30 | Shrine |----|
 | [A High Cedar/Tall Cedar](https://github.com/CarlosUPC/P1-Game/blob/master/Audio/Music/08_Tall_cedar.ogg)| 1:56| Forest |----|
+| [Silence Breaker/Torn Silence](https://github.com/CarlosUPC/P1-Game/blob/master/Audio/Music/06_Torn_silence.ogg) | 2:13 | Canyon |---|
 | [Orchestra practice](https://github.com/CarlosUPC/P1-Game/blob/master/Audio/Music/09_Orchestra_practice.ogg)| 1:22| Castle Town |---|
 | [Gloomy Air/Heavy atmosphere](https://github.com/CarlosUPC/P1-Game/blob/master/Audio/Music/10_Heavy_atmosphere.ogg) | 1:56| Outer Moat |---|
 | [CounterAttack](https://github.com/CarlosUPC/P1-Game/blob/master/Audio/Music/11_Counterattack.ogg)| 1:28 | Inside Castle |---|
 | [Approach of Dawn](https://github.com/CarlosUPC/P1-Game/blob/master/Audio/Music/12_Approach_of_Dawn.ogg) | 1:54| Castle Tower |---|
+| [Trap](https://github.com/CarlosUPC/P1-Game/blob/master/Audio/Music/14_Trap.ogg) | 1:37| Basement |---|
+| [Signs of ruin](https://github.com/CarlosUPC/P1-Game/blob/master/Audio/Music/15_Signs_of_ruin.ogg)| 1:18 | Hyakkirou |---|
+
 
 ### Stage Clear
 
@@ -30,12 +34,13 @@ that moment is when their faces appear in the middle of the screen. Is it known 
 | --- | ---| --- |---|
 | [Breakthrough/Destruction formation](https://github.com/CarlosUPC/P1-Game/blob/master/Audio/Music/05_Breakthrough.ogg) | 0:07 | Stage Clear |---|
 
-## Final Boss
+## Bosses & Final Boss
 
 When the player is facing against final boss at two different endings
 
 |   Name | Time | Event | Screenshoot |
 | --- | ---| --- |---|
+| ["De-A-E"/Dear]() | 1:17 | Boss |---|
 | [Last Resort/Kakunaru Ueha](https://github.com/CarlosUPC/P1-Game/blob/master/Audio/Music/13_Kakunaru_Ueha.ogg) | 1:56| Final Boss 1 |---|
 | [Enlightenment/Nirvana](https://github.com/CarlosUPC/P1-Game/blob/master/Audio/Music/16_Nirvana.ogg) | 1:17| Final Boss 2 |---|
 
