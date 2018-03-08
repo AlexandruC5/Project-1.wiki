@@ -14,10 +14,10 @@ These music tracks are related to its respective levels
 
 |   Name | Time | Event | Screenshoot |
 | --- | ---| --- |---|
-| [Dance of the Sky/ Sky Dance](https://github.com/CarlosUPC/P1-Game/blob/master/Audio/Music/03_Sky_dance.ogg) | 2:30 | Clouds sea |----|
-| [Somberness/Antique Fan](https://github.com/CarlosUPC/P1-Game/blob/master/Audio/Music/07_Antique_fan.ogg) | 1:30 | Shrine |----|
+| [Dance of the Sky/ Sky Dance](https://github.com/CarlosUPC/P1-Game/blob/master/Audio/Music/03_Sky_dance.ogg) | 2:30 | Clouds sea |![](https://raw.githubusercontent.com/CarlosUPC/P1-Game/master/docs/air2.bmp)|
+| [Somberness/Antique Fan](https://github.com/CarlosUPC/P1-Game/blob/master/Audio/Music/07_Antique_fan.ogg) | 1:30 | Shrine |![](https://github.com/CarlosUPC/P1-Game/blob/master/docs/Temple.bmp)|
 | [A High Cedar/Tall Cedar](https://github.com/CarlosUPC/P1-Game/blob/master/Audio/Music/08_Tall_cedar.ogg)| 1:56| Forest |![](https://raw.githubusercontent.com/CarlosUPC/P1-Game/master/docs/ezgif.com-resize.bmp)|
-| [Silence Breaker/Torn Silence](https://github.com/CarlosUPC/P1-Game/blob/master/Audio/Music/06_Torn_silence.ogg) | 2:13 | Canyon |---|
+| [Silence Breaker/Torn Silence](https://github.com/CarlosUPC/P1-Game/blob/master/Audio/Music/06_Torn_silence.ogg) | 2:13 | Canyon |![](https://raw.githubusercontent.com/CarlosUPC/P1-Game/master/docs/Water.bmp)|
 | [Orchestra practice](https://github.com/CarlosUPC/P1-Game/blob/master/Audio/Music/09_Orchestra_practice.ogg)| 1:22| Castle Town |---|
 | [Gloomy Air/Heavy atmosphere](https://github.com/CarlosUPC/P1-Game/blob/master/Audio/Music/10_Heavy_atmosphere.ogg) | 1:56| Outer Moat |---|
 | [CounterAttack](https://github.com/CarlosUPC/P1-Game/blob/master/Audio/Music/11_Counterattack.ogg)| 1:28 | Inside Castle |---|
