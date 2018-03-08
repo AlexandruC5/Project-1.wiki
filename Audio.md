@@ -28,7 +28,16 @@ that moment is when their faces appear in the middle of the screen. Is it known 
 
 |   Name | Time | Event | Screenshoot |
 | --- | ---| --- |---|
-| Breakthrough/Destruction formation | 0:07 | Stage Clear |---|
+| [Breakthrough/Destruction formation](https://github.com/CarlosUPC/P1-Game/blob/master/Audio/Music/05_Breakthrough.ogg) | 0:07 | Stage Clear |---|
+
+## Final Boss
+
+When the player is facing against final boss at two different endings
+
+|   Name | Time | Event | Screenshoot |
+| --- | ---| --- |---|
+| [Last Resort/Kakunaru Ueha](https://github.com/CarlosUPC/P1-Game/blob/master/Audio/Music/13_Kakunaru_Ueha.ogg) | 1:56| Final Boss 1 |---|
+| [Enlightenment/Nirvana](https://github.com/CarlosUPC/P1-Game/blob/master/Audio/Music/16_Nirvana.ogg) | 1:17| Final Boss 2 |---|
 
 ### Endings
 
@@ -36,13 +45,19 @@ As we know, Tengai can have different ends depending on your route and character
 
 |   Name | Time | Event | Screenshoot |
 | --- | ---| --- |---|
-| Then.../And... | 0:57| Ending 1 |---|
-| "A-Re-Yo"/That One| 0:37| Ending 2 |---|
-| Woe/Sorrow too | 1:25| Ending 3 |---|
+| [Then.../And...](https://github.com/CarlosUPC/P1-Game/blob/master/Audio/Music/17_And_.ogg) | 0:57| Ending 1 |---|
+| ["A-Re-Yo"/That One](https://github.com/CarlosUPC/P1-Game/blob/master/Audio/Music/18_That_one.ogg)| 0:37| Ending 2 |---|
+| [Woe/Sorrow too](https://github.com/CarlosUPC/P1-Game/blob/master/Audio/Music/19_Woe.ogg) | 1:25| Ending 3 |---|
+
+## Score ranking
+
+The last music track sounds when you have finished the playing session.
+
+|   Name | Time | Event | Screenshoot |
+| --- | ---| --- |---|
+| [The king is evil too](https://github.com/CarlosUPC/P1-Game/blob/master/Audio/Music/20_The_king_is_evil_too.ogg) | 0:44 | High score |---|
 
 
-
-| []() | ---| --- |---|
 
 
 ## Voices
