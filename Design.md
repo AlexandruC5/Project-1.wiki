@@ -466,6 +466,7 @@ There are two types of routes that the user can choose once he reachs the final 
 [Return to enemies](https://github.com/AlexandruC5/Project-1/wiki/Design#enemies)
 
 ### Feudal Town Stage
+
 |   Image | Name | Description | Score | Type | Item |
 | ----| ---| --- | ---- | ---- | ----- |
 | ![]() | ---| --- | ---- | ---- | ----- |
@@ -478,6 +479,7 @@ There are two types of routes that the user can choose once he reachs the final 
 [Return to enemies](https://github.com/AlexandruC5/Project-1/wiki/Design#enemies)
 
 ### Castle's Stage
+
 |   Image | Name | Description | Score | Type | Item |
 | --- | ---| --- | ---- | ---- | ----- |
 | ![]() | ---| --- | ---- | ---- | ----- |
@@ -494,7 +496,8 @@ There are two types of routes that the user can choose once he reachs the final 
 
 * **Mecha's stage**
 
-| ![]() | ---| --- | ---- | ---- | ----- |
+|   Image | Name | Description | Score | Type | Item |
+| --- | ---| --- | ---- | ---- | ----- |
 | ![]() | ---| --- | ---- | ---- | ----- |
 | ![]() | ---| --- | ---- | ---- | ----- |
 | ![]() | ---| --- | ---- | ---- | ----- |
@@ -504,7 +507,8 @@ There are two types of routes that the user can choose once he reachs the final 
 
 * **Inside Castle Stage (FINAL STAGE)**
 
-| ![]() | ---| --- | ---- | ---- | ----- |
+|   Image | Name | Description | Score | Type | Item |
+| --- | ---| --- | ---- | ---- | ----- |
 | ![]() | ---| --- | ---- | ---- | ----- |
 | ![]() | ---| --- | ---- | ---- | ----- |
 | ![]() | ---| --- | ---- | ---- | ----- |
