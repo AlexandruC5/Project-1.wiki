@@ -1,11 +1,34 @@
 # # Tengai/Sengoku Blade Ace II
+
 ## **Genre:**
 
-Scrolling Shoot 'em up.
+Sengoku Blade is a horizontal side-scrolling shoot’em up game, which was released in Japan in 1996 by Psikyo.
+
+The player can move up, down, right or left, but his movement was affected by the speed of the screen's movement.
+
+In the genre Shoot'em up is about defeating all the enemies that appear by shooting them to be able to advance to the next level that is more difficult than the previous one.
+
+The game takes place in futuristic Japan, with ninjas mixed with steam engines. Normally, you usually find elements that will help you complete the different scenarios and defeat each type of enemy that sells in your path.
+
+There are usually several types of elements, speed boosters, attack, defense, improvements to make more effective attacks, extra special attacks…
+
 
 ## **Similar Games:**
 
-Samurai Aces, Strikers 1945 1 and 2, Gunbird 2, Last Resort and Terra Diver. 
+The genre Shoot'em up arose with the game Spacewar in 1978. Thanks to him, Arcade games gained much popularity. This game was the precursor and the model to follow for other later games such as:
+
+* Space Invaders
+
+* Samurai Aces
+
+* Strikers 1945 (1 and 2)
+
+* Gunbird 2
+
+* Last Resort
+
+* Terra Diver
+
 
 ## **Market Positioning:**
 
@@ -14,7 +37,18 @@ challenging game that could make a lot of people leave all their coins into the 
 
 ## **History of the Game**
 
-The Game was released in 1996 as a sequel, It is set in a fanstasy version of the Sengoku Ace.
+Sengoku Blade was released for the arcade machines of the arcades in 1996, that same year it was taken to the Sega Saturn console.
+
+Also in 1996, it was adapted to manga, including the commercialization of several PVC figures.
+
+In 2004, the game was released for PlayStation 2 included in the Psikyo Shooting Collection vol. 2: Sengoku Ace and Sengoku Blade de Taito.
+
+In 2005 the company Psikyo disappeared.
+
+In 2014, the game was remastered and launched for iOS and Android mobile devices.
+
+The most popular magazines of the moment gave him a score of 8 out of 10, comparing his unique and retail graphic style with the game Gunbird. It was a highly valued game whose content inspired many other games of the same style.
+
 
 ## **Technical Profile:** 
 
