@@ -1,6 +1,7 @@
 # # Tengai/Sengoku Blade Ace II
 ![Tengai](https://github.com/AlexandruC5/Project-1/blob/master/docs/portada%201.jpg)        
->*Tengai*![Psikyo](https://github.com/AlexandruC5/Project-1/blob/master/docs/portada%202.jpeg)        
+>*Tengai*
+![Psikyo](https://github.com/AlexandruC5/Project-1/blob/master/docs/portada%202.jpeg)        
 >*Psikyo Logo*
 
 ## **Genre:**
