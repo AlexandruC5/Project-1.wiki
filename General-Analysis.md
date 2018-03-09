@@ -1,8 +1,6 @@
 # # Tengai/Sengoku Blade Ace II
-![Tengai](https://github.com/AlexandruC5/Project-1/blob/master/docs/portada%201.jpg)        
->*Tengai*
-![Psikyo](https://github.com/AlexandruC5/Project-1/blob/master/docs/portada%202.jpeg)        
->*Psikyo Logo*
+![](https://github.com/AlexandruC5/Project-1/blob/master/docs/portada%201.jpg)  ![](https://github.com/AlexandruC5/Project-1/blob/master/docs/portada%202.jpg)
+
 
 ## **Genre:**
 
@@ -10,9 +8,7 @@ Sengoku Blade is a horizontal side-scrolling shoot’em up game, which was relea
 
 The player can move up, down, right or left, but his movement was affected by the speed of the screen's movement.
 
-![Tengai Intro](https://github.com/AlexandruC5/Project-1/blob/master/docs/into1.png)        
->*Tengai Intro*![Gameplay Screenshoot](https://github.com/AlexandruC5/Project-1/blob/master/docs/intro%202.png)        
->*Gameplay Screenshoot*
+![](https://github.com/AlexandruC5/Project-1/blob/master/docs/intro%201.jpg)  ![Gameplay Screenshoot](https://github.com/AlexandruC5/Project-1/blob/master/docs/intro%202.jpg)
 
 In the genre Shoot'em up is about defeating all the enemies that appear by shooting them to be able to advance to the next level that is more difficult than the previous one.
 
@@ -25,28 +21,22 @@ There are usually several types of elements, speed boosters, attack, defense, im
 
 The genre Shoot'em up arose with the game Spacewar in 1978. Thanks to him, Arcade games gained much popularity. This game was the precursor and the model to follow for other later games such as:
 
-![Space Invaders](https://github.com/AlexandruC5/Project-1/blob/master/docs/SpaceInvadersTitle.jpg)        
->*Space Invaders Screenshoot*
+![](https://github.com/AlexandruC5/Project-1/blob/master/docs/space%20invaders.jpg)        
 * Space Invaders
 
-![Samurai Aces](https://github.com/AlexandruC5/Project-1/blob/master/docs/samurai%20aces.jpg)        
->*Samurai Aces Screenshoot*
+![](https://github.com/AlexandruC5/Project-1/blob/master/docs/samurai%20aces.jpg)        
 * Samurai Aces
 
-![Strikers 1945](https://github.com/AlexandruC5/Project-1/blob/master/docs/strikers%201945.jpg)        
->*Strikers 1945 Screenshoot*
+![](https://github.com/AlexandruC5/Project-1/blob/master/docs/strikers%201945.jpg)        
 * Strikers 1945 (1 and 2)
 
-![Gunbird 2](https://github.com/AlexandruC5/Project-1/blob/master/docs/Gunbird2.jpg)        
->*Gunbird 2 Screenshoot*
+![](https://github.com/AlexandruC5/Project-1/blob/master/docs/Gunbird2.jpg)        
 * Gunbird 2
 
-![Last Resort](https://github.com/AlexandruC5/Project-1/blob/master/docs/last%20resort.jpg)        
->*Last Resort Screenshoot*
+![](https://github.com/AlexandruC5/Project-1/blob/master/docs/last%20resort.jpg)        
 * Last Resort
 
-![Terra Diver](https://github.com/AlexandruC5/Project-1/blob/master/docs/terra%20diver.jpg)        
->*Terra Diver Screenshoot*
+![](https://github.com/AlexandruC5/Project-1/blob/master/docs/terra%20diver.jpg)        
 * Terra Diver
 
 
@@ -59,13 +49,21 @@ challenging game that could make a lot of people leave all their coins into the 
 
 Sengoku Blade was released for the arcade machines of the arcades in 1996, that same year it was taken to the Sega Saturn console.
 
+![](https://github.com/AlexandruC5/Project-1/blob/master/docs/portada%201.jpg)  ![](https://github.com/AlexandruC5/Project-1/blob/master/docs/screen%20arcade.jpg)
+
+![](https://github.com/AlexandruC5/Project-1/blob/master/docs/portadasaturn.jpg)  ![](https://github.com/AlexandruC5/Project-1/blob/master/docs/screensaturn.jpg)
+
 Also in 1996, it was adapted to manga, including the commercialization of several PVC figures.
 
 In 2004, the game was released for PlayStation 2 included in the Psikyo Shooting Collection vol. 2: Sengoku Ace and Sengoku Blade de Taito.
 
+![](https://github.com/AlexandruC5/Project-1/blob/master/docs/portadaplay2.jpg)  ![](https://github.com/AlexandruC5/Project-1/blob/master/docs/screenplay2.jpg)
+
 In 2005 the company Psikyo disappeared.
 
 In 2014, the game was remastered and launched for iOS and Android mobile devices.
+
+![](https://github.com/AlexandruC5/Project-1/blob/master/docs/portadamobile.jpg)  ![](https://github.com/AlexandruC5/Project-1/blob/master/docs/screen%20mobile.jpg)
 
 The most popular magazines of the moment gave him a score of 8 out of 10, comparing his unique and retail graphic style with the game Gunbird. It was a highly valued game whose content inspired many other games of the same style.
 
