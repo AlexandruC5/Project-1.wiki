@@ -441,13 +441,13 @@ There are two types of routes that the user can choose once he reachs the final 
 |   Image | Name | Description | Score | Type | Item |
 | --- | ---| --- | ---- | ---- | ----- | 
 | ![](https://raw.githubusercontent.com/CarlosUPC/P1-Game/master/docs/enemies/Forest/mame64%202018-03-04%2017-30-54-17.bmp) | Green ship | --- | ---- | ---- | ----- | 
-| ![](https://raw.githubusercontent.com/CarlosUPC/P1-Game/master/docs/enemies/Forest/mame64%202018-03-04%2017-30-48-48.bmp) | Velociraptor robot | --- | ---- | ---- | ----- | 
-| ![](https://raw.githubusercontent.com/CarlosUPC/P1-Game/master/docs/enemies/Forest/mame64%202018-03-04%2017-29-14-42.bmp) | Ninja | --- | ---- | ---- | ----- | 
-| ![](https://raw.githubusercontent.com/CarlosUPC/P1-Game/master/docs/enemies/Forest/mame64%202018-03-04%2017-29-21-12.bmp) | Big Pagoda | --- | ---- | ---- | ----- | 
-| ![](https://raw.githubusercontent.com/CarlosUPC/P1-Game/master/docs/enemies/Forest/mame64%202018-03-04%2017-29-58-23.bmp) | Red seed | --- | ---- | ---- | ----- | 
-| ![](https://raw.githubusercontent.com/CarlosUPC/P1-Game/master/docs/enemies/Forest/mame64%202018-03-04%2017-30-21-24.bmp) | Worm | --- | ---- | ---- | ----- | 
-| ![](https://raw.githubusercontent.com/CarlosUPC/P1-Game/master/docs/enemies/Forest/mame64%202018-03-04%2017-30-28-25.bmp) | Earthworm tank | --- | ---- | ---- | ----- |  
-| ![](https://raw.githubusercontent.com/CarlosUPC/P1-Game/master/docs/enemies/Forest/mame64%202018-03-04%2016-45-19-64.bmp) | BOSS: QUEEN BEE| --- | ---- | ---- | ----- | 
+| ![](https://raw.githubusercontent.com/CarlosUPC/P1-Game/master/Enemies/Forest/ezgif.com-resize%20(67).bmp) | Velociraptor robot | --- | ---- | ---- | ----- | 
+| ![](https://raw.githubusercontent.com/CarlosUPC/P1-Game/master/Enemies/Forest/ezgif.com-resize%20(62).bmp) | Ninja | --- | ---- | ---- | ----- | 
+| ![](https://raw.githubusercontent.com/CarlosUPC/P1-Game/master/Enemies/Forest/ezgif.com-resize%20(63).bmp) | Big Pagoda | --- | ---- | ---- | ----- | 
+| ![](https://raw.githubusercontent.com/CarlosUPC/P1-Game/master/Enemies/Forest/ezgif.com-resize%20(64).bmp) | Red seed | --- | ---- | ---- | ----- | 
+| ![](https://raw.githubusercontent.com/CarlosUPC/P1-Game/master/Enemies/Forest/ezgif.com-resize%20(65).bmp) | Worm | --- | ---- | ---- | ----- | 
+| ![](https://raw.githubusercontent.com/CarlosUPC/P1-Game/master/Enemies/Forest/ezgif.com-resize%20(66).bmp) | Earthworm tank | --- | ---- | ---- | ----- |  
+| ![](https://raw.githubusercontent.com/CarlosUPC/P1-Game/master/Enemies/Forest/ezgif.com-resize%20(61).bmp) | BOSS: QUEEN BEE| --- | ---- | ---- | ----- | 
 
 [Return to enemies](https://github.com/AlexandruC5/Project-1/wiki/Design#enemies)
 
