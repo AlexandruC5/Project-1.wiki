@@ -485,12 +485,11 @@ There are two types of routes that the user can choose once he reachs the final 
 
 |   Image | Name | Description | Score | Type | Item |
 | --- | ---| --- | ---- | ---- | ----- |
-| ![]() | ---| --- | ---- | ---- | ----- |
-| ![]()| ---| --- | ---- | ---- | ----- |
-| ![]()| ---| --- | ---- | ---- | ----- |
-| ![]() | ---| --- | ---- | ---- | ----- |
-| ![]() | ---| --- | ---- | ---- | ----- |
-| ![]()| ---| --- | ---- | ---- | ----- |
+| ![](https://raw.githubusercontent.com/CarlosUPC/P1-Game/master/Enemies/Castle/ezgif.com-resize%20(30).bmp) | ---| --- | ---- | ---- | ----- |
+| ![](https://raw.githubusercontent.com/CarlosUPC/P1-Game/master/Enemies/Castle/ezgif.com-resize%20(31).bmp)| ---| --- | ---- | ---- | ----- |
+| ![](https://raw.githubusercontent.com/CarlosUPC/P1-Game/master/Enemies/Castle/ezgif.com-resize%20(32).bmp)| ---| --- | ---- | ---- | ----- |
+| ![](https://github.com/CarlosUPC/P1-Game/blob/master/Enemies/Castle/ezgif.com-resize%20(33).bmp) | ---| --- | ---- | ---- | ----- |
+
 
 [Return to enemies](https://github.com/AlexandruC5/Project-1/wiki/Design#enemies)
 
@@ -501,23 +500,22 @@ There are two types of routes that the user can choose once he reachs the final 
 
 |   Image | Name | Description | Score | Type | Item |
 | --- | ---| --- | ---- | ---- | ----- |
-| ![]() | ---| --- | ---- | ---- | ----- |
-| ![]() | ---| --- | ---- | ---- | ----- |
-| ![]() | ---| --- | ---- | ---- | ----- |
-|![]() | ---| --- | ---- | ---- | ----- |
-| ![]() | ---| --- | ---- | ---- | ----- |
-| ![]()| ---| --- | ---- | ---- | ----- |
+| ![](https://raw.githubusercontent.com/CarlosUPC/P1-Game/master/Enemies/1stR_Mecha/ezgif.com-resize%20(34).bmp) | ---| --- | ---- | ---- | ----- |
+| ![](https://raw.githubusercontent.com/CarlosUPC/P1-Game/master/Enemies/1stR_Mecha/ezgif.com-resize%20(35).bmp) | ---| --- | ---- | ---- | ----- |
+| ![](https://raw.githubusercontent.com/CarlosUPC/P1-Game/master/Enemies/1stR_Mecha/ezgif.com-resize%20(36).bmp) | ---| --- | ---- | ---- | ----- |
+| ![](https://raw.githubusercontent.com/CarlosUPC/P1-Game/master/Enemies/1stR_Mecha/ezgif.com-resize%20(37).bmp) | ---| --- | ---- | ---- | ----- |
+| ![](https://raw.githubusercontent.com/CarlosUPC/P1-Game/master/Enemies/1stR_Mecha/ezgif.com-resize%20(38).bmp)| ---| --- | ---- | ---- | ----- |
 
 * **Inside Castle Stage (FINAL STAGE)**
 
 |   Image | Name | Description | Score | Type | Item |
 | --- | ---| --- | ---- | ---- | ----- |
-| ![]() | ---| --- | ---- | ---- | ----- |
-| ![]() | ---| --- | ---- | ---- | ----- |
-| ![]() | ---| --- | ---- | ---- | ----- |
-| ![]() | ---| --- | ---- | ---- | ----- |
-| ![]() | ---| --- | ---- | ---- | ----- |
-| ![]() | ---| --- | ---- | ---- | ----- |
+| ![](https://raw.githubusercontent.com/CarlosUPC/P1-Game/master/Enemies/1stR_Final/ezgif.com-resize%20(39).bmp) | ---| --- | ---- | ---- | ----- |
+| ![](https://raw.githubusercontent.com/CarlosUPC/P1-Game/master/Enemies/1stR_Final/ezgif.com-resize%20(41).bmp) | ---| --- | ---- | ---- | ----- |
+| ![](https://raw.githubusercontent.com/CarlosUPC/P1-Game/master/Enemies/1stR_Final/ezgif.com-resize%20(42).bmp) | ---| --- | ---- | ---- | ----- |
+| ![](https://raw.githubusercontent.com/CarlosUPC/P1-Game/master/Enemies/1stR_Final/ezgif.com-resize%20(45).bmp) | ---| --- | ---- | ---- | ----- |
+| ![](https://raw.githubusercontent.com/CarlosUPC/P1-Game/master/Enemies/1stR_Final/ezgif.com-resize%20(43).bmp) | ---| --- | ---- | ---- | ----- |
+| ![](https://raw.githubusercontent.com/CarlosUPC/P1-Game/master/Enemies/1stR_Final/ezgif.com-resize%20(44).bmp) | ---| --- | ---- | ---- | ----- |
 
 ### *The Secret Passage At The Bottom* Route
 
