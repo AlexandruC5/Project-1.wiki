@@ -487,7 +487,8 @@ There are two types of routes that the user can choose once he reachs the final 
 ### Castle's Stage
 
 |   Image | Name | Description | Score | Type | Item |
-| --- | ---| --- | ---- | ---- | ----- |
+| --- | --- | --- | ---- | ---- | ----- | 
+| ![](https://raw.githubusercontent.com/CarlosUPC/P1-Game/master/Enemies/Air/ezgif.com-resize%20(72).bmp) | ---| --- | ---- | ---- | ----- |
 | ![](https://raw.githubusercontent.com/CarlosUPC/P1-Game/master/Enemies/Temple/ezgif.com-resize%20(57).bmp) | ---| --- | ---- | ---- | ----- |
 | ![](https://raw.githubusercontent.com/CarlosUPC/P1-Game/master/Enemies/Water/ezgif.com-resize%20(49).bmp) | ---| --- | ---- | ---- | ----- |
 |![](https://raw.githubusercontent.com/CarlosUPC/P1-Game/master/Enemies/Temple/ezgif.com-resize%20(55).bmp)| ---| --- | ---- | ---- | ----- |
