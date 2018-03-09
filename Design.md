@@ -426,13 +426,13 @@ There are two types of routes that the user can choose once he reachs the final 
 
 |   Image | Name | Description | Score | Type | Item |
 | --- | ---- | ---- | ----- | ---- | ----- |
-| ![](https://raw.githubusercontent.com/CarlosUPC/P1-Game/master/docs/enemies/Water/mame64%202018-03-04%2018-00-53-04.bmp)| Red ship | ---- | ---- | ----- | ---- |
-![](https://raw.githubusercontent.com/CarlosUPC/P1-Game/master/docs/enemies/Water/mame64%202018-03-04%2014-33-34-26.bmp) | Green ship | ---- | ---- | ----- |----| 
-| ![](https://raw.githubusercontent.com/CarlosUPC/P1-Game/master/docs/enemies/Water/mame64%202018-03-04%2014-33-30-28.bmp) | Green rooster ship | --- | ---- | ---- | ----- | 
-| ![](https://raw.githubusercontent.com/CarlosUPC/P1-Game/master/docs/enemies/Water/mame64%202018-03-04%2014-33-47-27.bmp) | Samurai cannonmen | --- | ---- | ---- | ----- | 
-| ![](https://raw.githubusercontent.com/CarlosUPC/P1-Game/master/docs/enemies/Water/mame64%202018-03-04%2018-00-55-04.bmp) | Oriental genie | --- | ---- | ---- | ----- | 
-| ![](https://raw.githubusercontent.com/CarlosUPC/P1-Game/master/docs/enemies/Water/mame64%202018-03-04%2018-01-44-89.bmp) | Robot Fish| --- | ---- | ---- | ----- | 
-| ![](https://raw.githubusercontent.com/CarlosUPC/P1-Game/master/docs/enemies/Water/mame64%202018-03-04%2018-01-51-27.bmp) |BOSS: TURTLETANK | --- | ---- | ---- | ----- | 
+| ![](https://raw.githubusercontent.com/CarlosUPC/P1-Game/master/Enemies/Water/ezgif.com-resize%20(49).bmp)| Red ship | ---- | ---- | ----- | ---- |
+![](https://raw.githubusercontent.com/CarlosUPC/P1-Game/master/Enemies/Water/ezgif.com-resize%20(47).bmp) | Green ship | ---- | ---- | ----- |----| 
+| ![](https://raw.githubusercontent.com/CarlosUPC/P1-Game/master/Enemies/Water/ezgif.com-resize%20(46).bmp) | Green rooster ship | --- | ---- | ---- | ----- | 
+| ![](https://raw.githubusercontent.com/CarlosUPC/P1-Game/master/Enemies/Water/ezgif.com-resize%20(48).bmp) | Samurai cannonmen | --- | ---- | ---- | ----- | 
+| ![](https://raw.githubusercontent.com/CarlosUPC/P1-Game/master/Enemies/Water/ezgif.com-resize%20(50).bmp) | Oriental genie | --- | ---- | ---- | ----- | 
+| ![](https://raw.githubusercontent.com/CarlosUPC/P1-Game/master/Enemies/Water/ezgif.com-resize%20(51).bmp) | Robot Fish| --- | ---- | ---- | ----- | 
+| ![](https://github.com/CarlosUPC/P1-Game/blob/master/Enemies/Water/ezgif.com-resize%20(52).bmp) |BOSS: TURTLETANK | --- | ---- | ---- | ----- | 
 
 [Return to enemies](https://github.com/AlexandruC5/Project-1/wiki/Design#enemies)
 
