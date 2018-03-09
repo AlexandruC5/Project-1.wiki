@@ -507,9 +507,9 @@ There are two types of routes that the user can choose once he reachs the final 
 * **Mecha's stage**
 
 |   Image | Name | Description | Score | Type | Item |
-| --- | ---| --- | ---- | ---- | ----- |
-| --- | ---| --- | ---- | ---- | ----- |
-| --- | ---| --- | ---- | ---- | ----- |
+| ---- | ---| --- | ---- | ---- | ----- |
+| ![](https://raw.githubusercontent.com/CarlosUPC/P1-Game/master/Enemies/Temple/ezgif.com-resize%20(57).bmp) | ---| --- | ---- | ---- | ----- |
+| ![](https://raw.githubusercontent.com/CarlosUPC/P1-Game/master/Enemies/Water/ezgif.com-resize%20(49).bmp) | ---| --- | ---- | ---- | ----- |
 | ![](https://raw.githubusercontent.com/CarlosUPC/P1-Game/master/Enemies/1stR_Mecha/ezgif.com-resize%20(34).bmp) | ---| --- | ---- | ---- | ----- |
 | ![](https://raw.githubusercontent.com/CarlosUPC/P1-Game/master/Enemies/1stR_Mecha/ezgif.com-resize%20(35).bmp) | ---| --- | ---- | ---- | ----- |
 | ![](https://raw.githubusercontent.com/CarlosUPC/P1-Game/master/Enemies/1stR_Mecha/ezgif.com-resize%20(36).bmp) | ---| --- | ---- | ---- | ----- |
@@ -520,6 +520,8 @@ There are two types of routes that the user can choose once he reachs the final 
 
 |   Image | Name | Description | Score | Type | Item |
 | --- | ---| --- | ---- | ---- | ----- |
+| ![](https://raw.githubusercontent.com/CarlosUPC/P1-Game/master/Enemies/Temple/ezgif.com-resize%20(57).bmp) | ---| --- | ---- | ---- | ----- |
+| ![](https://raw.githubusercontent.com/CarlosUPC/P1-Game/master/Enemies/Water/ezgif.com-resize%20(49).bmp) | ---| --- | ---- | ---- | ----- |
 | ![](https://raw.githubusercontent.com/CarlosUPC/P1-Game/master/Enemies/1stR_Final/ezgif.com-resize%20(39).bmp) | ---| --- | ---- | ---- | ----- |
 | ![](https://raw.githubusercontent.com/CarlosUPC/P1-Game/master/Enemies/1stR_Final/ezgif.com-resize%20(41).bmp) | ---| --- | ---- | ---- | ----- |
 | ![](https://raw.githubusercontent.com/CarlosUPC/P1-Game/master/Enemies/1stR_Final/ezgif.com-resize%20(42).bmp) | ---| --- | ---- | ---- | ----- |
@@ -531,14 +533,25 @@ There are two types of routes that the user can choose once he reachs the final 
 
 * **Dungeon's stage**
 
+|   Image | Name | Description | Score | Type | Item |
+| --- | ---| --- | ---- | ---- | ----- |
+| ![](https://raw.githubusercontent.com/CarlosUPC/P1-Game/master/Enemies/Temple/ezgif.com-resize%20(57).bmp) | ---| --- | ---- | ---- | ----- |
+| ![](https://raw.githubusercontent.com/CarlosUPC/P1-Game/master/Enemies/Water/ezgif.com-resize%20(49).bmp) | ---| --- | ---- | ---- | ----- |
+
 * **Sanctuary Stage (FINAL STAGE)**
+
+|   Image | Name | Description | Score | Type | Item |
+| --- | ---| --- | ---- | ---- | ----- |
+| ![](https://raw.githubusercontent.com/CarlosUPC/P1-Game/master/Enemies/Temple/ezgif.com-resize%20(57).bmp) | ---| --- | ---- | ---- | ----- |
+| ![](https://raw.githubusercontent.com/CarlosUPC/P1-Game/master/Enemies/Water/ezgif.com-resize%20(49).bmp) | ---| --- | ---- | ---- | ----- |
 
 ## Mid-bosses (Random enemy)
 
 |   Image | Name | Description | Score | Type | Item |
 | --- | ---| --- | ---- | ---- | ----- |
-| --- | ---| --- | ---- | ---- | ----- |
-| --- | ---| --- | ---- | ---- | ----- |
+| ![](https://raw.githubusercontent.com/CarlosUPC/P1-Game/master/Enemies/Feudal%20Town/ezgif.com-resize%20(23).bmp) | ---| --- | ---- | ---- | ----- |
+| ![](https://raw.githubusercontent.com/CarlosUPC/P1-Game/master/Enemies/Feudal%20Town/ezgif.com-resize%20(24).bmp) | ---| --- | ---- | ---- | ----- |
+|![](https://raw.githubusercontent.com/CarlosUPC/P1-Game/master/Enemies/Feudal%20Town/ezgif.com-resize%20(22).bmp) | ---| --- | ---- | ---- | ----- |
 
 
 [Return to enemies](https://github.com/AlexandruC5/Project-1/wiki/Design#enemies)
