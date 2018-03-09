@@ -1,10 +1,17 @@
 # # Tengai/Sengoku Blade Ace II
+![Tengai](https://github.com/AlexandruC5/Project-1/blob/master/docs/portada%201.jpg)        
+>*Tengai*![Psikyo](https://github.com/AlexandruC5/Project-1/blob/master/docs/portada%202.jpeg)        
+>*Psikyo Logo*
 
 ## **Genre:**
 
 Sengoku Blade is a horizontal side-scrolling shoot’em up game, which was released in Japan in 1996 by Psikyo.
 
 The player can move up, down, right or left, but his movement was affected by the speed of the screen's movement.
+
+![Tengai Intro](https://github.com/AlexandruC5/Project-1/blob/master/docs/into1.png)        
+>*Tengai Intro*![Gameplay Screenshoot](https://github.com/AlexandruC5/Project-1/blob/master/docs/intro%202.png)        
+>*Gameplay Screenshoot*
 
 In the genre Shoot'em up is about defeating all the enemies that appear by shooting them to be able to advance to the next level that is more difficult than the previous one.
 
@@ -17,16 +24,28 @@ There are usually several types of elements, speed boosters, attack, defense, im
 
 The genre Shoot'em up arose with the game Spacewar in 1978. Thanks to him, Arcade games gained much popularity. This game was the precursor and the model to follow for other later games such as:
 
+![Space Invaders](https://github.com/AlexandruC5/Project-1/blob/master/docs/SpaceInvadersTitle.jpg)        
+>*Space Invaders Screenshoot*
 * Space Invaders
 
+![Samurai Aces](https://github.com/AlexandruC5/Project-1/blob/master/docs/samurai%20aces.jpg)        
+>*Samurai Aces Screenshoot*
 * Samurai Aces
 
+![Strikers 1945](https://github.com/AlexandruC5/Project-1/blob/master/docs/strikers%201945.jpg)        
+>*Strikers 1945 Screenshoot*
 * Strikers 1945 (1 and 2)
 
+![Gunbird 2](https://github.com/AlexandruC5/Project-1/blob/master/docs/Gunbird2.jpg)        
+>*Gunbird 2 Screenshoot*
 * Gunbird 2
 
+![Last Resort](https://github.com/AlexandruC5/Project-1/blob/master/docs/last%20resort.jpg)        
+>*Last Resort Screenshoot*
 * Last Resort
 
+![Terra Diver](https://github.com/AlexandruC5/Project-1/blob/master/docs/terra%20diver.jpg)        
+>*Terra Diver Screenshoot*
 * Terra Diver
 
 
