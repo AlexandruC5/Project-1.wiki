@@ -440,7 +440,7 @@ There are two types of routes that the user can choose once he reachs the final 
 
 |   Image | Name | Description | Score | Type | Item |
 | --- | ---| --- | ---- | ---- | ----- | 
-| ![](https://raw.githubusercontent.com/CarlosUPC/P1-Game/master/docs/enemies/Forest/mame64%202018-03-04%2017-30-54-17.bmp) | Green ship | --- | ---- | ---- | ----- | 
+| ![](https://raw.githubusercontent.com/CarlosUPC/P1-Game/master/Enemies/Temple/ezgif.com-resize%20(57).bmp) | Green ship | --- | ---- | ---- | ----- | 
 | ![](https://raw.githubusercontent.com/CarlosUPC/P1-Game/master/Enemies/Forest/ezgif.com-resize%20(67).bmp) | Velociraptor robot | --- | ---- | ---- | ----- | 
 | ![](https://raw.githubusercontent.com/CarlosUPC/P1-Game/master/Enemies/Forest/ezgif.com-resize%20(62).bmp) | Ninja | --- | ---- | ---- | ----- | 
 | ![](https://raw.githubusercontent.com/CarlosUPC/P1-Game/master/Enemies/Forest/ezgif.com-resize%20(63).bmp) | Big Pagoda | --- | ---- | ---- | ----- | 
@@ -507,6 +507,8 @@ There are two types of routes that the user can choose once he reachs the final 
 * **Mecha's stage**
 
 |   Image | Name | Description | Score | Type | Item |
+| --- | ---| --- | ---- | ---- | ----- |
+| --- | ---| --- | ---- | ---- | ----- |
 | --- | ---| --- | ---- | ---- | ----- |
 | ![](https://raw.githubusercontent.com/CarlosUPC/P1-Game/master/Enemies/1stR_Mecha/ezgif.com-resize%20(34).bmp) | ---| --- | ---- | ---- | ----- |
 | ![](https://raw.githubusercontent.com/CarlosUPC/P1-Game/master/Enemies/1stR_Mecha/ezgif.com-resize%20(35).bmp) | ---| --- | ---- | ---- | ----- |
