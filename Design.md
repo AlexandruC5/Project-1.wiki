@@ -537,6 +537,10 @@ There are two types of routes that the user can choose once he reachs the final 
 | --- | ---| --- | ---- | ---- | ----- |
 | ![](https://raw.githubusercontent.com/CarlosUPC/P1-Game/master/Enemies/Temple/ezgif.com-resize%20(57).bmp) | ---| --- | ---- | ---- | ----- |
 | ![](https://raw.githubusercontent.com/CarlosUPC/P1-Game/master/Enemies/Water/ezgif.com-resize%20(49).bmp) | ---| --- | ---- | ---- | ----- |
+| ![](https://raw.githubusercontent.com/CarlosUPC/P1-Game/master/Enemies/2ndR_Dungeon/ezgif.com-resize%20(77).bmp) | ---| --- | ---- | ---- | ----- |
+| ![](https://raw.githubusercontent.com/CarlosUPC/P1-Game/master/Enemies/Air/ezgif.com-resize%20(72).bmp) | ---| --- | ---- | ---- | ----- |
+| ![](https://raw.githubusercontent.com/CarlosUPC/P1-Game/master/Enemies/2ndR_Dungeon/ezgif.com-resize%20(78).bmp) | ---| --- | ---- | ---- | ----- |
+| ![](https://raw.githubusercontent.com/CarlosUPC/P1-Game/master/Enemies/2ndR_Dungeon/ezgif.com-resize%20(79).bmp) | ---| --- | ---- | ---- | ----- |
 
 * **Sanctuary Stage (FINAL STAGE)**
 
@@ -544,6 +548,11 @@ There are two types of routes that the user can choose once he reachs the final 
 | --- | ---| --- | ---- | ---- | ----- |
 | ![](https://raw.githubusercontent.com/CarlosUPC/P1-Game/master/Enemies/Temple/ezgif.com-resize%20(57).bmp) | ---| --- | ---- | ---- | ----- |
 | ![](https://raw.githubusercontent.com/CarlosUPC/P1-Game/master/Enemies/Water/ezgif.com-resize%20(49).bmp) | ---| --- | ---- | ---- | ----- |
+| ![](https://raw.githubusercontent.com/CarlosUPC/P1-Game/master/Enemies/Air/ezgif.com-resize%20(72).bmp) | ---| --- | ---- | ---- | ----- |
+| ![]() | ---| --- | ---- | ---- | ----- |
+| ![](https://raw.githubusercontent.com/CarlosUPC/P1-Game/master/Enemies/2ndR_Santuary/ezgif.com-resize%20(80).bmp) | ---| --- | ---- | ---- | ----- |
+| ![](https://raw.githubusercontent.com/CarlosUPC/P1-Game/master/Enemies/2ndR_Santuary/ezgif.com-resize%20(81).bmp) | ---| --- | ---- | ---- | ----- |
+
 
 ## Mid-bosses (Random enemy)
 
