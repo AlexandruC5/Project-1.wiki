@@ -397,7 +397,7 @@ There are two types of routes that the user can choose once he reachs the final 
 
 2.1.4. [Air's Stage](https://github.com/AlexandruC5/Project-1/wiki/Design#airs-stage)
 
-2.1.5. [4th/MidBoss Stage](https://github.com/AlexandruC5/Project-1/wiki/Design#4thmidboss-stage)
+2.1.5. [Feudal Town](https://github.com/AlexandruC5/Project-1/wiki/Design#feudal-town)
 
 2.1.6. [Castle's Stage](https://github.com/AlexandruC5/Project-1/wiki/Design#castles-stage)
 
@@ -517,6 +517,8 @@ There are two types of routes that the user can choose once he reachs the final 
 | ![](https://raw.githubusercontent.com/CarlosUPC/P1-Game/master/Enemies/1stR_Mecha/ezgif.com-resize%20(37).bmp) | ---| --- | ---- | ---- | ----- |
 | ![](https://raw.githubusercontent.com/CarlosUPC/P1-Game/master/Enemies/1stR_Mecha/ezgif.com-resize%20(38).bmp)| ---| --- | ---- | ---- | ----- |
 
+[Return to enemies](https://github.com/AlexandruC5/Project-1/wiki/Design#enemies)
+
 * **Inside Castle Stage (FINAL STAGE)**
 
 |   Image | Name | Description | Score | Type | Item |
@@ -529,6 +531,8 @@ There are two types of routes that the user can choose once he reachs the final 
 | ![](https://raw.githubusercontent.com/CarlosUPC/P1-Game/master/Enemies/1stR_Final/ezgif.com-resize%20(45).bmp) | ---| --- | ---- | ---- | ----- |
 | ![](https://raw.githubusercontent.com/CarlosUPC/P1-Game/master/Enemies/1stR_Final/ezgif.com-resize%20(43).bmp) | ---| --- | ---- | ---- | ----- |
 | ![](https://raw.githubusercontent.com/CarlosUPC/P1-Game/master/Enemies/1stR_Final/ezgif.com-resize%20(44).bmp) | ---| --- | ---- | ---- | ----- |
+
+[Return to enemies](https://github.com/AlexandruC5/Project-1/wiki/Design#enemies)
 
 ### *The Secret Passage At The Bottom* Route
 
@@ -548,6 +552,8 @@ There are two types of routes that the user can choose once he reachs the final 
 | ![](https://raw.githubusercontent.com/CarlosUPC/P1-Game/master/Enemies/2ndR_Dungeon/ezgif.com-resize%20(78).bmp) | ---| --- | ---- | ---- | ----- |
 | ![](https://raw.githubusercontent.com/CarlosUPC/P1-Game/master/Enemies/2ndR_Dungeon/ezgif.com-resize%20(79).bmp) | ---| --- | ---- | ---- | ----- |
 
+[Return to enemies](https://github.com/AlexandruC5/Project-1/wiki/Design#enemies)
+
 * **Sanctuary Stage (FINAL STAGE)**
 
 |   Image | Name | Description | Score | Type | Item |
@@ -562,8 +568,7 @@ There are two types of routes that the user can choose once he reachs the final 
 | ![](https://raw.githubusercontent.com/CarlosUPC/P1-Game/master/Enemies/2ndR_Santuary/ezgif.com-resize%20(80).bmp) | ---| --- | ---- | ---- | ----- |
 | ![](https://raw.githubusercontent.com/CarlosUPC/P1-Game/master/Enemies/2ndR_Santuary/ezgif.com-resize%20(81).bmp) | ---| --- | ---- | ---- | ----- |
 
-https://raw.githubusercontent.com/CarlosUPC/P1-Game/master/Enemies/Castle/ezgif.com-resize%20(30).bmp
-
+[Return to enemies](https://github.com/AlexandruC5/Project-1/wiki/Design#enemies)
 
 ## Mid-bosses (Random enemy)
 
@@ -572,7 +577,6 @@ https://raw.githubusercontent.com/CarlosUPC/P1-Game/master/Enemies/Castle/ezgif.
 | ![](https://raw.githubusercontent.com/CarlosUPC/P1-Game/master/Enemies/Feudal%20Town/ezgif.com-resize%20(23).bmp) | ---| --- | ---- | ---- | ----- |
 | ![](https://raw.githubusercontent.com/CarlosUPC/P1-Game/master/Enemies/Feudal%20Town/ezgif.com-resize%20(24).bmp) | ---| --- | ---- | ---- | ----- |
 |![](https://raw.githubusercontent.com/CarlosUPC/P1-Game/master/Enemies/Feudal%20Town/ezgif.com-resize%20(22).bmp) | ---| --- | ---- | ---- | ----- |
-
 
 [Return to enemies](https://github.com/AlexandruC5/Project-1/wiki/Design#enemies)
 
