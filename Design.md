@@ -469,12 +469,15 @@ There are two types of routes that the user can choose once he reachs the final 
 
 |   Image | Name | Description | Score | Type | Item |
 | ----| ---| --- | ---- | ---- | ----- |
-| ![]() | ---| --- | ---- | ---- | ----- |
-| ![]() | ---| --- | ---- | ---- | ----- |
-| ![]() | ---| --- | ---- | ---- | ----- |
-|![]() | ---| --- | ---- | ---- | ----- |
-| ![]() | ---| --- | ---- | ---- | ----- |
-| ![]() | ---| --- | ---- | ---- | ----- |
+| ![](https://raw.githubusercontent.com/CarlosUPC/P1-Game/master/Enemies/Feudal%20Town/ezgif.com-resize%20(28).bmp) | ---| --- | ---- | ---- | ----- |
+| ![](https://github.com/CarlosUPC/P1-Game/blob/master/Enemies/Feudal%20Town/ezgif.com-resize%20(29).bmp) | ---| --- | ---- | ---- | ----- |
+| ![](https://raw.githubusercontent.com/CarlosUPC/P1-Game/master/Enemies/Feudal%20Town/ezgif.com-resize%20(27).bmp) | ---| --- | ---- | ---- | ----- |
+| ![](https://raw.githubusercontent.com/CarlosUPC/P1-Game/master/Enemies/Feudal%20Town/ezgif.com-resize%20(23).bmp) | ---| --- | ---- | ---- | ----- |
+| ![](https://raw.githubusercontent.com/CarlosUPC/P1-Game/master/Enemies/Feudal%20Town/ezgif.com-resize%20(24).bmp) | ---| --- | ---- | ---- | ----- |
+|![](https://raw.githubusercontent.com/CarlosUPC/P1-Game/master/Enemies/Feudal%20Town/ezgif.com-resize%20(22).bmp) | ---| --- | ---- | ---- | ----- |
+| ![](https://raw.githubusercontent.com/CarlosUPC/P1-Game/master/Enemies/Feudal%20Town/ezgif.com-resize%20(25).bmp) | ---| --- | ---- | ---- | ----- |
+| ![](https://raw.githubusercontent.com/CarlosUPC/P1-Game/master/Enemies/Feudal%20Town/ezgif.com-resize%20(26).bmp) | ---| --- | ---- | ---- | ----- |
+
 
 [Return to enemies](https://github.com/AlexandruC5/Project-1/wiki/Design#enemies)
 
