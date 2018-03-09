@@ -469,6 +469,9 @@ There are two types of routes that the user can choose once he reachs the final 
 
 |   Image | Name | Description | Score | Type | Item |
 | ----| ---| --- | ---- | ---- | ----- |
+| ![](https://raw.githubusercontent.com/CarlosUPC/P1-Game/master/docs/enemies/Forest/mame64%202018-03-04%2017-30-54-17.bmp) | ---| --- | ---- | ---- | ----- | 
+| ![](https://raw.githubusercontent.com/CarlosUPC/P1-Game/master/Enemies/Water/ezgif.com-resize%20(49).bmp) | ---| --- | ---- | ---- | ----- | 
+| ![](https://github.com/CarlosUPC/P1-Game/blob/master/Enemies/Feudal%20Town/ezgif.com-resize%20(91).bmp) | ---| --- | ---- | ---- | ----- | 
 | ![](https://raw.githubusercontent.com/CarlosUPC/P1-Game/master/Enemies/Feudal%20Town/ezgif.com-resize%20(28).bmp) | ---| --- | ---- | ---- | ----- |
 | ![](https://github.com/CarlosUPC/P1-Game/blob/master/Enemies/Feudal%20Town/ezgif.com-resize%20(29).bmp) | ---| --- | ---- | ---- | ----- |
 | ![](https://raw.githubusercontent.com/CarlosUPC/P1-Game/master/Enemies/Feudal%20Town/ezgif.com-resize%20(27).bmp) | ---| --- | ---- | ---- | ----- |
