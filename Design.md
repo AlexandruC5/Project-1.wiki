@@ -580,6 +580,16 @@ There are two types of routes that the user can choose once he reachs the final 
 
 [Return to enemies](https://github.com/AlexandruC5/Project-1/wiki/Design#enemies)
 
+## Second Loop (1-7)
+
+In Second loop there are some enemies that not only change their difficulty like the others. That enemies also change their aspects in color but appears exactly in same stages 
+
+
+ ![](https://github.com/CarlosUPC/P1-Game/blob/master/Enemies/Second%20Loop/ezgif.com-resize%20(82).bmp)  ![](https://github.com/CarlosUPC/P1-Game/blob/master/Enemies/Second%20Loop/ezgif.com-resize%20(83).bmp) ![](https://github.com/CarlosUPC/P1-Game/blob/master/Enemies/Second%20Loop/ezgif.com-resize%20(84).bmp)  ![](https://github.com/CarlosUPC/P1-Game/blob/master/Enemies/Second%20Loop/ezgif.com-resize%20(85).bmp)  ![](https://github.com/CarlosUPC/P1-Game/blob/master/Enemies/Second%20Loop/ezgif.com-resize%20(86).bmp)  ![](https://github.com/CarlosUPC/P1-Game/blob/master/Enemies/Second%20Loop/ezgif.com-resize%20(87).bmp) 
+![](https://github.com/CarlosUPC/P1-Game/blob/master/Enemies/Second%20Loop/ezgif.com-resize%20(88).bmp)
+![](https://github.com/CarlosUPC/P1-Game/blob/master/Enemies/Second%20Loop/ezgif.com-resize%20(89).bmp)
+![](https://github.com/CarlosUPC/P1-Game/blob/master/Enemies/Second%20Loop/ezgif.com-resize%20(90).bmp)
+
 
 
 ## Items:
