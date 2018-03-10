@@ -11,11 +11,13 @@
 
 6. [Game Completed & End](https://github.com/AlexandruC5/Project-1/wiki/UI#game-completed--end)
 
+***
+
 
  You can check all of the UI sprites here.
 
 
-The game starts with a visual presentation of Psyko, the publisher and developer company of Tengai that continues with a video showing a gameplay where we start to meet some characters and game mechanics. This video will keep looping unless the user inserts a coin (it can insert until 9 coin as maximum). In fact, all the time the video works, is showing in the center of the screen a message that asks the user to insert coins to start.  
+The game starts with a visual presentation of Psikyo, the publisher and developer company of Tengai that continues with a video showing a gameplay where we start to meet some characters and game mechanics. This video will keep looping unless the user inserts a coin (it can insert until 9 coin as maximum). In fact, all the time the video works, is showing in the center of the screen a message that asks the user to insert coins to start.  
 
  
 
