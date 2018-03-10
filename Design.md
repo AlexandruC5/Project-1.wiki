@@ -12,9 +12,9 @@
 
 1.1. [Characters](https://github.com/AlexandruC5/Project-1/wiki/Design#characters)
 
-1.2. [Special Characters](https://github.com/AlexandruC5/Project-1/wiki/Design/_edit#special-characters)
+1.2. [Special Characters](https://github.com/AlexandruC5/Project-1/wiki/Design#special-characters)
 
-1.3. [Game's Plotline](https://github.com/AlexandruC5/Project-1/wiki/Design/_edit#games-plotline)
+1.3. [Game's Plotline](https://github.com/AlexandruC5/Project-1/wiki/Design#games-plotline)
 
 ### Characters
 
