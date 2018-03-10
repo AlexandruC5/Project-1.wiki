@@ -41,11 +41,21 @@ At this time, Sengoku Blade contains several characters which come from another 
   
 ### Game's plotline
 
-As it mentioned above, Every character of the game has his own plotline and there are two ending for each one. The cooperative mode of the game have several alternative plotlines according to combination of two characters. In the final stage, the user will have to decide which way he faces and get his respective ending.
+As it mentioned above, Every character of the game has his own plotline and there are two ending for each one. The cooperative mode of the game have several alternative plotlines according to combination of two characters. In the final stage, the user will have to decide which way he faces and get his respective ending. The main plotline where all the characters agree is the rescue of the princess Kuzu they accept from the request of the feudal king. In the most individual and cooperative mode endings we can observe the diferent reasons of each character which they accept to save the princess.
+
+* Miko wants the reward offered by the king
+* Sho wants to take revenge on his mother and kill his father (the villiant). He also wants to save Kuzu because he falls in love with her.
+* Tengai has a the moral mission to travel around the world to find and kill evil. He just wants to save the world and predominate peace forever.
+* Junis' personal mission is to find her lost sister calls Jane, who still alive
+* Katana's wants to break free her stolen body by the Villian
+* Ayin wants to find her lost sister calls Asuka.
 
 There are two types of routes that the user can choose once he reachs the final stage. In first hand, there is the *"Break Through The Front Gate"* route, which user picks if he if he follows in a straight line and he will fight to main boss. In second hand, there is the *"The Secret Passage At The Bottom"* route, which user picks if he entered into the secret path and he will be redirected into an alternative ending which ends in a completely different way than the main one.
 
+
+
 ![](https://github.com/CarlosUPC/P1-Game/blob/master/docs/Esquema%20tengai.jpg)
+>Diagram of the plotline. Also Marion has her own ending
 
 ### Single Player Mode
 
