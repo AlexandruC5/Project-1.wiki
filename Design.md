@@ -559,11 +559,11 @@ This ending is different because when Ash comes to rescue Marion he falls in lov
 | ![](https://raw.githubusercontent.com/CarlosUPC/P1-Game/master/Enemies/Temple/ezgif.com-resize%20(57).bmp) | Green ship | easy enemy to kill with one shot. | 100 | no hit | none | 
 | ![](https://raw.githubusercontent.com/CarlosUPC/P1-Game/master/Enemies/Temple/ezgif.com-resize%20(54).bmp) | Red ship | easy enemy to kill with one shot | 400 | no hit | none | 
 | ![](https://raw.githubusercontent.com/CarlosUPC/P1-Game/master/Enemies/Temple/ezgif.com-resize%20(53).bmp) | Demon wheel | weak enemy who shots one small bullet at the player| 200 | hit | none | 
-| ![](https://raw.githubusercontent.com/CarlosUPC/P1-Game/master/Enemies/Temple/ezgif.com-resize%20(55).bmp) | Demon peg-top | fast enemy who has very resistance and shots one small bullet | 2.500 | hit | none  | 
-| ![](https://raw.githubusercontent.com/CarlosUPC/P1-Game/master/Enemies/Temple/ezgif.com-resize%20(58).bmp) | Pagoda | --- | ---- | ---- | ----- | 
-| ![](https://raw.githubusercontent.com/CarlosUPC/P1-Game/master/Enemies/Temple/ezgif.com-resize%20(56).bmp) | Demon cannontank | strong tank enemy taht shots one missile | hit | 14.600 | powe-ups/bomb |
+| ![](https://raw.githubusercontent.com/CarlosUPC/P1-Game/master/Enemies/Temple/ezgif.com-resize%20(55).bmp) | Demon peg-top | fast enemy who has very resistance and shots one small bullet | 2.500 | hit | coin | 
+| ![](https://raw.githubusercontent.com/CarlosUPC/P1-Game/master/Enemies/Temple/ezgif.com-resize%20(58).bmp) | Pagoda | a a turret that shots a small bullet | 6.500 | hit | coin | 
+| ![](https://raw.githubusercontent.com/CarlosUPC/P1-Game/master/Enemies/Temple/ezgif.com-resize%20(56).bmp) | Demon cannontank | strong tank enemy that shots one missile | 14.600 | hit | power-ups/bomb |
 | ![](https://raw.githubusercontent.com/CarlosUPC/P1-Game/master/Enemies/Temple/ezgif.com-resize%20(59).bmp) | Wolf's float | a float who shots a three bullets burst when wolf open his mouth and small bullets following one pattern | 10.000| hit | power-up | 
-| ![](https://raw.githubusercontent.com/CarlosUPC/P1-Game/master/Enemies/Temple/ezgif.com-resize%20(60).bmp) | BOSS: DEVIL'S FACE | a kind of big wheel that shots small bullets in two different patterns and fire wheels| hit | 30.000 | powe-up/bomb | 
+| ![](https://raw.githubusercontent.com/CarlosUPC/P1-Game/master/Enemies/Temple/ezgif.com-resize%20(60).bmp) | BOSS: DEVIL'S FACE | a kind of big wheel that shots small bullets in two different patterns and fire wheels| 30.000 | hit | powe-up/bomb | 
 
 [Return to enemies](https://github.com/AlexandruC5/Project-1/wiki/Design#enemies)
 
