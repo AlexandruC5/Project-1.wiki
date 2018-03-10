@@ -43,7 +43,10 @@ At this time, Sengoku Blade contains several characters which come from another 
 
 ### Game's plotline
 
-As it mentioned above, Every character of the game has his own plotline and there are two ending for each one. The cooperative mode of the game have several alternative plotlines according to combination of two characters. In the final stage, the user will have to decide which way he faces and get his respective ending. The main plotline where all the characters agree is the rescue of the princess Kuzu they accept from the request of the feudal king. In the most individual and cooperative mode endings we can observe the diferent reasons of each character which they accept to save the princess.
+Kuzuhime knows about all the conspiration, and before being kidnapped, she sends a message to our heroes in order to prevent evil from destroying the world. The only have one night and one day before the beginning of the end.
+
+As it mentioned above, Every character of the game has his own plotline and there are two ending for each one. The cooperative mode of the game have several alternative plotlines according to combination of two characters. In the final stage, the user will have to decide which way he faces and get his respective ending. The main plotline where all the characters match is the rescue of the princess Kuzuhime they accept from the request of the feudal king. Before being hijacked, the princess Kuzuhime sends a message to Eastern Lands to prevent the villian's plan to destroy the world at the beginning of next dawn.
+In the most individual and cooperative mode endings we can observe the different reasons of each character which they accept to save the princess.
 
 * Miko wants the reward offered by the king
 * Sho wants to take revenge on his mother and kill his father (the villiant). He also wants to save Kuzu because he falls in love with her.
