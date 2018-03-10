@@ -45,7 +45,7 @@ The genre Shoot'em up arose with the game Spacewar in 1978. Thanks to him, Arcad
 The games was released for arcade Machines, so it was positioned as a 
 challenging game that could make a lot of people leave all their coins into the machine. 
 
-## **History of the Game**
+# **History of the Game**
 
 Sengoku Blade was released for the arcade machines of the arcades in 1996, that same year it was taken to the Sega Saturn console. Psikyo was a Japanese video game developer  founded in 1992. Most of developed arcade games of Psikyo team were vertically scrolling shoot'em ups like sengoku ace I and horizontally scrolling shoot'em game like sengoku ace II (blade) but also they made erotic mah-jong games.
 
@@ -77,11 +77,13 @@ The most popular magazines of the moment gave him a score of 8 out of 10, compar
 
 
 
-## **Technical Profile:** 
+ # **Technical Profile:** 
 
 Of the first generation of games of the company Pshikyo, the game arose for the recreational machines of that moment, between 1993 and 1996.
 
-**Arcade CPU:**
+***
+
+* **Arcade CPU:**
 
 These arcade machines, worked with two processors:
 
@@ -98,7 +100,9 @@ On this CPU only 5 titles worked:
 ![CPU](https://github.com/AlexandruC5/Project-1/blob/master/docs/s1945_pcb.jpg)        
 >*CPU Image* 
 
-**Microprocessor:**
+***
+
+* **Microprocessor:**
 
 As a microprocessor, they used the **Z80**, an 8-bit microprocessor, register-memory, designed to be compatible with a level of code with Intel 8080, so that most of the programs for the 8080 worked on it, especially the operating system CP / M.
 
@@ -119,7 +123,9 @@ The Z80 had eight fundamental improvements over the Intel 8080:
 * Cheaper than the Intel 8080.
 * A special type of reboot that only restarts the program counter so that the Z80 can be used in an ICE development system (circuit emulator).
 
-**Sound chip:**
+***
+
+* **Sound chip:**
 
 The sound chips are about two combinations:
 
@@ -136,5 +142,12 @@ The sound chip could be customized with other sound chips like:
 
 Currently there are several versions of the original game, although this can be played through the MAME emulator.
 
+***
 
+* **Cabinet Machine:**
 
+When we talk about machines that work by inserting coins to play the game we are referring to the cabinet style, very common in video games of the 80s-90s. The size ranges from 5 to 6 feet tall (1.5 to 1.8 meters). Controls are set perpendicular to the monitor and at waistline level. A coin hole is found below the control panel. The sides of the cabinet often display themed art. In the following image we can see Sengoku Blade in a cabinet machine in 1996. 
+
+![](https://camo.githubusercontent.com/2fc31bdcaa2872746a10df10d25850f7b56fc32f/68747470733a2f2f73636f6e74656e742d736561312d312e63646e696e7374616772616d2e636f6d2f76702f37393539343462626432343539656166663532376137336434376631363934322f35423335453536462f7435312e323838352d31352f6533352f32363333373031365f3836343836353333303337333332345f323731373136383537383239323837353236345f6e2e6a70673f69675f63616368655f6b65793d4d5459354f544d354d6a6b354d7a55344f44497a4f4445774f512533442533442e32)
+
+> 
