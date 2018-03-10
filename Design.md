@@ -203,6 +203,11 @@ If you enter The Secret Passage at the Bottom, the ending will be slightly diffe
 ![](http://www.vgmuseum.com/end/arcade/c/tengayin-bottomroute6.png)
 ![](http://www.vgmuseum.com/end/arcade/c/tengayin-bottomroute7.png)
 
+### Marion's Endings
+
+* **Ending 1
+![]()
+
 ### Bad endings
 
 Upon losing, all characters will have the same bad ending where the world will have to face the cruelty of the beast and all the creatures will be burnt.
