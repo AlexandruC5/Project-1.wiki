@@ -206,7 +206,8 @@ If you enter The Secret Passage at the Bottom, the ending will be slightly diffe
 ### Marion's Endings
 
 * **Ending 1
-![]()
+
+![](https://github.com/CarlosUPC/P1-Game/blob/master/Marion%20Endings/marion.png)
 
 ### Bad endings
 
@@ -443,6 +444,15 @@ They both together will begin a new journey with 20,000 brave soldiers and conqu
 ![](http://www.vgmuseum.com/end/arcade/c/tengtengai-ayin9.png)
 ![](http://www.vgmuseum.com/end/arcade/c/tengtengai-ayin10.png)
 
+## Marion & Miko
+![]()
+## Marion & Tengai
+![]()
+## Marion & Katana
+![]()
+## Marion & Sho
+![]()
+## Marion & Junis
 
 # Analysis of each level
 
