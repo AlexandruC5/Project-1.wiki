@@ -469,17 +469,17 @@ There are two types of routes that the user can choose once he reachs the final 
 
 |   Image | Name | Description | Score | Type | Item |
 | --- | --- | --- | ---- | ---- | ----- | 
-| ![](https://raw.githubusercontent.com/CarlosUPC/P1-Game/master/Enemies/Temple/ezgif.com-resize%20(57).bmp) | ---| --- | ---- | ---- | ----- | 
-| ![](https://raw.githubusercontent.com/CarlosUPC/P1-Game/master/Enemies/Water/ezgif.com-resize%20(49).bmp) | ---| --- | ---- | ---- | ----- | 
-| ![](https://github.com/CarlosUPC/P1-Game/blob/master/Enemies/Feudal%20Town/ezgif.com-resize%20(91).bmp) | ---| --- | ---- | ---- | ----- | 
-| ![](https://raw.githubusercontent.com/CarlosUPC/P1-Game/master/Enemies/Feudal%20Town/ezgif.com-resize%20(28).bmp) | ---| --- | ---- | ---- | ----- |
-| ![](https://github.com/CarlosUPC/P1-Game/blob/master/Enemies/Feudal%20Town/ezgif.com-resize%20(29).bmp) | ---| --- | ---- | ---- | ----- |
-| ![](https://raw.githubusercontent.com/CarlosUPC/P1-Game/master/Enemies/Feudal%20Town/ezgif.com-resize%20(27).bmp) | ---| --- | ---- | ---- | ----- |
-| ![](https://raw.githubusercontent.com/CarlosUPC/P1-Game/master/Enemies/Feudal%20Town/ezgif.com-resize%20(23).bmp) | ---| --- | ---- | ---- | ----- |
-| ![](https://raw.githubusercontent.com/CarlosUPC/P1-Game/master/Enemies/Feudal%20Town/ezgif.com-resize%20(24).bmp) | ---| --- | ---- | ---- | ----- |
-|![](https://raw.githubusercontent.com/CarlosUPC/P1-Game/master/Enemies/Feudal%20Town/ezgif.com-resize%20(22).bmp) | ---| --- | ---- | ---- | ----- |
-| ![](https://raw.githubusercontent.com/CarlosUPC/P1-Game/master/Enemies/Feudal%20Town/ezgif.com-resize%20(25).bmp) | ---| --- | ---- | ---- | ----- |
-| ![](https://raw.githubusercontent.com/CarlosUPC/P1-Game/master/Enemies/Feudal%20Town/ezgif.com-resize%20(26).bmp) | ---| --- | ---- | ---- | ----- |
+| ![](https://raw.githubusercontent.com/CarlosUPC/P1-Game/master/Enemies/Temple/ezgif.com-resize%20(57).bmp) | Green ship | --- | ---- | ---- | ----- | 
+| ![](https://raw.githubusercontent.com/CarlosUPC/P1-Game/master/Enemies/Water/ezgif.com-resize%20(49).bmp) |Red ship | --- | ---- | ---- | ----- | 
+| ![](https://github.com/CarlosUPC/P1-Game/blob/master/Enemies/Feudal%20Town/ezgif.com-resize%20(91).bmp) | Samurai hornmen | --- | ---- | ---- | ----- | 
+| ![](https://raw.githubusercontent.com/CarlosUPC/P1-Game/master/Enemies/Feudal%20Town/ezgif.com-resize%20(28).bmp) | double dagger drone | --- | ---- | ---- | ----- |
+| ![](https://github.com/CarlosUPC/P1-Game/blob/master/Enemies/Feudal%20Town/ezgif.com-resize%20(29).bmp) | Samurai cannonmen | --- | ---- | ---- | ----- |
+| ![](https://raw.githubusercontent.com/CarlosUPC/P1-Game/master/Enemies/Feudal%20Town/ezgif.com-resize%20(27).bmp) |Priest| --- | ---- | ---- | ----- |
+| ![](https://raw.githubusercontent.com/CarlosUPC/P1-Game/master/Enemies/Feudal%20Town/ezgif.com-resize%20(23).bmp) | Mid-boss: dagger sharpener| --- | ---- | ---- | ----- |
+| ![](https://raw.githubusercontent.com/CarlosUPC/P1-Game/master/Enemies/Feudal%20Town/ezgif.com-resize%20(24).bmp) | Mid-boss: Red space| --- | ---- | ---- | ----- |
+|![](https://raw.githubusercontent.com/CarlosUPC/P1-Game/master/Enemies/Feudal%20Town/ezgif.com-resize%20(22).bmp) | Mi-boss: straw hat| --- | ---- | ---- | ----- |
+| ![](https://raw.githubusercontent.com/CarlosUPC/P1-Game/master/Enemies/Feudal%20Town/ezgif.com-resize%20(25).bmp) | BOSS: DEVIL'S MANE| --- | ---- | ---- | ----- |
+| ![](https://raw.githubusercontent.com/CarlosUPC/P1-Game/master/Enemies/Feudal%20Town/ezgif.com-resize%20(26).bmp) |BOSS: DEVIL'S MANE 2nd phase | --- | ---- | ---- | ----- |
 
 
 [Return to enemies](https://github.com/AlexandruC5/Project-1/wiki/Design#enemies)
