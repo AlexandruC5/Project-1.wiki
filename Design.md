@@ -575,7 +575,7 @@ This ending is different because when Ash comes to rescue Marion he falls in lov
 ![](https://raw.githubusercontent.com/CarlosUPC/P1-Game/master/Enemies/Water/ezgif.com-resize%20(47).bmp) | Green ship | easy enemy to kill with one shot.| 100 | no hit | none | 
 | ![](https://raw.githubusercontent.com/CarlosUPC/P1-Game/master/Enemies/Water/ezgif.com-resize%20(46).bmp) | Green rooster ship | a weak enemy who dies with one hit | 200 | no hit | none | 
 | ![](https://raw.githubusercontent.com/CarlosUPC/P1-Game/master/Enemies/Water/ezgif.com-resize%20(48).bmp) | Samurai cannonmen | tank robot who shots a two bullets burst with slow speed at the player. | 8.000 | hit | bomb | 
-| ![](https://raw.githubusercontent.com/CarlosUPC/P1-Game/master/Enemies/Water/ezgif.com-resize%20(50).bmp) | Oriental genie | A tough flying man that shoots a lot of small bullets at the player. | ---- | ---- | coin | 
+| ![](https://raw.githubusercontent.com/CarlosUPC/P1-Game/master/Enemies/Water/ezgif.com-resize%20(50).bmp) | Oriental genie | A tough flying man that shoots a lot of small bullets at the player. | 1.400 | hit | coin | 
 | ![](https://raw.githubusercontent.com/CarlosUPC/P1-Game/master/Enemies/Water/ezgif.com-resize%20(51).bmp) | Robot Fish | small and weak robot who quickly moves forward and attack the player  | 200 | melee | none | 
 | ![](https://github.com/CarlosUPC/P1-Game/blob/master/Enemies/Water/ezgif.com-resize%20(52).bmp) |BOSS: TURTLETANK | strong machine that shots several missiles and small bullets thrown diagonally | 30.000 | hit | power-ups/bomb | 
 
