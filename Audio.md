@@ -76,4 +76,21 @@ The last music track sounds when you have finished the playing session and ranki
 | [The king is evil too](https://github.com/CarlosUPC/P1-Game/blob/master/Audio/Music/20_The_king_is_evil_too.ogg) | 0:44 | High score |![](https://github.com/CarlosUPC/P1-Game/raw/master/docs/UI/Ranking.bmp)|
 
 
-# Effects
+# Voices
+
+About the voices, each current character has its own voice sample depending on actions. Those are the following:
+
+**Selected - Restart**
+Each character has its own "introduction" when it is selected. Moreover, during gameplay if you are hit, they say it again when they come back into play.
+
+**Bomb Attack**
+All characters shoot differently with their normal attacks and special attacks and bombs. This sound pops-out when using one bomb.
+
+**Power Up**
+To improve your attack you have to pick up "power ups". Each character has its sound when collecting one. This audio is repeated until the forth level of power.
+
+**Is Hit**
+When one fire ball hits the character dies screaming:
+
+**Charged Attack**
+In this case, these audios are quite hidden because they only appear when charging the simple attack (maintaining "ctrl" button pressed).
