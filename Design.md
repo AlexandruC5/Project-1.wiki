@@ -407,6 +407,8 @@ There are two types of routes that the user can choose once he reachs the final 
 
 2.1.9. [Mid-Bosses](https://github.com/AlexandruC5/Project-1/wiki/Design#mid-bosses-random-enemy)
 
+2.1.10. [2nd Loop](https://github.com/AlexandruC5/Project-1/wiki/Design#second-loop)
+
 ### Temple's Stage
 
 |   Image | Name | Description | Score | Type | Item |
@@ -590,6 +592,7 @@ In Second loop there are some enemies that not only change their difficulty like
 ![](https://github.com/CarlosUPC/P1-Game/blob/master/Enemies/Second%20Loop/ezgif.com-resize%20(89).bmp)
 ![](https://github.com/CarlosUPC/P1-Game/blob/master/Enemies/Second%20Loop/ezgif.com-resize%20(90).bmp)
 
+[Return to enemies](https://github.com/AlexandruC5/Project-1/wiki/Design#enemies)
 
 
 ## Items:
