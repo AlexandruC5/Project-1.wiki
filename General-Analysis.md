@@ -47,11 +47,15 @@ challenging game that could make a lot of people leave all their coins into the 
 
 ## **History of the Game**
 
-Sengoku Blade was released for the arcade machines of the arcades in 1996, that same year it was taken to the Sega Saturn console.
+Sengoku Blade was released for the arcade machines of the arcades in 1996, that same year it was taken to the Sega Saturn console. Psikyo was a Japanese video game developer  founded in 1992. Most of developed arcade games of Psikyo team were vertically scrolling shoot'em ups like sengoku ace I and horizontally scrolling shoot'em game like sengoku ace II (blade) but also they made erotic mah-jong games.
 
 ![](https://github.com/AlexandruC5/Project-1/blob/master/docs/portada%201.jpg)  ![](https://github.com/AlexandruC5/Project-1/blob/master/docs/screen%20arcade.jpg)
 
+>**Sega Saturn**: Japan, Psikyo, 1996
+
 ![](https://github.com/AlexandruC5/Project-1/blob/master/docs/portadasaturn.jpg)  ![](https://github.com/AlexandruC5/Project-1/blob/master/docs/screensaturn.jpg)
+
+>**Sega Saturn:** Japan, Psikyo, 1996
 
 Also in 1996, it was adapted to manga, including the commercialization of several PVC figures.
 
@@ -59,13 +63,18 @@ In 2004, the game was released for PlayStation 2 included in the Psikyo Shooting
 
 ![](https://github.com/AlexandruC5/Project-1/blob/master/docs/portadaplay2.jpg)  ![](https://github.com/AlexandruC5/Project-1/blob/master/docs/screenplay2.jpg)
 
+ >**PlayStation 2:** Japan, Taito, 2004
+
 In 2005 the company Psikyo disappeared.
 
 In 2014, the game was remastered and launched for iOS and Android mobile devices.
 
 ![](https://github.com/AlexandruC5/Project-1/blob/master/docs/portadamobile.jpg)  ![](https://github.com/AlexandruC5/Project-1/blob/master/docs/screen%20mobile.jpg)
 
+>**iOS and Android mobile devices:** Mobirix, 2014
+
 The most popular magazines of the moment gave him a score of 8 out of 10, comparing his unique and retail graphic style with the game Gunbird. It was a highly valued game whose content inspired many other games of the same style.
+
 
 
 ## **Technical Profile:** 
