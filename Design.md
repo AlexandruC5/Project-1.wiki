@@ -233,6 +233,7 @@ In the cooperative ending with Miko and Ayin, Miko will cheat on Ayin and send h
 
 **Miko-Katana**
 
+In the ending with Miko and Katana, as a winning gift Katana gives Miko the armor but Miko does not want it, while complaining she wakes up from the "nightmare" she was having noticing that it was all a dream.
 
 ![](http://www.vgmuseum.com/end/arcade/c/tengmiko-katana1.png)
 ![](http://www.vgmuseum.com/end/arcade/c/tengmiko-katana2.png)
@@ -244,6 +245,8 @@ In the cooperative ending with Miko and Ayin, Miko will cheat on Ayin and send h
 ![](http://www.vgmuseum.com/end/arcade/c/tengmiko-katana8.png)
 
 **Miko-Tengai**
+
+The princess is dead and Tengai suggest to Miko that she disguise herself as the princess. Miko does it and Tengai continues with his journey to save the world while Miko is in the castle.
 
 ![](http://www.vgmuseum.com/end/arcade/c/tengmiko-tengai1.png)
 ![](http://www.vgmuseum.com/end/arcade/c/tengmiko-tengai2.png)
@@ -257,6 +260,8 @@ In the cooperative ending with Miko and Ayin, Miko will cheat on Ayin and send h
 
 **Katana-Ayin**
 
+Katana gets her body back and discusses with Ayin what she¡s going to do to get back on it. She tells him to meet her in six days and if she becomes human again she wil be there. They meet six days later and they begin a journey together.
+
 ![](http://www.vgmuseum.com/end/arcade/c/tengkatana-ayin1.png)
 ![](http://www.vgmuseum.com/end/arcade/c/tengkatana-ayin2.png)
 ![](http://www.vgmuseum.com/end/arcade/c/tengkatana-ayin3.png)
@@ -269,6 +274,8 @@ In the cooperative ending with Miko and Ayin, Miko will cheat on Ayin and send h
 ![](http://www.vgmuseum.com/end/arcade/c/tengkatana-ayin10.png)
 
 **Katana-Junis**
+
+The story behind this team play ending is that Hagane (Katana) becomes human again and proclaims the kiss Junis promised, beginning a new journey both women being "together".
 
 ![](http://www.vgmuseum.com/end/arcade/c/tengkatana-junis1.png)
 ![](http://www.vgmuseum.com/end/arcade/c/tengkatana-junis2.png)
@@ -289,6 +296,8 @@ In the cooperative ending with Miko and Ayin, Miko will cheat on Ayin and send h
 
 **Katana-Sho**
 
+In this ending Katana gets back her body. Sho is surprised by the fact Katana is a woman. As the evil lord is his father, he have lost his family and evrything. Katana asks him to be part of his family, but Sho's asks her to be his mother.
+
 ![](http://www.vgmuseum.com/end/arcade/c/tengkatana-sho1.png)
 ![](http://www.vgmuseum.com/end/arcade/c/tengkatana-sho2.png)
 ![](http://www.vgmuseum.com/end/arcade/c/tengkatana-sho3.png)
@@ -305,6 +314,8 @@ In the cooperative ending with Miko and Ayin, Miko will cheat on Ayin and send h
 
 **Tengai-Katana**
 
+In Tengai & Katana Ending, Tengai transfers Katana's soul into her body and he discovers that Katana is a woman. He dresses Katana with a schoolgirl uniform.
+
 ![](http://www.vgmuseum.com/end/arcade/c/tengtengai-katana1.png)
 ![](http://www.vgmuseum.com/end/arcade/c/tengtengai-katana2.png)
 ![](http://www.vgmuseum.com/end/arcade/c/tengtengai-katana3.png)
@@ -319,6 +330,8 @@ In the cooperative ending with Miko and Ayin, Miko will cheat on Ayin and send h
 
 **Tengai-Sho**
 
+Sho is sad because of his father's death. Tengai tries to cheer him up by taking Sho in a journey where they will defeat evil spirits.
+
 ![](http://www.vgmuseum.com/end/arcade/c/tengtengai-sho1.png)
 ![](http://www.vgmuseum.com/end/arcade/c/tengtengai-sho2.png)
 ![](http://www.vgmuseum.com/end/arcade/c/tengtengai-sho3.png)
@@ -328,6 +341,8 @@ In the cooperative ending with Miko and Ayin, Miko will cheat on Ayin and send h
 ![](http://www.vgmuseum.com/end/arcade/c/tengtengai-sho7.png)
 
 **Tengai-Junis**
+
+Tengai advises Junis to quit being a ninja and to have an ordinary life. After this, he dresses her as a schoolgirl.
 
 ![](http://www.vgmuseum.com/end/arcade/c/tengtengai-junis1.png)
 ![](http://www.vgmuseum.com/end/arcade/c/tengtengai-junis2.png)
@@ -341,6 +356,8 @@ In the cooperative ending with Miko and Ayin, Miko will cheat on Ayin and send h
 
 **Junis-Ayin**
 
+Junis asks Ayin how he can fly without a magical crystal device. He says that he actually got one from a witch.
+
 ![](http://www.vgmuseum.com/end/arcade/c/tengjunis-ayin1.png)
 ![](http://www.vgmuseum.com/end/arcade/c/tengjunis-ayin2.png)
 ![](http://www.vgmuseum.com/end/arcade/c/tengjunis-ayin3.png)
@@ -353,6 +370,8 @@ In the cooperative ending with Miko and Ayin, Miko will cheat on Ayin and send h
 
 **Junis-Miko**
 
+Junis and Miko will begin a story together when they finish saving the hostages and finding out that Junis's sister wasn't one of them. They will begin an "interesting" new story together.
+
 ![](http://www.vgmuseum.com/end/arcade/c/tengmiko-junis1.png)
 ![](http://www.vgmuseum.com/end/arcade/c/tengmiko-junis2.png)
 ![](http://www.vgmuseum.com/end/arcade/c/tengmiko-junis3.png)
@@ -362,6 +381,8 @@ In the cooperative ending with Miko and Ayin, Miko will cheat on Ayin and send h
 
 
 **Sho-Miko**
+
+Miko and Sho will end the story and Miko will decide that both of the, are about to start a journey to gain knowledge together.
 
 ![](http://www.vgmuseum.com/end/arcade/c/tengmiko-sho1.png)
 ![](http://www.vgmuseum.com/end/arcade/c/tengmiko-sho2.png)
@@ -377,6 +398,8 @@ In the cooperative ending with Miko and Ayin, Miko will cheat on Ayin and send h
 
 **Sho-Junis**
 
+Junis will try to comfort Sho telling him she can be his mother if he wants it, and Sho doesn't hesitate a second and tells her to take a bath with him as she is his new mom.
+
 ![](http://www.vgmuseum.com/end/arcade/c/tengsho-junis1.png)
 ![](http://www.vgmuseum.com/end/arcade/c/tengsho-junis2.png)
 ![](http://www.vgmuseum.com/end/arcade/c/tengsho-junis3.png)
@@ -391,6 +414,8 @@ In the cooperative ending with Miko and Ayin, Miko will cheat on Ayin and send h
 
 **Ayin-Sho**
 
+Sho's master Ayin will die in his arms, but his memory will alwyas rest in Sho's heart.
+
 ![](http://www.vgmuseum.com/end/arcade/c/tengsho-ayin1.png)
 ![](http://www.vgmuseum.com/end/arcade/c/tengsho-ayin2.png)
 ![](http://www.vgmuseum.com/end/arcade/c/tengsho-ayin3.png)
@@ -399,6 +424,8 @@ In the cooperative ending with Miko and Ayin, Miko will cheat on Ayin and send h
 ![](http://www.vgmuseum.com/end/arcade/c/tengsho-ayin6.png)
 
 **Ayin-Tengai**
+
+They both together will begin a new journey with 20,000 brave soldiers and conquer the 7 continents, but that's another story...
 
 ![](http://www.vgmuseum.com/end/arcade/c/tengtengai-ayin1.png)
 ![](http://www.vgmuseum.com/end/arcade/c/tengtengai-ayin2.png)
