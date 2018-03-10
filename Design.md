@@ -407,7 +407,7 @@ There are two types of routes that the user can choose once he reachs the final 
 
 2.1.9. [Mid-Bosses](https://github.com/AlexandruC5/Project-1/wiki/Design#mid-bosses-random-enemy)
 
-2.1.10. [2nd Loop](https://github.com/AlexandruC5/Project-1/wiki/Design#second-loop)
+2.1.10. [Second Loop](https://github.com/AlexandruC5/Project-1/wiki/Design#second-loop-1-7)
 
 ### Temple's Stage
 
