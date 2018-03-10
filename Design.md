@@ -256,7 +256,7 @@ Upon losing, all characters will have the same bad ending where the world will h
 
 Depending on the combination of the characters you choose in the teamplay mode there will be different endings.
 
-**Miko & Ayin**
+### **Miko & Ayin**
 
 In the cooperative ending with Miko and Ayin, Miko will cheat on Ayin and send him to space to obtain alone the reward. But when she personates Ayin she will find out a maiden has already taken al the reward. And while Ayin is in outer space whining about himself being a complete fool.
 
@@ -272,7 +272,7 @@ In the cooperative ending with Miko and Ayin, Miko will cheat on Ayin and send h
 ![](http://www.vgmuseum.com/end/arcade/c/tengmiko-ayin10.png)
 ![](http://www.vgmuseum.com/end/arcade/c/tengmiko-ayin11.png)
 
-**Miko & Katana**
+### **Miko & Katana**
 
 In the ending with Miko and Katana, as a winning gift Katana gives Miko the armor but Miko does not want it, while complaining she wakes up from the "nightmare" she was having noticing that it was all a dream.
 
@@ -285,7 +285,7 @@ In the ending with Miko and Katana, as a winning gift Katana gives Miko the armo
 ![](http://www.vgmuseum.com/end/arcade/c/tengmiko-katana7.png)
 ![](http://www.vgmuseum.com/end/arcade/c/tengmiko-katana8.png)
 
-**Miko & Tengai**
+### **Miko & Tengai**
 
 The princess is dead and Tengai suggest to Miko that she disguise herself as the princess. Miko does it and Tengai continues with his journey to save the world while Miko is in the castle.
 
@@ -299,7 +299,7 @@ The princess is dead and Tengai suggest to Miko that she disguise herself as the
 ![](http://www.vgmuseum.com/end/arcade/c/tengmiko-tengai8.png)
 ![]()
 
-**Katana & Ayin**
+### **Katana & Ayin**
 
 Katana gets her body back and discusses with Ayin what she¡s going to do to get back on it. She tells him to meet her in six days and if she becomes human again she wil be there. They meet six days later and they begin a journey together.
 
@@ -314,7 +314,7 @@ Katana gets her body back and discusses with Ayin what she¡s going to do to get
 ![](http://www.vgmuseum.com/end/arcade/c/tengkatana-ayin9.png)
 ![](http://www.vgmuseum.com/end/arcade/c/tengkatana-ayin10.png)
 
-**Katana & Junis**
+### **Katana & Junis**
 
 The story behind this team play ending is that Hagane (Katana) becomes human again and proclaims the kiss Junis promised, beginning a new journey both women being "together".
 
@@ -335,7 +335,7 @@ The story behind this team play ending is that Hagane (Katana) becomes human aga
 ![](http://www.vgmuseum.com/end/arcade/c/tengkatana-junis16.png)
 ![](http://www.vgmuseum.com/end/arcade/c/tengkatana-junis17.png)
 
-**Katana & Sho**
+### **Katana & Sho**
 
 In this ending Katana gets back her body. Sho is surprised by the fact Katana is a woman. As the evil lord is his father, he have lost his family and evrything. Katana asks him to be part of his family, but Sho's asks her to be his mother.
 
@@ -353,7 +353,7 @@ In this ending Katana gets back her body. Sho is surprised by the fact Katana is
 ![](http://www.vgmuseum.com/end/arcade/c/tengkatana-sho12.png)
 ![](http://www.vgmuseum.com/end/arcade/c/tengkatana-sho13.png)
 
-**Tengai & Katana**
+### **Tengai & Katana**
 
 In Tengai & Katana Ending, Tengai transfers Katana's soul into her body and he discovers that Katana is a woman. He dresses Katana with a schoolgirl uniform.
 
@@ -369,7 +369,7 @@ In Tengai & Katana Ending, Tengai transfers Katana's soul into her body and he d
 ![](http://www.vgmuseum.com/end/arcade/c/tengtengai-katana10.png)
 ![](http://www.vgmuseum.com/end/arcade/c/tengtengai-katana11.png)
 
-**Tengai & Sho**
+### **Tengai & Sho**
 
 Sho is sad because of his father's death. Tengai tries to cheer him up by taking Sho in a journey where they will defeat evil spirits.
 
@@ -381,7 +381,7 @@ Sho is sad because of his father's death. Tengai tries to cheer him up by taking
 ![](http://www.vgmuseum.com/end/arcade/c/tengtengai-sho6.png)
 ![](http://www.vgmuseum.com/end/arcade/c/tengtengai-sho7.png)
 
-**Tengai & Junis**
+### **Tengai & Junis**
 
 Tengai advises Junis to quit being a ninja and to have an ordinary life. After this, he dresses her as a schoolgirl.
 
@@ -395,7 +395,7 @@ Tengai advises Junis to quit being a ninja and to have an ordinary life. After t
 ![](http://www.vgmuseum.com/end/arcade/c/tengtengai-junis8.png)
 ![](http://www.vgmuseum.com/end/arcade/c/tengtengai-junis9.png)
 
-**Junis & Ayin**
+### **Junis & Ayin**
 
 Junis asks Ayin how he can fly without a magical crystal device. He says that he actually got one from a witch.
 
@@ -409,7 +409,7 @@ Junis asks Ayin how he can fly without a magical crystal device. He says that he
 ![](http://www.vgmuseum.com/end/arcade/c/tengjunis-ayin8.png)
 ![](http://www.vgmuseum.com/end/arcade/c/tengjunis-ayin9.png)
 
-**Junis & Miko**
+### **Junis & Miko**
 
 Junis and Miko will begin a story together when they finish saving the hostages and finding out that Junis's sister wasn't one of them. They will begin an "interesting" new story together.
 
@@ -421,7 +421,7 @@ Junis and Miko will begin a story together when they finish saving the hostages 
 ![](http://www.vgmuseum.com/end/arcade/c/tengmiko-junis6.png)
 
 
-**Sho & Miko**
+### **Sho & Miko**
 
 Miko and Sho will end the story and Miko will decide that both of the, are about to start a journey to gain knowledge together.
 
@@ -437,7 +437,7 @@ Miko and Sho will end the story and Miko will decide that both of the, are about
 ![](http://www.vgmuseum.com/end/arcade/c/tengmiko-sho10.png)
 ![](http://www.vgmuseum.com/end/arcade/c/tengmiko-sho11.png)
 
-**Sho & Junis**
+### **Sho & Junis**
 
 Junis will try to comfort Sho telling him she can be his mother if he wants it, and Sho doesn't hesitate a second and tells her to take a bath with him as she is his new mom.
 
@@ -453,7 +453,7 @@ Junis will try to comfort Sho telling him she can be his mother if he wants it, 
 ![](http://www.vgmuseum.com/end/arcade/c/tengsho-junis10.png)
 ![](http://www.vgmuseum.com/end/arcade/c/tengsho-junis11.png)
 
-**Ayin & Sho**
+### **Ayin & Sho**
 
 Sho's master Ayin will die in his arms, but his memory will alwyas rest in Sho's heart.
 
@@ -464,7 +464,7 @@ Sho's master Ayin will die in his arms, but his memory will alwyas rest in Sho's
 ![](http://www.vgmuseum.com/end/arcade/c/tengsho-ayin5.png)
 ![](http://www.vgmuseum.com/end/arcade/c/tengsho-ayin6.png)
 
-**Ayin & Tengai**
+### **Ayin & Tengai**
 
 They both together will begin a new journey with 20,000 brave soldiers and conquer the 7 continents, but that's another story...
 
