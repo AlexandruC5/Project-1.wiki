@@ -65,7 +65,7 @@ Tengai was launched on the market at a time when shoot'em up games decreased in 
 
 Sengoku Blade was released for the arcade machines of the arcades in 1996, that same year it was taken to the Sega Saturn console. Psikyo was a Japanese video game developer  founded in 1992. Most of developed arcade games of Psikyo team were vertically scrolling shoot'em ups like sengoku ace I and horizontally scrolling shoot'em game like sengoku ace II (blade) but also they made erotic mah-jong games.
 
-![](https://camo.githubusercontent.com/2fc31bdcaa2872746a10df10d25850f7b56fc32f/68747470733a2f2f73636f6e74656e742d736561312d312e63646e696e7374616772616d2e636f6d2f76702f37393539343462626432343539656166663532376137336434376631363934322f35423335453536462f7435312e323838352d31352f6533352f32363333373031365f3836343836353333303337333332345f323731373136383537383239323837353236345f6e2e6a70673f69675f63616368655f6b65793d4d5459354f544d354d6a6b354d7a55344f44497a4f4445774f512533442533442e32)  ![](https://github.com/AlexandruC5/Project-1/blob/master/docs/screen%20arcade.jpg)
+![](https://camo.githubusercontent.com/9e8c43f9f1f085c93aba4abb826ee3ee131c0ee3/687474703a2f2f70686f746f732e316869676873636f72652e636f6d2f54656e6761692d4a616d6d612d50616e646f7261732d426f782d332d7334373733302d32303136303830353039343534342e6a7067)  ![](https://github.com/AlexandruC5/Project-1/blob/master/docs/screen%20arcade.jpg)
 
 >**Arcade:** Japan, Psikyo, 1996
 
