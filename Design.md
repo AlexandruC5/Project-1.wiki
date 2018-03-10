@@ -61,7 +61,7 @@ There are two types of routes that the user can choose once he reachs the final 
 ### Cooperative Mode
 
 * [Miko & Ayin Ending](https://github.com/AlexandruC5/Project-1/wiki/Design#miko--ayin) 
-* [Miko & Katana Ending]https://github.com/AlexandruC5/Project-1/wiki/Design#miko--katana) 
+* [Miko & Katana Ending](https://github.com/AlexandruC5/Project-1/wiki/Design#miko--katana) 
 * [Miko & Tengai Ending](https://github.com/AlexandruC5/Project-1/wiki/Design#miko--tengai) 
 * [Katana & Ayin Ending](https://github.com/AlexandruC5/Project-1/wiki/Design#katana--ayin) 
 * [Katana & Yunis Ending](https://github.com/AlexandruC5/Project-1/wiki/Design#katana--yunis) 
