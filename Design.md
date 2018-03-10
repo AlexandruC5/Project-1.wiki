@@ -559,11 +559,11 @@ This ending is different because when Ash comes to rescue Marion he falls in lov
 | ![](https://raw.githubusercontent.com/CarlosUPC/P1-Game/master/Enemies/Temple/ezgif.com-resize%20(57).bmp) | Green ship | easy enemy to kill with one shot. | 100 | no hit | none | 
 | ![](https://raw.githubusercontent.com/CarlosUPC/P1-Game/master/Enemies/Temple/ezgif.com-resize%20(54).bmp) | Red ship | easy enemy to kill with one shot | 400 | no hit | none | 
 | ![](https://raw.githubusercontent.com/CarlosUPC/P1-Game/master/Enemies/Temple/ezgif.com-resize%20(53).bmp) | Demon wheel | --- | ---- | ---- | ----- | 
-| ![](https://raw.githubusercontent.com/CarlosUPC/P1-Game/master/Enemies/Temple/ezgif.com-resize%20(55).bmp) | Demon peg-top | --- | ---- | ---- | ----- | 
+| ![](https://raw.githubusercontent.com/CarlosUPC/P1-Game/master/Enemies/Temple/ezgif.com-resize%20(55).bmp) | Demon peg-top | --- | hit | 2.400 | none  | 
 | ![](https://raw.githubusercontent.com/CarlosUPC/P1-Game/master/Enemies/Temple/ezgif.com-resize%20(58).bmp) | Pagoda | --- | ---- | ---- | ----- | 
-| ![](https://raw.githubusercontent.com/CarlosUPC/P1-Game/master/Enemies/Temple/ezgif.com-resize%20(56).bmp) | Demon cannontank | --- | ---- | ---- | ----- |
-| ![](https://raw.githubusercontent.com/CarlosUPC/P1-Game/master/Enemies/Temple/ezgif.com-resize%20(59).bmp) | Wolf's float | --- | ---- | ---- | ----- | 
-| ![](https://raw.githubusercontent.com/CarlosUPC/P1-Game/master/Enemies/Temple/ezgif.com-resize%20(60).bmp) | BOSS: DEVIL'S FACE | --- | ---- | ---- | ----- | 
+| ![](https://raw.githubusercontent.com/CarlosUPC/P1-Game/master/Enemies/Temple/ezgif.com-resize%20(56).bmp) | Demon cannontank | strong tank enemy taht shots one missile | hit | 14.600 | powe-ups/bomb |
+| ![](https://raw.githubusercontent.com/CarlosUPC/P1-Game/master/Enemies/Temple/ezgif.com-resize%20(59).bmp) | Wolf's float | --- | ---- | 10.000 | power-up | 
+| ![](https://raw.githubusercontent.com/CarlosUPC/P1-Game/master/Enemies/Temple/ezgif.com-resize%20(60).bmp) | BOSS: DEVIL'S FACE | a kind of big wheel that shots small bullets in two different patterns and fire wheels| hit | 30.000 | powe-up/bomb | 
 
 [Return to enemies](https://github.com/AlexandruC5/Project-1/wiki/Design#enemies)
 
