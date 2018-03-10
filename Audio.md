@@ -16,14 +16,14 @@
 
 ### Levels
 
-This track songs sound just at the beginning of the game, including the coin insertion and character selection 
+This track songs sound just at the beginning of the game, including the coin insertion and character selection.
 
 |   Name | Time | Event | Screenshoot |
 | --- | ---| --- |---|
 | [Gem of Hope/Jewels of Hope](https://github.com/CarlosUPC/P1-Game/blob/master/Audio/Music/01_Gem_of_hope.ogg)| 0:46| Title demo |![](https://github.com/CarlosUPC/P1-Game/raw/master/docs/UI/intro1.png)|
 | [Temptation/Invitation](https://github.com/CarlosUPC/P1-Game/blob/master/Audio/Music/01_Gem_of_hope.ogg) | 0:50| Character selection |![](https://github.com/CarlosUPC/P1-Game/raw/master/docs/UI/sc3.png)|
 
-These music tracks are related to its respective levels and souns during each level
+These music tracks are related to its respective levels and sounds during each level.
 
 |   Name | Time | Event | Screenshoot |
 | --- | ---| --- |---|
@@ -49,7 +49,7 @@ This music track only sounds in Stage Clear. The stage Clear is that moment  whe
 
 ### Bosses & Final Boss
 
-This music tracks sounds when the player is facing against all bosses and final boss at two different endings
+This music tracks sounds when the player is facing against all bosses and final boss at two different endings.
 
 |   Name | Time | Event | Screenshoot |
 | --- | ---| --- |---|
@@ -59,7 +59,7 @@ This music tracks sounds when the player is facing against all bosses and final 
 
 ### Endings
 
-As we know, Tengai can have different endings depending on your route and character selection either if you play alone or coop. These are the three different tracks that sounds randomly in ending moment
+As we know, Tengai can have different endings depending on your route and character selection either if you play alone or coop. These are the three different tracks that sounds randomly in ending moment.
 
 |   Name | Time | Event | Screenshoot |
 | --- | ---| --- |---|
