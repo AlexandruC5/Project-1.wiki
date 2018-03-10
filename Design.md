@@ -445,14 +445,33 @@ They both together will begin a new journey with 20,000 brave soldiers and conqu
 ![](http://www.vgmuseum.com/end/arcade/c/tengtengai-ayin10.png)
 
 ## Marion & Miko
-![]()
+
+The first image we see is Miko dressing-down Marion, after this Ash appears and Miko falls in love with him asking him to marry her, Ash refuses because Miko has big boobs and he only likes little girls with little boobs.
+
+![](https://github.com/CarlosUPC/P1-Game/blob/master/Marion%20Endings/marion%20miko.png)
 ## Marion & Tengai
-![]()
+
+We observe Tengai blaming Marion because of her actions, suddenly Ash appears from out of nowhere stoping Tengai and telling him not to seak in that rude way to his beloved Marion, beating him and escaping with Marion back to "their own game".
+
+![](https://github.com/CarlosUPC/P1-Game/blob/master/Marion%20Endings/marion-tengai.png)
+
 ## Marion & Katana
-![]()
+
+Marion and Katana's ending is the same as Tengai and Sho's, it ends up with Ash coming to rescue Marion, beating Katana up and taking her home with him.
+
+![](https://github.com/CarlosUPC/P1-Game/blob/master/Marion%20Endings/marion%20katana.png)
+
 ## Marion & Sho
-![]()
+
+With Sho the type of ending is similar to Tengai's because Ash appears and tries to "rescue" Marion from him and ends up beating him and returning home with her.
+
+![](https://github.com/CarlosUPC/P1-Game/blob/master/Marion%20Endings/marion%20sho.png)
+
 ## Marion & Junis
+
+This ending is different because when Ash comes to rescue Marion he falls in love with Junis because he observes that she is "better" than his beloved Marion, ending up with Ash taking Junis with him.
+
+![](https://github.com/CarlosUPC/P1-Game/blob/master/Marion%20Endings/marion%20junis.png)
 
 # Analysis of each level
 
