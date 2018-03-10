@@ -50,13 +50,17 @@ There are two types of routes that the user can choose once he reachs the final 
 
 ### Miko's endings
 
-**Ending 1**
+* **Ending 1**
+
+In this route Miko has to defeat the last boss of this path that will lead you to the ending scene in which the princess dies and Miko makes Basaro pretend to be her. After this Miko escapes.
 
 ![](http://www.vgmuseum.com/end/arcade/c/tengmiko-toproute1.png) ![](http://www.vgmuseum.com/end/arcade/c/tengmiko-toproute2.png) ![](http://www.vgmuseum.com/end/arcade/c/tengmiko-toproute3.png)
 ![](http://www.vgmuseum.com/end/arcade/c/tengmiko-toproute4.png) ![](http://www.vgmuseum.com/end/arcade/c/tengmiko-toproute5.png) ![](http://www.vgmuseum.com/end/arcade/c/tengmiko-toproute6.png)
 ![](http://www.vgmuseum.com/end/arcade/c/tengmiko-toproute7.png) ![](http://www.vgmuseum.com/end/arcade/c/tengmiko-toproute9.png) ![](http://www.vgmuseum.com/end/arcade/c/tengmiko-toproute10.png)
 
-**Ending 2**
+* **Ending 2**
+
+In the second ending with Miko you will defeat the monster being an alternative final boss and in the scene after you defeat him she will decide a gift for saving princess Futsu. The result of this decision ends with Miko choosing princess Futsu as her gift and Futsu accepting.
 
 ![](http://www.vgmuseum.com/end/arcade/c/tengmiko-bottomroute1.png) 
 ![](http://www.vgmuseum.com/end/arcade/c/tengmiko-bottomroute2.png) 
@@ -69,7 +73,9 @@ There are two types of routes that the user can choose once he reachs the final 
 
 ### Tengai's endings
 
-**Ending 1**
+* **Ending 1**
+
+If you choose Break Through The Front Gate Route, Tengai would think that he had saved the country, but at the end an explosion will destroy the entire region.
 
 ![](http://www.vgmuseum.com/end/arcade/c/tengtengai-toproute1.png)
 ![](http://www.vgmuseum.com/end/arcade/c/tengtengai-toproute2.png)
@@ -77,7 +83,9 @@ There are two types of routes that the user can choose once he reachs the final 
 ![](http://www.vgmuseum.com/end/arcade/c/tengtengai-toproute4.png)
 ![](http://www.vgmuseum.com/end/arcade/c/tengtengai-toproute5.png)
 
-**Ending 2**
+* **Ending 2**
+
+If you choose to go through The Secret Passage At The Bottom route, Tengai will save the country.
 
 ![](http://www.vgmuseum.com/end/arcade/c/tengtengai-bottomroute1.png)
 ![](http://www.vgmuseum.com/end/arcade/c/tengtengai-bottomroute2.png)
@@ -86,7 +94,9 @@ There are two types of routes that the user can choose once he reachs the final 
 
 ### Junis' endings
 
-**Ending 1**
+* **Ending 1**
+
+If you choose to go through The Front Gate route, the King will think that Junis is dead, but that's not tru, Junis is getting away from the palace to blow it up.
 
 ![](http://www.vgmuseum.com/end/arcade/c/tengjunis-toproute1.png)
 ![](http://www.vgmuseum.com/end/arcade/c/tengjunis-toproute2.png)
@@ -98,7 +108,9 @@ There are two types of routes that the user can choose once he reachs the final 
 ![](http://www.vgmuseum.com/end/arcade/c/tengjunis-toproute8.png)
 ![](http://www.vgmuseum.com/end/arcade/c/tengjunis-toproute9.png)
 
-**Ending 2**
+* **Ending 2**
+
+If you choose to enter The Secret Passage At The Bottom in the final stage with Junis, the result of this alternative path is that Jane saves Junis and loses the opportunity to tell her that she is her sister.
 
 ![](http://www.vgmuseum.com/end/arcade/c/tengjunis-bottomroute3.png)
 ![](http://www.vgmuseum.com/end/arcade/c/tengjunis-bottomroute4.png)
@@ -111,7 +123,9 @@ There are two types of routes that the user can choose once he reachs the final 
 
 ### Katana's endings
 
-**Ending 1**
+* **Ending 1**
+
+With Katana following the main route, after defeating the boss, she will proclaim her real body, but she will be told it was lost a long time ago, leaving an open final not knowing if Katana is dead after the castle explosion or if she is alive.
 
 ![](http://www.vgmuseum.com/end/arcade/c/tengkatana-toproute1.png)
 ![](http://www.vgmuseum.com/end/arcade/c/tengkatana-toproute2.png)
@@ -122,7 +136,9 @@ There are two types of routes that the user can choose once he reachs the final 
 ![](http://www.vgmuseum.com/end/arcade/c/tengkatana-toproute7.png)
 
 
-**Ending 2**
+* **Ending 2**
+
+If you take the alternative route Katana will find her real body and she will be once again Hagane.
 
 ![](http://www.vgmuseum.com/end/arcade/c/tengkatana-bottom1.png)
 ![](http://www.vgmuseum.com/end/arcade/c/tengkatana-bottom2.png)
@@ -133,7 +149,9 @@ There are two types of routes that the user can choose once he reachs the final 
 
 ### Sho's endings
 
-**Ending 1**
+* **Ending 1**
+
+In the Break Through The Front Gate route Sho will find out that his father was possessed by an evil spirit. After this the castle crash against the ground and leaves an open ending not knowing if Sho and his father are alive or not.
 
 ![](http://www.vgmuseum.com/end/arcade/c/tengsho-toproute1.png)
 ![](http://www.vgmuseum.com/end/arcade/c/tengsho-toproute2.png)
@@ -146,7 +164,9 @@ There are two types of routes that the user can choose once he reachs the final 
 ![](http://www.vgmuseum.com/end/arcade/c/tengsho-toproute8.png)
 ![](http://www.vgmuseum.com/end/arcade/c/tengsho-toproute9.png)
 
-**Ending 2**
+* **Ending 2**
+
+If you choose to go through The Secret Passage At The Bottom Sho will get his revenge in this ending by killing his father and letting his mother rest in peace.
 
 ![](http://www.vgmuseum.com/end/arcade/c/tengsho-bottomroute1.png)
 ![](http://www.vgmuseum.com/end/arcade/c/tengsho-bottomroute2.png)
@@ -156,7 +176,9 @@ There are two types of routes that the user can choose once he reachs the final 
 
 ## Ayin's Endings
 
-**Ending 1**
+* **Ending 1**
+
+In the main route Ayin will be searching for his sister like in the first edition of the saga, and yet again he will find out that she was home safe, his sister will punish him burning him in the stake.
 
 ![](http://www.vgmuseum.com/end/arcade/c/tengayin-toproute1.png)
 ![](http://www.vgmuseum.com/end/arcade/c/tengayin-toproute2.png)
@@ -169,7 +191,9 @@ There are two types of routes that the user can choose once he reachs the final 
 ![](http://www.vgmuseum.com/end/arcade/c/tengayin-toproute9.png)
 
 
-**Ending 2**
+* **Ending 2**
+
+If you enter The Secret Passage at the Bottom, the ending will be slightly different but the main plot for Ayin is to find her sister not knowing she is back home, in this ending he will go to outer space trying to fins her and his journey will never end.
 
 ![](http://www.vgmuseum.com/end/arcade/c/tengayin-bottomroute1.png)
 ![](http://www.vgmuseum.com/end/arcade/c/tengayin-bottomroute2.png)
@@ -181,13 +205,19 @@ There are two types of routes that the user can choose once he reachs the final 
 
 ### Bad endings
 
+Upon losing, all characters will have the same bad ending where the world will have to face the cruelty of the beast and all the creatures will be burnt.
+
 ![](http://www.vgmuseum.com/end/arcade/c/tengaibad-1.png)
 ![](http://www.vgmuseum.com/end/arcade/c/tengaibad-2.png)
 ![](http://www.vgmuseum.com/end/arcade/c/tengaibad-3.png)
 
 ### Team endings
 
+Depending on the combination of the characters you choose in the teamplay mode there will be different endings.
+
 **Miko-Ayin**
+
+In the cooperative ending with Miko and Ayin, Miko will cheat on Ayin and send him to space to obtain alone the reward. But when she personates Ayin she will find out a maiden has already taken al the reward. And while Ayin is in outer space whining about himself being a complete fool.
 
 ![](http://www.vgmuseum.com/end/arcade/c/tengmiko-ayin1.png)
 ![](http://www.vgmuseum.com/end/arcade/c/tengmiko-ayin2.png)
@@ -202,6 +232,7 @@ There are two types of routes that the user can choose once he reachs the final 
 ![](http://www.vgmuseum.com/end/arcade/c/tengmiko-ayin11.png)
 
 **Miko-Katana**
+
 
 ![](http://www.vgmuseum.com/end/arcade/c/tengmiko-katana1.png)
 ![](http://www.vgmuseum.com/end/arcade/c/tengmiko-katana2.png)
