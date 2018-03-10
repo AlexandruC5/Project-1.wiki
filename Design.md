@@ -47,6 +47,39 @@ There are two types of routes that the user can choose once he reachs the final 
 
 ![](https://github.com/CarlosUPC/P1-Game/blob/master/docs/Esquema%20tengai.jpg)
 
+### Single Player Mode
+
+* [Miko's Endings](https://github.com/AlexandruC5/Project-1/wiki/Design#mikos-endings) 
+* [Tengai's Endings](https://github.com/AlexandruC5/Project-1/wiki/Designt#tengais-endings) 
+* [Juni's Endings](https://github.com/AlexandruC5/Project-1/wiki/Design#junis-endings) 
+* [Katana's Endings](https://github.com/AlexandruC5/Project-1/wiki/Design#katanas-endings) 
+* [Shomaru's Endings](https://github.com/AlexandruC5/Project-1/wiki/Design#shos-endings)
+* [Ayin's Endings](https://github.com/AlexandruC5/Project-1/wiki/Design#ayins-endings) 
+* [Marion's Ending](https://github.com/AlexandruC5/Project-1/wiki/Designt#marions-endings) 
+* [Bad Ending](https://github.com/AlexandruC5/Project-1/wiki/Design#bad-endings) 
+
+### Cooperative Mode
+
+* [Miko & Ayin Ending]() 
+* [Miko & Katana Ending]() 
+* [Miko & Tengai Ending]() 
+* [Katana & Ayin Ending]() 
+* [Katana & Yunis Ending]() 
+* [Katana & Sho Ending]() 
+* [Tengai & Katana Ending]() 
+* [Tengai & Sho Ending]() 
+* [Tengai & Junis Ending]() 
+* [Junis & Ayin Ending]() 
+* [Junis & Miko Ending]() 
+* [Sho & Miko Ending]() 
+* [Sho & Junis Ending]()
+* [Ayin & Sho Ending]() 
+* [Ayin & Tengai Ending]() 
+* [Marion & Tengai Ending]() 
+* [Marion & Miko Ending]() 
+* [Marion & Sho Ending]() 
+* [Marion & Junis Ending]() 
+* [Marion & Katana Ending]() 
 
 ### Miko's endings
 
@@ -206,6 +239,8 @@ If you enter The Secret Passage at the Bottom, the ending will be slightly diffe
 ### Marion's Endings
 
 * **Ending 1**
+
+In this ending with the secret character Marion, after defeat the Villian, the king offers her any reward she wants. She asks for being the main character in Gunbird 2. After the plug she discovers she has been in a dream recreating the story of Sengoku Blade II. She only has one main ending.
 
 ![](https://github.com/CarlosUPC/P1-Game/blob/master/Marion%20Endings/marion.png)
 
