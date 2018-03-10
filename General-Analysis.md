@@ -1,12 +1,14 @@
-# # Tengai/Sengoku Blade Ace II
+# Tengai/Sengoku Blade Ace II
+
 ![](https://github.com/AlexandruC5/Project-1/blob/master/docs/portada%201.jpg)  ![](https://github.com/AlexandruC5/Project-1/blob/master/docs/portada%202.jpg)
 
-
-## **Genre:**
+# **Genre:**
 
 Sengoku Blade is a horizontal side-scrolling shoot’em up game, which was released in Japan in 1996 by Psikyo.
 
 The player can move up, down, right or left, but his movement was affected by the speed of the screen's movement.
+
+The game also pertains to the bullet hell genre that consists in in dodging many enemies and bullets.
 
 ![](https://github.com/AlexandruC5/Project-1/blob/master/docs/intro%201.jpg)  ![Gameplay Screenshoot](https://github.com/AlexandruC5/Project-1/blob/master/docs/intro%202.jpg)
 
@@ -16,8 +18,9 @@ The game takes place in futuristic Japan, with ninjas mixed with steam engines. 
 
 There are usually several types of elements, speed boosters, attack, defense, improvements to make more effective attacks, extra special attacks…
 
+***
 
-## **Similar Games:**
+###  **Similar Games:**
 
 The genre Shoot'em up arose with the game Spacewar in 1978. Thanks to him, Arcade games gained much popularity. This game was the precursor and the model to follow for other later games such as:
 
@@ -39,11 +42,14 @@ The genre Shoot'em up arose with the game Spacewar in 1978. Thanks to him, Arcad
 ![](https://github.com/AlexandruC5/Project-1/blob/master/docs/terra%20diver.jpg)        
 * Terra Diver
 
+***
 
-## **Market Positioning:**
+###  **Market Positioning:**
 
 The games was released for arcade Machines, so it was positioned as a 
 challenging game that could make a lot of people leave all their coins into the machine. 
+Tengai was launched on the market at a time when shoot'em up games decreased in popularity because of the emergence of a new genre, the bullet hell genre, that consisted basically in dodging many enemies and bullets. Despite this social situation, Tengai had a great success during its first years of departure
+***
 
 # **History of the Game**
 
