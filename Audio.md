@@ -18,14 +18,14 @@
 
 This track songs sound just at the beginning of the game, including the coin insertion and character selection.
 
-|   Name | Time | Event | Screenshoot |
+|   Name | Time | Event | Screenshot |
 | --- | ---| --- |---|
 | [Gem of Hope/Jewels of Hope](https://github.com/CarlosUPC/P1-Game/blob/master/Audio/Music/01_Gem_of_hope.ogg)| 0:46| Title demo |![](https://github.com/CarlosUPC/P1-Game/raw/master/docs/UI/intro1.png)|
 | [Temptation/Invitation](https://github.com/CarlosUPC/P1-Game/blob/master/Audio/Music/01_Gem_of_hope.ogg) | 0:50| Character selection |![](https://github.com/CarlosUPC/P1-Game/raw/master/docs/UI/sc3.png)|
 
 These music tracks are related to its respective levels and sounds during each level.
 
-|   Name | Time | Event | Screenshoot |
+|   Name | Time | Event | Screenshot |
 | --- | ---| --- |---|
 | [Dance of the Sky/ Sky Dance](https://github.com/CarlosUPC/P1-Game/blob/master/Audio/Music/03_Sky_dance.ogg) | 2:30 | Clouds sea |![](https://raw.githubusercontent.com/CarlosUPC/P1-Game/master/docs/air2.bmp)|
 | [Somberness/Antique Fan](https://github.com/CarlosUPC/P1-Game/blob/master/Audio/Music/07_Antique_fan.ogg) | 1:30 | Shrine |![](https://github.com/CarlosUPC/P1-Game/blob/master/docs/Temple.bmp)|
@@ -43,7 +43,7 @@ These music tracks are related to its respective levels and sounds during each l
 
 This music track only sounds in Stage Clear. The stage Clear is that moment  when the character faces appear in the middle of the screen before complete a level and show a monologue or dialogue in cooperative mode.
 
-|   Name | Time | Event | Screenshoot |
+|   Name | Time | Event | Screenshot |
 | --- | ---| --- |---|
 | [Breakthrough/Destruction formation](https://github.com/CarlosUPC/P1-Game/blob/master/Audio/Music/05_Breakthrough.ogg) | 0:07 | Stage Clear |![](https://github.com/CarlosUPC/P1-Game/raw/master/docs/UI/mon%20miko.jpg)|
 
@@ -51,7 +51,7 @@ This music track only sounds in Stage Clear. The stage Clear is that moment  whe
 
 This music tracks sounds when the player is facing against all bosses and final boss at two different endings.
 
-|   Name | Time | Event | Screenshoot |
+|   Name | Time | Event | Screenshot |
 | --- | ---| --- |---|
 | ["De-A-E"/Dear]() | 1:17 | Boss |![](https://github.com/CarlosUPC/P1-Game/raw/master/docs/temple2.bmp)|
 | [Last Resort/Kakunaru Ueha](https://github.com/CarlosUPC/P1-Game/blob/master/Audio/Music/13_Kakunaru_Ueha.ogg) | 1:56| Final Boss 1 |![](https://github.com/CarlosUPC/P1-Game/raw/master/docs/Inside.bmp)|
@@ -61,7 +61,7 @@ This music tracks sounds when the player is facing against all bosses and final 
 
 As we know, Tengai can have different endings depending on your route and character selection either if you play alone or coop. These are the three different tracks that sounds randomly in ending moment.
 
-|   Name | Time | Event | Screenshoot |
+|   Name | Time | Event | Screenshot |
 | --- | ---| --- |---|
 | [Then.../And...](https://github.com/CarlosUPC/P1-Game/blob/master/Audio/Music/17_And_.ogg) | 0:57| Ending 1 |![](https://camo.githubusercontent.com/e14c326555a9edecd737f959f2d5f6eccb505a29/687474703a2f2f7777772e76676d757365756d2e636f6d2f656e642f6172636164652f632f74656e676d696b6f2d626f74746f6d726f757465342e706e67)|
 | ["A-Re-Yo"/That One](https://github.com/CarlosUPC/P1-Game/blob/master/Audio/Music/18_That_one.ogg)| 0:37| Ending 2 |![](https://camo.githubusercontent.com/e516b149922a8ce58090bc569e6c0f484c41dcb6/687474703a2f2f7777772e76676d757365756d2e636f6d2f656e642f6172636164652f632f74656e676179696e2d626f74746f6d726f757465312e706e67)|
@@ -71,7 +71,7 @@ As we know, Tengai can have different endings depending on your route and charac
 
 The last music track sounds when you have finished the playing session and ranking screen is showing.
 
-|   Name | Time | Event | Screenshoot |
+|   Name | Time | Event | Screenshot |
 | --- | ---| --- |---|
 | [The king is evil too](https://github.com/CarlosUPC/P1-Game/blob/master/Audio/Music/20_The_king_is_evil_too.ogg) | 0:44 | High score |![](https://github.com/CarlosUPC/P1-Game/raw/master/docs/UI/Ranking.bmp)|
 
