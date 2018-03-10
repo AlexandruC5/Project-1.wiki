@@ -1,5 +1,14 @@
 # Tengai/Sengoku Blade Ace II
 
+1. [Genre](https://github.com/AlexandruC5/Project-1/wiki/General-Analysis#genre)
+
+2. [History of the Game](https://github.com/AlexandruC5/Project-1/wiki/General-Analysis#history-of-the-game)
+
+3. [Technical Profile](https://github.com/AlexandruC5/Project-1/wiki/General-Analysis#technical-profile)
+
+
+***
+
 ![](https://github.com/AlexandruC5/Project-1/blob/master/docs/portada%201.jpg)  ![](https://github.com/AlexandruC5/Project-1/blob/master/docs/portada%202.jpg)
 
 # **Genre:**
@@ -50,6 +59,7 @@ The games was released for arcade Machines, so it was positioned as a
 challenging game that could make a lot of people leave all their coins into the machine. 
 Tengai was launched on the market at a time when shoot'em up games decreased in popularity because of the emergence of a new genre, the bullet hell genre, that consisted basically in dodging many enemies and bullets. Despite this social situation, Tengai had a great success during its first years of departure
 ***
+[Return to index](https://github.com/AlexandruC5/Project-1/wiki/General-Analysis#tengaisengoku-blade-ace-ii)
 
 # **History of the Game**
 
@@ -81,6 +91,7 @@ In 2014, the game was remastered and launched for iOS and Android mobile devices
 
 The most popular magazines of the moment gave him a score of 8 out of 10, comparing his unique and retail graphic style with the game Gunbird. It was a highly valued game whose content inspired many other games of the same style.
 
+[Return to index](https://github.com/AlexandruC5/Project-1/wiki/General-Analysis#tengaisengoku-blade-ace-ii)
 
 
  # **Technical Profile:** 
@@ -156,4 +167,4 @@ When we talk about machines that work by inserting coins to play the game we are
 
 ![](https://camo.githubusercontent.com/2fc31bdcaa2872746a10df10d25850f7b56fc32f/68747470733a2f2f73636f6e74656e742d736561312d312e63646e696e7374616772616d2e636f6d2f76702f37393539343462626432343539656166663532376137336434376631363934322f35423335453536462f7435312e323838352d31352f6533352f32363333373031365f3836343836353333303337333332345f323731373136383537383239323837353236345f6e2e6a70673f69675f63616368655f6b65793d4d5459354f544d354d6a6b354d7a55344f44497a4f4445774f512533442533442e32)
 
-> 
+[Return to index](https://github.com/AlexandruC5/Project-1/wiki/General-Analysis#tengaisengoku-blade-ace-ii)
