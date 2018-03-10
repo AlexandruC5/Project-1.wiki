@@ -556,8 +556,8 @@ This ending is different because when Ash comes to rescue Marion he falls in lov
 
 |   Image | Name | Description | Score | Type | Item |
 | --- | ---| --- | ---- | ---- | ----- |
-| ![](https://raw.githubusercontent.com/CarlosUPC/P1-Game/master/Enemies/Temple/ezgif.com-resize%20(57).bmp) | Green ship | --- | ---- | ---- | ----- | 
-| ![](https://raw.githubusercontent.com/CarlosUPC/P1-Game/master/Enemies/Temple/ezgif.com-resize%20(54).bmp) | Red ship | --- | ---- | ---- | ----- | 
+| ![](https://raw.githubusercontent.com/CarlosUPC/P1-Game/master/Enemies/Temple/ezgif.com-resize%20(57).bmp) | Green ship | easy enemy to kill with one shot. | 100 | no hit | none | 
+| ![](https://raw.githubusercontent.com/CarlosUPC/P1-Game/master/Enemies/Temple/ezgif.com-resize%20(54).bmp) | Red ship | easy enemy to kill with one shot | 400 | no hit | none | 
 | ![](https://raw.githubusercontent.com/CarlosUPC/P1-Game/master/Enemies/Temple/ezgif.com-resize%20(53).bmp) | Demon wheel | --- | ---- | ---- | ----- | 
 | ![](https://raw.githubusercontent.com/CarlosUPC/P1-Game/master/Enemies/Temple/ezgif.com-resize%20(55).bmp) | Demon peg-top | --- | ---- | ---- | ----- | 
 | ![](https://raw.githubusercontent.com/CarlosUPC/P1-Game/master/Enemies/Temple/ezgif.com-resize%20(58).bmp) | Pagoda | --- | ---- | ---- | ----- | 
@@ -571,13 +571,13 @@ This ending is different because when Ash comes to rescue Marion he falls in lov
 
 |   Image | Name | Description | Score | Type | Item |
 | --- | ---- | ---- | ----- | ---- | ----- |
-| ![](https://raw.githubusercontent.com/CarlosUPC/P1-Game/master/Enemies/Water/ezgif.com-resize%20(49).bmp)| Red ship | ---- | ---- | ----- | ---- |
-![](https://raw.githubusercontent.com/CarlosUPC/P1-Game/master/Enemies/Water/ezgif.com-resize%20(47).bmp) | Green ship | ---- | ---- | ----- |----| 
-| ![](https://raw.githubusercontent.com/CarlosUPC/P1-Game/master/Enemies/Water/ezgif.com-resize%20(46).bmp) | Green rooster ship | --- | ---- | ---- | ----- | 
-| ![](https://raw.githubusercontent.com/CarlosUPC/P1-Game/master/Enemies/Water/ezgif.com-resize%20(48).bmp) | Samurai cannonmen | --- | ---- | ---- | ----- | 
-| ![](https://raw.githubusercontent.com/CarlosUPC/P1-Game/master/Enemies/Water/ezgif.com-resize%20(50).bmp) | Oriental genie | --- | ---- | ---- | ----- | 
-| ![](https://raw.githubusercontent.com/CarlosUPC/P1-Game/master/Enemies/Water/ezgif.com-resize%20(51).bmp) | Robot Fish| --- | ---- | ---- | ----- | 
-| ![](https://github.com/CarlosUPC/P1-Game/blob/master/Enemies/Water/ezgif.com-resize%20(52).bmp) |BOSS: TURTLETANK | --- | ---- | ---- | ----- | 
+| ![](https://raw.githubusercontent.com/CarlosUPC/P1-Game/master/Enemies/Water/ezgif.com-resize%20(49).bmp)| Red ship |easy enemy to kill with one shot. | 400 | no hit | none |
+![](https://raw.githubusercontent.com/CarlosUPC/P1-Game/master/Enemies/Water/ezgif.com-resize%20(47).bmp) | Green ship | easy enemy to kill with one shot.| 100 | no hit | none | 
+| ![](https://raw.githubusercontent.com/CarlosUPC/P1-Game/master/Enemies/Water/ezgif.com-resize%20(46).bmp) | Green rooster ship | a weak enemy who dies with one hit | 200 | no hit | none | 
+| ![](https://raw.githubusercontent.com/CarlosUPC/P1-Game/master/Enemies/Water/ezgif.com-resize%20(48).bmp) | Samurai cannonmen | tank robot who shots a two bullets burst with slow speed at the player. | ---- | ---- | ----- | 
+| ![](https://raw.githubusercontent.com/CarlosUPC/P1-Game/master/Enemies/Water/ezgif.com-resize%20(50).bmp) | Oriental genie | A tough flying man that shoots a lot of small bullets at the player. | ---- | ---- | ----- | 
+| ![](https://raw.githubusercontent.com/CarlosUPC/P1-Game/master/Enemies/Water/ezgif.com-resize%20(51).bmp) | Robot Fish | small and weak robot who quickly moves forward and attack the player  | 200 | melee | ----- | 
+| ![](https://github.com/CarlosUPC/P1-Game/blob/master/Enemies/Water/ezgif.com-resize%20(52).bmp) |BOSS: TURTLETANK | strong machine that shots several missiles and small bullets thrown diagonally | 5000 | hit | power-ups/bomb | 
 
 [Return to enemies](https://github.com/AlexandruC5/Project-1/wiki/Design#enemies)
 
