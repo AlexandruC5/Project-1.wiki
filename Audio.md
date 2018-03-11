@@ -1,7 +1,7 @@
 
 In the following link you can find the folder with all the music tracks, voices and effect sounds in **wav** format and **ogg** format.
 
-To extract all the audio we have used the program BridgeM1 that allows to extract the audio files of the roms from the emulator MAME. Thanks to collaboration with *Datwei-Studio* we can extract and manage in the best possible way all audio files. You can check out their Github page of the game audio [here](https://github.com/Nilgomis/Datwei-Studio-Tengai/wiki/Tengai-by-Datwei-Studio).
+To extract all the audio we have used the program BridgeM1 that allows to extract the audio files of the roms from the emulator MAME. Thanks to collaboration with *Datwei-Studio* we can extract and manage in the best possible way all audio files. You can check out their Github page of Tengai game [here](https://github.com/Nilgomis/Datwei-Studio-Tengai/wiki/Tengai-by-Datwei-Studio).
 
 
 
