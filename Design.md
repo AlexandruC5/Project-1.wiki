@@ -615,7 +615,7 @@ This ending is different because when Ash comes to rescue Marion he falls in lov
 |   Image | Name | Description | Score | Type | Item |
 | --- | --- | --- | ---- | ---- | ----- | 
 | ![](https://raw.githubusercontent.com/CarlosUPC/P1-Game/master/Enemies/Temple/ezgif.com-resize%20(57).bmp) | Green ship | easy enemy to kill with one shot | 100 | hit | none | 
-| ![](https://raw.githubusercontent.com/CarlosUPC/P1-Game/master/Enemies/Water/ezgif.com-resize%20(49).bmp) |Red ship | --- | easy enemy to kill with one shot | 400 | power-up | 
+| ![](https://raw.githubusercontent.com/CarlosUPC/P1-Game/master/Enemies/Water/ezgif.com-resize%20(49).bmp) |Red ship | easy enemy to kill with one shot | 400 | hit | power-up | 
 | ![](https://github.com/CarlosUPC/P1-Game/blob/master/Enemies/Feudal%20Town/ezgif.com-resize%20(91).bmp) | Samurai hornmen | Medium shot, high health | 16.500 | hit | bomb | 
 | ![](https://raw.githubusercontent.com/CarlosUPC/P1-Game/master/Enemies/Feudal%20Town/ezgif.com-resize%20(28).bmp) | double dagger drone | Low health, single small shot | 200 | hit | none |
 | ![](https://github.com/CarlosUPC/P1-Game/blob/master/Enemies/Feudal%20Town/ezgif.com-resize%20(29).bmp) | Samurai cannonmen | Slow, high health, 2 bullet burst shot| 8.000 | hit | bomb |
