@@ -746,9 +746,9 @@ In Second loop there are some enemies that not only change their difficulty like
 
 |   Item  | Name | Description | Bonus |
 |--------|----------|-------|------|
-| ![](https://raw.githubusercontent.com/CarlosUPC/P1-Game/master/docs/mame64%202018-03-04%2014-31-18-73.bmp) | Power up | When the player grabs the power up, the normal shot of the character gets an upgrade that allows them to shoot more lasers or shoot special lasers (for example, Marion shoots homing stars). | 2000 |
-| ![](https://raw.githubusercontent.com/CarlosUPC/P1-Game/master/docs/mame64%202018-03-04%2014-31-48-73.bmp) | Bomb | When this power up is grabs, the player obtains one extra bomb. The player starts with two bombs after each life. The bombs are the most powerful attack in the game, but are limited. | 10000 |
-|![](https://raw.githubusercontent.com/CarlosUPC/P1-Game/master/docs/mame64%202018-03-04%2014-33-23-26.bmp) | Coin | The purpose of grabbing the coin is just to obtain points. | 200/500/1000/2000 points |
+| ![](https://raw.githubusercontent.com/CarlosUPC/P1-Game/master/docs/mame64%202018-03-04%2014-31-18-73.bmp) | Power up |  the standard shot of the character takes an upgrade that improve it and gives it more damage burst. If the player has taken all the power ups (four times max), he/she will receive 4000 score points. | Upgrade shot/ 4000 |
+| ![](https://raw.githubusercontent.com/CarlosUPC/P1-Game/master/docs/mame64%202018-03-04%2014-31-48-73.bmp) | Bomb | It adds a bomb attack on player if he takes this power up. Every time player respawns he starts with two bomb attacks   | Bomb attack |
+|![](https://raw.githubusercontent.com/CarlosUPC/P1-Game/master/docs/mame64%202018-03-04%2014-33-23-26.bmp) | Coin | If player take the coin it increases his score | 200/500/1000/2000 points |
 
 ## Difficulty
 
