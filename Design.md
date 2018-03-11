@@ -43,9 +43,10 @@ At this time, Sengoku Blade contains several characters which come from another 
 
 ### Game's plotline
 
-Kuzuhime knows about all the conspiration, and before being kidnapped, she sends a message to our heroes in order to prevent evil from destroying the world. The only have one night and one day before the beginning of the end.
+As it mentioned above, Every character of the game has his own plotline and there are two ending for each one. The cooperative mode of the game has several alternative plotlines according to combination of two characters. In the final stage, the user will have to decide which way he faces and gets his respective ending. 
 
-As it mentioned above, Every character of the game has his own plotline and there are two ending for each one. The cooperative mode of the game have several alternative plotlines according to combination of two characters. In the final stage, the user will have to decide which way he faces and get his respective ending. The main plotline where all the characters match is the rescue of the princess Kuzuhime they accept from the request of the feudal king. Before being hijacked, the princess Kuzuhime sends a message to Eastern Lands to prevent the villian's plan to destroy the world at the beginning of next dawn.
+The main plotline where all the characters match is the rescue of the princess Kuzuhime they accept from the request of the feudal king. Before being hijacked, the princess Kuzuhime sends a message to Eastern Lands to prevent the villian's plan to destroy the world at the beginning of next dawn.
+
 In the most individual and cooperative mode endings we can observe the different reasons of each character which they accept to save the princess.
 
 * Miko wants the reward offered by the king
@@ -55,7 +56,7 @@ In the most individual and cooperative mode endings we can observe the different
 * Katana's wants to break free her stolen body by the Villian
 * Ayin wants to find her lost sister calls Asuka.
 
-There are two types of routes that the user can choose once he reachs the final stage. In first hand, there is the *"Break Through The Front Gate"* route, which user picks if he if he follows in a straight line and he will fight to main boss. In second hand, there is the *"The Secret Passage At The Bottom"* route, which user picks if he entered into the secret path and he will be redirected into an alternative ending which ends in a completely different way than the main one.
+There are two types of routes that the user can choose once he reachs the final stage. In first hand, there is the *"Break Through The Front Gate"* route, which user picks if he follows in a straight line and he will fight to main boss. In second hand, there is the *"The Secret Passage At The Bottom"* route, which user picks if he entered into the secret path and he will be redirected into an alternative ending which ends in a completely different way than the main one.
 
 
 
