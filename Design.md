@@ -27,7 +27,7 @@ Sengoku Blade contains a roster of colorful and attractive characters. This time
 |![](http://www.hardcoregaming101.net/wp-content/uploads/2017/12/sengokublade-char-tengai.png) | Tengai | is a 50 years old Buddhist warrior-sacerdotist who travels around the world with the main mission to find and destroy the evil to predominate the peace over the world |
 | ![](https://hg101.kontek.net/sengokuace/sengokublade-char-junis.png)| Junis | she is a cool 12 year old ninja girl with a pet lemur called Socrates that throws shurikens; she has an older sister called Jane, who disappeared in the previous Tengai game but she believes that she is still alive. |
 | ![](http://www.hardcoregaming101.net/wp-content/uploads/2017/12/sengokublade-char-hagane.png) | Hagane / Katana | She is a samurai robot attempting recover its human body. To recover its body it has to defeat the evil forces and she has a laser spears machine gun to fight against enemies. Katana is really a swordswoman called Hagane and during some of her endings, she reveals her first name: Kirie. |
-| ![](http://www.hardcoregaming101.net/wp-content/uploads/2017/12/sengokublade-char-ayin.png) | Ayin / Kain |  a one-eyed archer samurai from the previous game, now as a secret character, who is looking for his sister Asuka again.
+| ![](http://www.hardcoregaming101.net/wp-content/uploads/2017/12/sengokublade-char-ayin.png) | Ayin / Kain |   He is an archer samurai who appears as a secret character in Sengoku Blade. His main mission is looking and find where is his sister Asuka. To unlock and play with this Ayin character we need to move the cursor to the random selection box an input this code: UP x3, DOWN x3 and UP x7. 
 
 ### Special Characters 
 
