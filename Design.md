@@ -585,14 +585,14 @@ This ending is different because when Ash comes to rescue Marion he falls in lov
 
 |   Image | Name | Description | Score | Type | Item |
 | --- | ---| --- | ---- | ---- | ----- | 
-| ![](https://raw.githubusercontent.com/CarlosUPC/P1-Game/master/Enemies/Temple/ezgif.com-resize%20(57).bmp) | Green ship | --- | ---- | ---- | ----- | 
-| ![](https://raw.githubusercontent.com/CarlosUPC/P1-Game/master/Enemies/Forest/ezgif.com-resize%20(67).bmp) | Velociraptor robot | --- | ---- | ---- | ----- | 
-| ![](https://raw.githubusercontent.com/CarlosUPC/P1-Game/master/Enemies/Forest/ezgif.com-resize%20(62).bmp) | Ninja | --- | ---- | ---- | ----- | 
-| ![](https://raw.githubusercontent.com/CarlosUPC/P1-Game/master/Enemies/Forest/ezgif.com-resize%20(63).bmp) | Big Pagoda | --- | ---- | ---- | ----- | 
-| ![](https://raw.githubusercontent.com/CarlosUPC/P1-Game/master/Enemies/Forest/ezgif.com-resize%20(64).bmp) | Red seed | --- | ---- | ---- | ----- | 
-| ![](https://raw.githubusercontent.com/CarlosUPC/P1-Game/master/Enemies/Forest/ezgif.com-resize%20(65).bmp) | Worm | --- | ---- | ---- | ----- | 
-| ![](https://raw.githubusercontent.com/CarlosUPC/P1-Game/master/Enemies/Forest/ezgif.com-resize%20(66).bmp) | Earthworm tank | --- | ---- | ---- | ----- |  
-| ![](https://raw.githubusercontent.com/CarlosUPC/P1-Game/master/Enemies/Forest/ezgif.com-resize%20(61).bmp) | BOSS: QUEEN BEE| --- | ---- | ---- | ----- | 
+| ![](https://raw.githubusercontent.com/CarlosUPC/P1-Game/master/Enemies/Temple/ezgif.com-resize%20(57).bmp) | Green ship | easy enemy to kill with one shot | 100 | hit | none | 
+| ![](https://raw.githubusercontent.com/CarlosUPC/P1-Game/master/Enemies/Forest/ezgif.com-resize%20(67).bmp) | Velociraptor robot | jumps, single small shot | 400 | hit | none | 
+| ![](https://raw.githubusercontent.com/CarlosUPC/P1-Game/master/Enemies/Forest/ezgif.com-resize%20(62).bmp) | Ninja | Shuriken shot/ no shot | 500 | hit | none | 
+| ![](https://raw.githubusercontent.com/CarlosUPC/P1-Game/master/Enemies/Forest/ezgif.com-resize%20(63).bmp) | Big Pagoda | Normal bullet wave shot, high health | 10.000 | hit | bomb | 
+| ![](https://raw.githubusercontent.com/CarlosUPC/P1-Game/master/Enemies/Forest/ezgif.com-resize%20(64).bmp) | Red seed | Low health, small shot| 100 | hit | none | 
+| ![](https://raw.githubusercontent.com/CarlosUPC/P1-Game/master/Enemies/Forest/ezgif.com-resize%20(65).bmp) | Worm | single small shot | 4.000 | hit | none | 
+| ![](https://raw.githubusercontent.com/CarlosUPC/P1-Game/master/Enemies/Forest/ezgif.com-resize%20(66).bmp) | Earthworm tank | High health, big bullet waves, medium bullet shot, small bullet shot | 20.000 | hit | power-up |  
+| ![](https://raw.githubusercontent.com/CarlosUPC/P1-Game/master/Enemies/Forest/ezgif.com-resize%20(61).bmp) | BOSS: QUEEN BEE| High health, small, medium and big bullet shot, dron spawn | 30.000 | hit | power-up/bomb | 
 
 [Return to enemies](https://github.com/AlexandruC5/Project-1/wiki/Design#enemies)
 
@@ -600,13 +600,13 @@ This ending is different because when Ash comes to rescue Marion he falls in lov
 
 |   Image | Name | Description | Score | Type | Item |
 | --- | ---| --- | ---- | ---- | ----- | 
-| ![](https://raw.githubusercontent.com/CarlosUPC/P1-Game/master/Enemies/Air/ezgif.com-resize%20(72).bmp) | Double dagger drone | --- | ---- | ---- | ----- | 
-| ![](https://raw.githubusercontent.com/CarlosUPC/P1-Game/master/Enemies/Air/ezgif.com-resize%20(73).bmp) | Bee drone | --- | ---- | ---- | ----- | 
-| ![](https://raw.githubusercontent.com/CarlosUPC/P1-Game/master/Enemies/Air/ezgif.com-resize%20(74).bmp) | Samurai archer | --- | ---- | ---- | ----- | 
-| ![](https://raw.githubusercontent.com/CarlosUPC/P1-Game/master/Enemies/Air/ezgif.com-resize%20(69).bmp) | Death's ship | --- | ---- | ---- | ----- | 
-| ![](https://raw.githubusercontent.com/CarlosUPC/P1-Game/master/Enemies/Air/ezgif.com-resize%20(75).bmp) | Balloon | --- | ---- | ---- | ----- | 
-| ![](https://raw.githubusercontent.com/CarlosUPC/P1-Game/master/Enemies/Air/ezgif.com-resize%20(76).bmp) | Crystal Gunner | --- | ---- | ---- | ----- | 
-| ![](https://raw.githubusercontent.com/CarlosUPC/P1-Game/master/Enemies/Air/ezgif.com-resize%20(71).bmp) | BOSS: FLYING LIONBOT | --- | ---- | ---- | ----- | 
+| ![](https://raw.githubusercontent.com/CarlosUPC/P1-Game/master/Enemies/Air/ezgif.com-resize%20(72).bmp) | Double dagger drone | Low health, single small shot | 200 | hit | none | 
+| ![](https://raw.githubusercontent.com/CarlosUPC/P1-Game/master/Enemies/Air/ezgif.com-resize%20(73).bmp) | Bee drone |Low health, single bullet shot | 400 | hit | none | 
+| ![](https://raw.githubusercontent.com/CarlosUPC/P1-Game/master/Enemies/Air/ezgif.com-resize%20(74).bmp) | Samurai archer | Medium bullet shot | 1.000 | hit | none | 
+| ![](https://raw.githubusercontent.com/CarlosUPC/P1-Game/master/Enemies/Air/ezgif.com-resize%20(69).bmp) | Death's ship |Big bullet shot, high health, has turrets that shot small, medium and small bullets  | 40.000  | hit | power-up | 
+| ![](https://raw.githubusercontent.com/CarlosUPC/P1-Game/master/Enemies/Air/ezgif.com-resize%20(75).bmp) | Balloon |Medium health, small bullet shot | 1.500 | no hit | none | 
+| ![](https://raw.githubusercontent.com/CarlosUPC/P1-Game/master/Enemies/Air/ezgif.com-resize%20(76).bmp) | Crystal Gunner | Small and medium bullet shot | 2.000 | hit | bomb | 
+| ![](https://raw.githubusercontent.com/CarlosUPC/P1-Game/master/Enemies/Air/ezgif.com-resize%20(71).bmp) | BOSS: FLYING LIONBOT | High health, small and medium bullet wave shot | 30.000 | hit | power-up/bomb | 
 
 [Return to enemies](https://github.com/AlexandruC5/Project-1/wiki/Design#enemies)
 
@@ -614,17 +614,17 @@ This ending is different because when Ash comes to rescue Marion he falls in lov
 
 |   Image | Name | Description | Score | Type | Item |
 | --- | --- | --- | ---- | ---- | ----- | 
-| ![](https://raw.githubusercontent.com/CarlosUPC/P1-Game/master/Enemies/Temple/ezgif.com-resize%20(57).bmp) | Green ship | --- | ---- | ---- | ----- | 
-| ![](https://raw.githubusercontent.com/CarlosUPC/P1-Game/master/Enemies/Water/ezgif.com-resize%20(49).bmp) |Red ship | --- | ---- | ---- | ----- | 
-| ![](https://github.com/CarlosUPC/P1-Game/blob/master/Enemies/Feudal%20Town/ezgif.com-resize%20(91).bmp) | Samurai hornmen | --- | ---- | ---- | ----- | 
-| ![](https://raw.githubusercontent.com/CarlosUPC/P1-Game/master/Enemies/Feudal%20Town/ezgif.com-resize%20(28).bmp) | double dagger drone | --- | ---- | ---- | ----- |
-| ![](https://github.com/CarlosUPC/P1-Game/blob/master/Enemies/Feudal%20Town/ezgif.com-resize%20(29).bmp) | Samurai cannonmen | --- | ---- | ---- | ----- |
-| ![](https://raw.githubusercontent.com/CarlosUPC/P1-Game/master/Enemies/Feudal%20Town/ezgif.com-resize%20(27).bmp) |Priest| --- | ---- | ---- | ----- |
-| ![](https://raw.githubusercontent.com/CarlosUPC/P1-Game/master/Enemies/Feudal%20Town/ezgif.com-resize%20(23).bmp) | Mid-boss: dagger sharpener| --- | ---- | ---- | ----- |
-| ![](https://raw.githubusercontent.com/CarlosUPC/P1-Game/master/Enemies/Feudal%20Town/ezgif.com-resize%20(24).bmp) | Mid-boss: Red space| --- | ---- | ---- | ----- |
-|![](https://raw.githubusercontent.com/CarlosUPC/P1-Game/master/Enemies/Feudal%20Town/ezgif.com-resize%20(22).bmp) | Mi-boss: straw hat| --- | ---- | ---- | ----- |
-| ![](https://raw.githubusercontent.com/CarlosUPC/P1-Game/master/Enemies/Feudal%20Town/ezgif.com-resize%20(25).bmp) | BOSS: DEVIL'S MANE| --- | ---- | ---- | ----- |
-| ![](https://raw.githubusercontent.com/CarlosUPC/P1-Game/master/Enemies/Feudal%20Town/ezgif.com-resize%20(26).bmp) |BOSS: DEVIL'S MANE 2nd phase | --- | ---- | ---- | ----- |
+| ![](https://raw.githubusercontent.com/CarlosUPC/P1-Game/master/Enemies/Temple/ezgif.com-resize%20(57).bmp) | Green ship | easy enemy to kill with one shot | 100 | hit | none | 
+| ![](https://raw.githubusercontent.com/CarlosUPC/P1-Game/master/Enemies/Water/ezgif.com-resize%20(49).bmp) |Red ship | --- | easy enemy to kill with one shot | 400 | power-up | 
+| ![](https://github.com/CarlosUPC/P1-Game/blob/master/Enemies/Feudal%20Town/ezgif.com-resize%20(91).bmp) | Samurai hornmen | Medium shot, high health | 16.500 | hit | bomb | 
+| ![](https://raw.githubusercontent.com/CarlosUPC/P1-Game/master/Enemies/Feudal%20Town/ezgif.com-resize%20(28).bmp) | double dagger drone | Low health, single small shot | 200 | hit | none |
+| ![](https://github.com/CarlosUPC/P1-Game/blob/master/Enemies/Feudal%20Town/ezgif.com-resize%20(29).bmp) | Samurai cannonmen | Slow, high health, 2 bullet burst shot| 8.000 | hit | bomb |
+| ![](https://raw.githubusercontent.com/CarlosUPC/P1-Game/master/Enemies/Feudal%20Town/ezgif.com-resize%20(27).bmp) |Priest| small shot | 800 | hit | none |
+| ![](https://raw.githubusercontent.com/CarlosUPC/P1-Game/master/Enemies/Feudal%20Town/ezgif.com-resize%20(23).bmp) | Mid-boss: dagger sharpener| shuriken shot in all directions, shuriken shot waves | 8.000 | hit | powe-up |
+| ![](https://raw.githubusercontent.com/CarlosUPC/P1-Game/master/Enemies/Feudal%20Town/ezgif.com-resize%20(24).bmp) | Mid-boss: Red space| High health, spawn red drones, small bullet wave | 20.000 | hit | power-up |
+|![](https://raw.githubusercontent.com/CarlosUPC/P1-Game/master/Enemies/Feudal%20Town/ezgif.com-resize%20(22).bmp) | Mi-boss: straw hat| throws hat, high health, shuriken burst, shuriken wave | 40.000 | hit | power-up |
+| ![](https://raw.githubusercontent.com/CarlosUPC/P1-Game/master/Enemies/Feudal%20Town/ezgif.com-resize%20(25).bmp) | BOSS: DEVIL'S MANE| Small, medium, big bullets, Punch | 20.000 | hit | power-up |
+| ![](https://raw.githubusercontent.com/CarlosUPC/P1-Game/master/Enemies/Feudal%20Town/ezgif.com-resize%20(26).bmp) |BOSS: DEVIL'S MANE 2nd phase | Medium bullets, spawns towers that shot small bullets | 20.000 | hit | power-up |
 
 
 [Return to enemies](https://github.com/AlexandruC5/Project-1/wiki/Design#enemies)
