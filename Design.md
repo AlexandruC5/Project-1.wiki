@@ -683,6 +683,7 @@ This ending is different because when Ash comes to rescue Marion he falls in lov
 
 * **Dungeon's stage**
 
+
 |   Image | Name | Description | Score | Type | Item |
 | --- | ---| --- | ---- | ---- | ----- |
 | ![](https://raw.githubusercontent.com/CarlosUPC/P1-Game/master/Enemies/Air/ezgif.com-resize%20(74).bmp) | Samurai archer| --- | ---- | ---- | ----- |
@@ -691,11 +692,11 @@ This ending is different because when Ash comes to rescue Marion he falls in lov
 | ![](https://raw.githubusercontent.com/CarlosUPC/P1-Game/master/Enemies/1stR_Mecha/ezgif.com-resize%20(34).bmp) | Green katana | --- | ---- | ---- | ----- |
 | ![](https://raw.githubusercontent.com/CarlosUPC/P1-Game/master/Enemies/Castle/ezgif.com-resize%20(30).bmp) | Lantern | --- | ---- | ---- | ----- |
 | ![](https://raw.githubusercontent.com/CarlosUPC/P1-Game/master/Enemies/Temple/ezgif.com-resize%20(55).bmp) | Demon peg-top| --- | ---- | ---- | ----- |
-| ![](https://raw.githubusercontent.com/CarlosUPC/P1-Game/master/Enemies/Temple/ezgif.com-resize%20(58).bmp) | Pagoda | --- | ---- | ---- | ----- |
-| ![](https://raw.githubusercontent.com/CarlosUPC/P1-Game/master/Enemies/2ndR_Dungeon/ezgif.com-resize%20(77).bmp) |Blue demon | --- | ---- | ---- | ----- |
+| ![](https://raw.githubusercontent.com/CarlosUPC/P1-Game/master/Enemies/Temple/ezgif.com-resize%20(58).bmp) | Pagoda |strong turret that shots small bullets when he open his green compartment | 6.000 | hit | none |
+| ![](https://raw.githubusercontent.com/CarlosUPC/P1-Game/master/Enemies/2ndR_Dungeon/ezgif.com-resize%20(77).bmp) |Blue demon | --- | 5.000 | hit | none |
 | ![](https://raw.githubusercontent.com/CarlosUPC/P1-Game/master/Enemies/Air/ezgif.com-resize%20(72).bmp) | Double dagger drone | --- | ---- | ---- | ----- |
-| ![](https://raw.githubusercontent.com/CarlosUPC/P1-Game/master/Enemies/2ndR_Dungeon/ezgif.com-resize%20(78).bmp) | BOSS: FEUDAL BUDDHIST SCULTURE | --- | ---- | ---- | ----- |
-| ![](https://raw.githubusercontent.com/CarlosUPC/P1-Game/master/Enemies/2ndR_Dungeon/ezgif.com-resize%20(79).bmp) | BOSS: FEUDAL BUDDHIST SCULTURE 2nd phase| --- | ---- | ---- | ----- |
+| ![](https://raw.githubusercontent.com/CarlosUPC/P1-Game/master/Enemies/2ndR_Dungeon/ezgif.com-resize%20(78).bmp) | BOSS: FEUDAL BUDDHIST SCULTURE | Hight health enemy boss that has several patterns of bullet behaviour and throw sharp tree trunks  | 20.000 | hit | power-ups/bomb |
+| ![](https://raw.githubusercontent.com/CarlosUPC/P1-Game/master/Enemies/2ndR_Dungeon/ezgif.com-resize%20(79).bmp) | BOSS: FEUDAL BUDDHIST SCULTURE 2nd phase| a kind of alien who has a horn where he executes diferent shots of small and fast bullets | 8.000 | hit | power-up/bomb |
 
 [Return to enemies](https://github.com/AlexandruC5/Project-1/wiki/Design#enemies)
 
