@@ -8,7 +8,9 @@
    * [Score](https://github.com/AlexandruC5/Project-1/wiki/Audio#score-ranking)
 
 
-2. [Effects](https://github.com/AlexandruC5/Project-1/wiki/Audio#effects)
+2. [Voices](https://github.com/AlexandruC5/Project-1/wiki/Audio#voices)
+
+3. [Effects](https://github.com/AlexandruC5/Project-1/wiki/Audio#effects)
 
 
 
@@ -80,17 +82,106 @@ The last music track sounds when you have finished the playing session and ranki
 
 About the voices, each current character has its own voice sample depending on actions. Those are the following:
 
-**Selected - Restart**
-Each character has its own "introduction" when it is selected. Moreover, during gameplay if you are hit, they say it again when they come back into play.
+**Selected**
+
+When you choose this character on the Character Selection 
+
+* tengai_021 [Koyori/Miko] [WAV]()
+* tengai_022 [Tengai] [WAV]()
+* tengai_023 [Katana] [WAV]()
+* tengai_024 [Sho] [WAV]()
+* tengai_025 [Junis] [WAV]()
+* tengai_026 [Ayin] [WAV]()
 
 **Bomb Attack**
 All characters shoot differently with their normal attacks and special attacks and bombs. This sound pops-out when using one bomb.
 
+* tengai_027 [Koyori/Miko] [WAV]()
+* tengai_028 [Tengai] [WAV]()
+* tengai_029 [Katana] [WAV]()
+* tengai_030 [Sho] [WAV]()
+* tengai_031 [Junis] [WAV]()
+* tengai_032 [Ayin] [WAV]()
+
 **Power Up**
+
 To improve your attack you have to pick up "power ups". Each character has its sound when collecting one. This audio is repeated until the forth level of power.
 
-**Is Hit**
+* tengai_033 [Koyori/Miko] [WAV]()
+* tengai_034 [Tengai] [WAV]()
+* tengai_035 [Katana] [WAV]()
+* tengai_036 [Sho] [WAV]()
+* tengai_037 [Junis] [WAV]()
+* tengai_038 [Ayin] [WAV]()
+
+**Getting Hit**
+
 When one fire ball hits the character dies screaming:
+
+* tengai_039 [Koyori/Miko] [WAV]()
+* tengai_040 [Tengai] [WAV]()
+* tengai_041 [Katana] [WAV]()
+* tengai_042 [Sho] [WAV]()
+* tengai_043 [Junis] [WAV]()
+* tengai_044 [Ayin] [WAV]()
 
 **Charged Attack**
 In this case, these audios are quite hidden because they only appear when charging the simple attack (maintaining "ctrl" button pressed).
+
+* tengai_045 [Koyori/Miko] [WAV]()
+* tengai_046 [Tengai] [WAV]()
+* tengai_047 [Katana] [WAV]()
+* tengai_048 [Sho] [WAV]()
+* tengai_049 [Junis] [WAV]()
+* tengai_050 [Ayin] [WAV]()
+
+**Power Down**
+
+* tengai_051 [Koyori/Miko] [WAV]()
+* tengai_052 [Tengai] [WAV]()
+* tengai_053 [Katana] [WAV]()
+* tengai_054 [Sho] [WAV]()
+* tengai_055 [Junis] [WAV]()
+* tengai_056 [Ayin] [WAV]()
+
+**Enemies**
+
+* tengai_057 [Straw Hat] [WAV]()
+* tengai_058 [Red Space/Kaen] [WAV]()
+* tengai_059 [Knife Sharpener] [WAV]()
+* tengai_060 [Devil Mane] [WAV]()
+* tengai_061 [Devil Mane] [WAV]()
+* tengai_062 [Sho's Father] [WAV]()
+* tengai_063 [Sho's Father] [WAV]()
+
+**Other**
+
+* tengai_064 [Koyori/Miko] [WAV]()
+* tengai_065 [Koyori/Miko] [WAV]()
+* tengai_066 [Koyori/Miko] [WAV]()
+* tengai_067 [Tengai] [WAV]()
+* tengai_068 [Tengai] [WAV]()
+* tengai_069 [Tengai] [WAV]()
+* tengai_070 [Katana] [WAV]()
+* tengai_071 [Sho] [WAV]()
+* tengai_071 [Sho] [WAV]()
+
+
+
+# Effects
+
+
+Character Selection
+Before playing with one character, this is the sound that sounds when moving left-right.
+
+Collect Items
+Each item collected during gameplay are coins and bombs. In the case of bullets (power ups) do not because sound because characters talk.
+
+Impacts
+This is the sound that each enemy does when it is hit by our shots.
+
+Explosions
+Following, each enemy explodes differently depending on their size.
+
+Character Shots
+Finally, and one of the most characteristic sounds are each character's shooting sounds. Those varies to two different sample per character, in other words, one sound equates two different weapon improvements.
