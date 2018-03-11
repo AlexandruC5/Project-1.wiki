@@ -723,9 +723,9 @@ Each one of this enemies appears randomly in each one of first three stages. In 
 
 |   Image | Name | Description | Score | Type | Item |
 | --- | ---| --- | ---- | ---- | ----- |
-| ![](https://raw.githubusercontent.com/CarlosUPC/P1-Game/master/Enemies/Feudal%20Town/ezgif.com-resize%20(23).bmp) | Knife sharpener| shuriken shot in all directions, shuriken shot waves | 2.000 | hit | power-up |
-| ![](https://raw.githubusercontent.com/CarlosUPC/P1-Game/master/Enemies/Feudal%20Town/ezgif.com-resize%20(24).bmp) | Red Space| High health, spawn red drones, small bullet wave | 2.000 | hit | power-up |
-|![](https://raw.githubusercontent.com/CarlosUPC/P1-Game/master/Enemies/Feudal%20Town/ezgif.com-resize%20(22).bmp) | Straw hat|  throws hat, high health, shuriken burst, shuriken wave | 2.000 | hit | power-up |
+| ![](https://raw.githubusercontent.com/CarlosUPC/P1-Game/master/Enemies/Feudal%20Town/ezgif.com-resize%20(23).bmp) | Knife sharpener| Enemy that shoots shuriken shoots in all directions with shuriken shot wave patterns | 2.000 | hit | power-up |
+| ![](https://raw.githubusercontent.com/CarlosUPC/P1-Game/master/Enemies/Feudal%20Town/ezgif.com-resize%20(24).bmp) | Red Space| High health enemy that spawns red drones and throws small bullet waves | 2.000 | hit | power-up |
+|![](https://raw.githubusercontent.com/CarlosUPC/P1-Game/master/Enemies/Feudal%20Town/ezgif.com-resize%20(22).bmp) | Straw hat|  Enemy that throws his hat with high health. Also fires a shuriken waves burst | 2.000 | hit | power-up |
 
 [Return to enemies](https://github.com/AlexandruC5/Project-1/wiki/Design#enemies)
 
