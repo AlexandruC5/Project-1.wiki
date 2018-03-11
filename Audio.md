@@ -171,12 +171,61 @@ We couldn't recognize the event when this sounds played but we know the author o
 * tengai_069 [Tengai] [WAV](https://github.com/AlexandruC5/Project-1/blob/assets/Audio/WAV/Voices/Others/tengai-205%20tengai.wav) - [OGG](https://github.com/AlexandruC5/Project-1/blob/assets/Audio/OGG/Voices/Others/tengai-205%20tengai.ogg)
 * tengai_070 [Katana] [WAV](https://github.com/AlexandruC5/Project-1/blob/assets/Audio/WAV/Voices/Others/tengai-169%20katana%20voiceline.wav) - [OGG](https://github.com/AlexandruC5/Project-1/blob/assets/Audio/OGG/Voices/Others/tengai-169%20katana%20voiceline.ogg)
 * tengai_071 [Sho] [WAV](https://github.com/AlexandruC5/Project-1/blob/assets/Audio/WAV/Voices/Others/tengai-204%20sho%20voice.wav) - [OGG](https://github.com/AlexandruC5/Project-1/blob/assets/Audio/OGG/Voices/Others/tengai-204%20sho%20voice.ogg)
-* tengai_071 [Sho] [WAV](https://github.com/AlexandruC5/Project-1/blob/assets/Audio/WAV/Voices/Others/tengai-206%20sho.wav) - [OGG](https://github.com/AlexandruC5/Project-1/blob/assets/Audio/OGG/Voices/Others/tengai-206%20sho.ogg)
-* tengai_072 [Junis] [WAV](https://github.com/AlexandruC5/Project-1/blob/assets/Audio/WAV/Voices/Others/tengai-171%20junis%20voice%20feudal%20town.wav) - [OGG](https://github.com/AlexandruC5/Project-1/blob/assets/Audio/OGG/Voices/Others/tengai-171%20junis%20voice%20feudal%20town.ogg)
+* tengai_072 [Sho] [WAV](https://github.com/AlexandruC5/Project-1/blob/assets/Audio/WAV/Voices/Others/tengai-206%20sho.wav) - [OGG](https://github.com/AlexandruC5/Project-1/blob/assets/Audio/OGG/Voices/Others/tengai-206%20sho.ogg)
+* tengai_073 [Junis] [WAV](https://github.com/AlexandruC5/Project-1/blob/assets/Audio/WAV/Voices/Others/tengai-171%20junis%20voice%20feudal%20town.wav) - [OGG](https://github.com/AlexandruC5/Project-1/blob/assets/Audio/OGG/Voices/Others/tengai-171%20junis%20voice%20feudal%20town.ogg)
 
 
 
 # Effects
+
+## Menu & Character Selection 
+
+* tengai_074: Intro Sound
+* tengai_075: Intro Sound 2
+* tengai_076: Coin insertion
+* tengai_077: Change character on the Character Selection screen
+
+## Collect Items
+
+* tengai_078: When a character catches a Coin
+* tengai_079: When a character catches a Coin 2
+* tengai_080: When a character catches a Coin 3
+* tengai_081: When a character catches a Bomb
+
+
+## Player shots
+
+* tengai_077: Shooting sound Koyori
+* tengai_078: Shooting sound Koyori (basaro)
+* tengai_079: Shooting sound Tengai
+* tengai_080: Shooting sound Tengai 2
+* tengai_081: Shooting sound Katana
+* tengai_082: Shooting sound Katana 2
+* tengai_083: Shooting sound Sho
+* tengai_084: Shooting sound Sho 2
+* tengai_085: Shooting sound Sho 3
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 Character Selection
