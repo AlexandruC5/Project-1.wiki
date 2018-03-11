@@ -764,8 +764,7 @@ If the player touches an enemy ship, he will drop one power-up shot item and wil
 
 ## Miko
 
- She still fires ofuda at her enemies, but this time calls upon a strange monkey creature made of water to launch homing bubbles at her enemies. When her shot is charged, the monkey will release a small, slow-moving projectile with varying potency. Her bomb attack creates a huge sphere of electricity with symbols appearing inside it in a rapid sequence.
-
+ She still throws ofuda at her enemies, but this time she has with her a strangespirit creature to shot homing bubbles at her enemies. When her shot is charged, the spirit will release a small projectile slowly with where it depends on the potency. Her bomb attack creates a huge sphere of electricity with symbols appears inside it.
 ![](https://media.giphy.com/media/e6aJBaaimTnMo1ZOrf/giphy.gif)
 >*Miko's standard attack*
 
@@ -774,7 +773,7 @@ If the player touches an enemy ship, he will drop one power-up shot item and wil
 
 ## Tengai
 
-He fires Shinto beads at his enemies and calls on the support of a hawk as his familiar. When charged, it becomes a phoenix and lunges forward. The side of the phoenix depends on Tengai’s power level. His extremely effective bomb attack sends huge, glowing kanji streaming forward for a few seconds.
+He shots a Shinto beads at his enemies and he has the support of a hawk as his familiar. When hawk is charged, it becomes a phoenix and goes forward to attack at the enemies.  His extremely effective bomb attack sends huge and shining kanji streaming forward for a few seconds.
 
 ![](https://media.giphy.com/media/BonQa9LK7O6FGGVm1Q/giphy.gif)
 >*Tengai's standard attack*
