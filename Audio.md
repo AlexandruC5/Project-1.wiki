@@ -130,49 +130,49 @@ When one bullet hits the character dies screaming:
 
 This sounds pop-out when each character  charging the simple attack (maintaining standard attack button pressed).
 
-* tengai_046 [Tengai] [WAV](https://github.com/AlexandruC5/Project-1/blob/assets/Audio/WAV/Voices/attack%20charged/tengai%20cridant%20iccha%20koi.wav) - [OGG](https://github.com/AlexandruC5/Project-1/blob/assets/Audio/OGG/Voices/attack%20charged/tengai%20cridant%20iccha%20koi.ogg)
-* tengai_047 [Katana] [WAV](https://github.com/AlexandruC5/Project-1/blob/assets/Audio/WAV/Voices/attack%20charged/katana%20voice%20charged.wav) - [OGG](https://github.com/AlexandruC5/Project-1/blob/assets/Audio/OGG/Voices/attack%20charged/katana%20voice%20charged.ogg)
-* tengai_048 [Sho] [WAV](https://github.com/AlexandruC5/Project-1/blob/assets/Audio/WAV/Voices/attack%20charged/sho%20charged%20attack.wav) - [OGG](https://github.com/AlexandruC5/Project-1/blob/assets/Audio/OGG/Voices/attack%20charged/sho%20charged%20attack.ogg)
-* tengai_049 [Junis] 
-* tengai_050 [Ayin] [WAV](https://github.com/AlexandruC5/Project-1/blob/assets/Audio/WAV/Voices/attack%20charged/ayin%20%20scream.wav) - [OGG](https://github.com/AlexandruC5/Project-1/blob/assets/Audio/OGG/Voices/attack%20charged/ayin%20%20scream.ogg)
+* tengai_045 [Tengai] [WAV](https://github.com/AlexandruC5/Project-1/blob/assets/Audio/WAV/Voices/attack%20charged/tengai%20cridant%20iccha%20koi.wav) - [OGG](https://github.com/AlexandruC5/Project-1/blob/assets/Audio/OGG/Voices/attack%20charged/tengai%20cridant%20iccha%20koi.ogg)
+* tengai_046 [Katana] [WAV](https://github.com/AlexandruC5/Project-1/blob/assets/Audio/WAV/Voices/attack%20charged/katana%20voice%20charged.wav) - [OGG](https://github.com/AlexandruC5/Project-1/blob/assets/Audio/OGG/Voices/attack%20charged/katana%20voice%20charged.ogg)
+* tengai_047 [Sho] [WAV](https://github.com/AlexandruC5/Project-1/blob/assets/Audio/WAV/Voices/attack%20charged/sho%20charged%20attack.wav) - [OGG](https://github.com/AlexandruC5/Project-1/blob/assets/Audio/OGG/Voices/attack%20charged/sho%20charged%20attack.ogg)
+* tengai_048 [Junis] 
+* tengai_049 [Ayin] [WAV](https://github.com/AlexandruC5/Project-1/blob/assets/Audio/WAV/Voices/attack%20charged/ayin%20%20scream.wav) - [OGG](https://github.com/AlexandruC5/Project-1/blob/assets/Audio/OGG/Voices/attack%20charged/ayin%20%20scream.ogg)
 
 ## Power Down
 
 When the player collides with enemies.
 
-* tengai_051 [Koyori/Miko] [WAV](https://github.com/AlexandruC5/Project-1/blob/assets/Audio/WAV/Voices/lose%20power%20up/koyori%20lvl%20down.wav) - [OGG](https://github.com/AlexandruC5/Project-1/blob/assets/Audio/OGG/Voices/lose%20power%20up/koyori%20lvl%20down.ogg)
-* tengai_052 [Tengai] [WAV](https://github.com/AlexandruC5/Project-1/blob/assets/Audio/WAV/Voices/lose%20power%20up/tengai%20lvl%20down.wav) - [OGG](https://github.com/AlexandruC5/Project-1/blob/assets/Audio/OGG/Voices/lose%20power%20up/tengai%20lvl%20down.ogg)
-* tengai_053 [Katana] [WAV](https://github.com/AlexandruC5/Project-1/blob/assets/Audio/WAV/Voices/lose%20power%20up/katana%20lvl%20down.wav) - [OGG](https://github.com/AlexandruC5/Project-1/blob/assets/Audio/OGG/Voices/lose%20power%20up/katana%20lvl%20down.ogg)
-* tengai_054 [Sho] [WAV](https://github.com/AlexandruC5/Project-1/blob/assets/Audio/WAV/Voices/lose%20power%20up/sho%20lvl%20down.wav) - [OGG](https://github.com/AlexandruC5/Project-1/blob/assets/Audio/OGG/Voices/lose%20power%20up/sho%20lvl%20down.ogg)
-* tengai_055 [Junis] [WAV](https://github.com/AlexandruC5/Project-1/blob/assets/Audio/WAV/Voices/lose%20power%20up/junis%20lvl%20down.wav) - [OGG](https://github.com/AlexandruC5/Project-1/blob/assets/Audio/OGG/Voices/lose%20power%20up/junis%20lvl%20down.ogg)
-* tengai_056 [Ayin] [WAV](https://github.com/AlexandruC5/Project-1/blob/assets/Audio/WAV/Voices/lose%20power%20up/ayin%20lvl%20down.wav) - [OGG](https://github.com/AlexandruC5/Project-1/blob/assets/Audio/OGG/Voices/lose%20power%20up/ayin%20lvl%20down.ogg)
+* tengai_050 [Koyori/Miko] [WAV](https://github.com/AlexandruC5/Project-1/blob/assets/Audio/WAV/Voices/lose%20power%20up/koyori%20lvl%20down.wav) - [OGG](https://github.com/AlexandruC5/Project-1/blob/assets/Audio/OGG/Voices/lose%20power%20up/koyori%20lvl%20down.ogg)
+* tengai_051 [Tengai] [WAV](https://github.com/AlexandruC5/Project-1/blob/assets/Audio/WAV/Voices/lose%20power%20up/tengai%20lvl%20down.wav) - [OGG](https://github.com/AlexandruC5/Project-1/blob/assets/Audio/OGG/Voices/lose%20power%20up/tengai%20lvl%20down.ogg)
+* tengai_052 [Katana] [WAV](https://github.com/AlexandruC5/Project-1/blob/assets/Audio/WAV/Voices/lose%20power%20up/katana%20lvl%20down.wav) - [OGG](https://github.com/AlexandruC5/Project-1/blob/assets/Audio/OGG/Voices/lose%20power%20up/katana%20lvl%20down.ogg)
+* tengai_053 [Sho] [WAV](https://github.com/AlexandruC5/Project-1/blob/assets/Audio/WAV/Voices/lose%20power%20up/sho%20lvl%20down.wav) - [OGG](https://github.com/AlexandruC5/Project-1/blob/assets/Audio/OGG/Voices/lose%20power%20up/sho%20lvl%20down.ogg)
+* tengai_054 [Junis] [WAV](https://github.com/AlexandruC5/Project-1/blob/assets/Audio/WAV/Voices/lose%20power%20up/junis%20lvl%20down.wav) - [OGG](https://github.com/AlexandruC5/Project-1/blob/assets/Audio/OGG/Voices/lose%20power%20up/junis%20lvl%20down.ogg)
+* tengai_055 [Ayin] [WAV](https://github.com/AlexandruC5/Project-1/blob/assets/Audio/WAV/Voices/lose%20power%20up/ayin%20lvl%20down.wav) - [OGG](https://github.com/AlexandruC5/Project-1/blob/assets/Audio/OGG/Voices/lose%20power%20up/ayin%20lvl%20down.ogg)
 
 ## Enemies
 
 Some of the boss enemies have its own voiceline. this sounds pop-out when the player facing these special bosses.
 
-* tengai_057 [Straw Hat] [WAV](https://github.com/AlexandruC5/Project-1/blob/assets/Audio/WAV/Voices/Enemies/straw%20hat.wav) - [OGG](https://github.com/AlexandruC5/Project-1/blob/assets/Audio/OGG/Voices/Enemies/straw%20hat.ogg)
-* tengai_058 [Red Space/Kaen] [WAV](https://github.com/AlexandruC5/Project-1/blob/assets/Audio/WAV/Voices/Enemies/kaen.wav) - [OGG](https://github.com/AlexandruC5/Project-1/blob/assets/Audio/OGG/Voices/Enemies/kaen.ogg)
-* tengai_059 [Knife Sharpener] [WAV](https://github.com/AlexandruC5/Project-1/blob/assets/Audio/WAV/Voices/Enemies/duende%20verde.wav) - [OGG](https://github.com/AlexandruC5/Project-1/blob/assets/Audio/OGG/Voices/Enemies/duende%20verde.ogg)
-* tengai_060 [Devil Mane] [WAV](https://github.com/AlexandruC5/Project-1/blob/assets/Audio/WAV/Voices/Enemies/boss%20red%20mane.wav) - [OGG](https://github.com/AlexandruC5/Project-1/blob/assets/Audio/OGG/Voices/Enemies/boss%20red%20mane.ogg)
-* tengai_061 [Devil Mane] [WAV](https://github.com/AlexandruC5/Project-1/blob/assets/Audio/WAV/Voices/Enemies/boss%20red%20mane2.wav) - [OGG](https://github.com/AlexandruC5/Project-1/blob/assets/Audio/OGG/Voices/Enemies/boss%20red%20mane2.ogg)
-* tengai_062 [Sho's Father] [WAV](https://github.com/AlexandruC5/Project-1/blob/assets/Audio/WAV/Voices/Enemies/sho's%20father%20voiceline.wav) - [OGG](https://github.com/AlexandruC5/Project-1/blob/assets/Audio/OGG/Voices/Enemies/sho's%20father%20voiceline.ogg)
-* tengai_063 [Sho's Father] [WAV](https://github.com/AlexandruC5/Project-1/blob/assets/Audio/WAV/Voices/Enemies/boss%20voiceline.wav) - [OGG](https://github.com/AlexandruC5/Project-1/blob/assets/Audio/OGG/Voices/Enemies/boss%20voiceline.ogg)
+* tengai_056 [Straw Hat] [WAV](https://github.com/AlexandruC5/Project-1/blob/assets/Audio/WAV/Voices/Enemies/straw%20hat.wav) - [OGG](https://github.com/AlexandruC5/Project-1/blob/assets/Audio/OGG/Voices/Enemies/straw%20hat.ogg)
+* tengai_057 [Red Space/Kaen] [WAV](https://github.com/AlexandruC5/Project-1/blob/assets/Audio/WAV/Voices/Enemies/kaen.wav) - [OGG](https://github.com/AlexandruC5/Project-1/blob/assets/Audio/OGG/Voices/Enemies/kaen.ogg)
+* tengai_058 [Knife Sharpener] [WAV](https://github.com/AlexandruC5/Project-1/blob/assets/Audio/WAV/Voices/Enemies/duende%20verde.wav) - [OGG](https://github.com/AlexandruC5/Project-1/blob/assets/Audio/OGG/Voices/Enemies/duende%20verde.ogg)
+* tengai_059 [Devil Mane] [WAV](https://github.com/AlexandruC5/Project-1/blob/assets/Audio/WAV/Voices/Enemies/boss%20red%20mane.wav) - [OGG](https://github.com/AlexandruC5/Project-1/blob/assets/Audio/OGG/Voices/Enemies/boss%20red%20mane.ogg)
+* tengai_060 [Devil Mane] [WAV](https://github.com/AlexandruC5/Project-1/blob/assets/Audio/WAV/Voices/Enemies/boss%20red%20mane2.wav) - [OGG](https://github.com/AlexandruC5/Project-1/blob/assets/Audio/OGG/Voices/Enemies/boss%20red%20mane2.ogg)
+* tengai_061 [Sho's Father] [WAV](https://github.com/AlexandruC5/Project-1/blob/assets/Audio/WAV/Voices/Enemies/sho's%20father%20voiceline.wav) - [OGG](https://github.com/AlexandruC5/Project-1/blob/assets/Audio/OGG/Voices/Enemies/sho's%20father%20voiceline.ogg)
+* tengai_062 [Sho's Father] [WAV](https://github.com/AlexandruC5/Project-1/blob/assets/Audio/WAV/Voices/Enemies/boss%20voiceline.wav) - [OGG](https://github.com/AlexandruC5/Project-1/blob/assets/Audio/OGG/Voices/Enemies/boss%20voiceline.ogg)
 
 ## Other
 
 We couldn't recognize the event when this sounds played but we know the author of each sound.
 
-* tengai_064 [Koyori/Miko] [WAV](https://github.com/AlexandruC5/Project-1/blob/assets/Audio/WAV/Voices/Others/koyori%20gritando%20basarooooo.wav) - [OGG](https://github.com/AlexandruC5/Project-1/blob/assets/Audio/OGG/Voices/Others/koyori%20gritando%20basarooooo.ogg)
-* tengai_065 [Koyori/Miko] [WAV](https://github.com/AlexandruC5/Project-1/blob/assets/Audio/WAV/Voices/Others/tengai-167%20marion-koyori%20%20voice.wav) - [OGG](https://github.com/AlexandruC5/Project-1/blob/assets/Audio/OGG/Voices/Others/tengai-167%20marion-koyori%20%20voice.ogg)
-* tengai_066 [Koyori/Miko] [WAV](https://github.com/AlexandruC5/Project-1/blob/assets/Audio/WAV/Voices/Others/tengai-191%20koyori.wav) - [OGG](https://github.com/AlexandruC5/Project-1/blob/assets/Audio/OGG/Voices/Others/tengai-191%20koyori.ogg)
-* tengai_067 [Tengai] [WAV](https://github.com/AlexandruC5/Project-1/blob/assets/Audio/WAV/Voices/Others/tengai-168%20tengai%20voiceline%20cuando%20la%20palma.wav) -[OGG](https://github.com/AlexandruC5/Project-1/blob/assets/Audio/OGG/Voices/Others/tengai-168%20tengai%20voiceline%20cuando%20la%20palma.ogg)
-* tengai_068 [Tengai] [WAV](https://github.com/AlexandruC5/Project-1/blob/assets/Audio/WAV/Voices/Others/tengai-172%20tengai-ayin.wav) - [OGG](https://github.com/AlexandruC5/Project-1/blob/assets/Audio/OGG/Voices/Others/tengai-172%20tengai-ayin.ogg)
-* tengai_069 [Tengai] [WAV](https://github.com/AlexandruC5/Project-1/blob/assets/Audio/WAV/Voices/Others/tengai-205%20tengai.wav) - [OGG](https://github.com/AlexandruC5/Project-1/blob/assets/Audio/OGG/Voices/Others/tengai-205%20tengai.ogg)
-* tengai_070 [Katana] [WAV](https://github.com/AlexandruC5/Project-1/blob/assets/Audio/WAV/Voices/Others/tengai-169%20katana%20voiceline.wav) - [OGG](https://github.com/AlexandruC5/Project-1/blob/assets/Audio/OGG/Voices/Others/tengai-169%20katana%20voiceline.ogg)
-* tengai_071 [Sho] [WAV](https://github.com/AlexandruC5/Project-1/blob/assets/Audio/WAV/Voices/Others/tengai-204%20sho%20voice.wav) - [OGG](https://github.com/AlexandruC5/Project-1/blob/assets/Audio/OGG/Voices/Others/tengai-204%20sho%20voice.ogg)
-* tengai_072 [Sho] [WAV](https://github.com/AlexandruC5/Project-1/blob/assets/Audio/WAV/Voices/Others/tengai-206%20sho.wav) - [OGG](https://github.com/AlexandruC5/Project-1/blob/assets/Audio/OGG/Voices/Others/tengai-206%20sho.ogg)
-* tengai_073 [Junis] [WAV](https://github.com/AlexandruC5/Project-1/blob/assets/Audio/WAV/Voices/Others/tengai-171%20junis%20voice%20feudal%20town.wav) - [OGG](https://github.com/AlexandruC5/Project-1/blob/assets/Audio/OGG/Voices/Others/tengai-171%20junis%20voice%20feudal%20town.ogg)
+* tengai_063 [Koyori/Miko] [WAV](https://github.com/AlexandruC5/Project-1/blob/assets/Audio/WAV/Voices/Others/koyori%20gritando%20basarooooo.wav) - [OGG](https://github.com/AlexandruC5/Project-1/blob/assets/Audio/OGG/Voices/Others/koyori%20gritando%20basarooooo.ogg)
+* tengai_064 [Koyori/Miko] [WAV](https://github.com/AlexandruC5/Project-1/blob/assets/Audio/WAV/Voices/Others/tengai-167%20marion-koyori%20%20voice.wav) - [OGG](https://github.com/AlexandruC5/Project-1/blob/assets/Audio/OGG/Voices/Others/tengai-167%20marion-koyori%20%20voice.ogg)
+* tengai_065 [Koyori/Miko] [WAV](https://github.com/AlexandruC5/Project-1/blob/assets/Audio/WAV/Voices/Others/tengai-191%20koyori.wav) - [OGG](https://github.com/AlexandruC5/Project-1/blob/assets/Audio/OGG/Voices/Others/tengai-191%20koyori.ogg)
+* tengai_066 [Tengai] [WAV](https://github.com/AlexandruC5/Project-1/blob/assets/Audio/WAV/Voices/Others/tengai-168%20tengai%20voiceline%20cuando%20la%20palma.wav) -[OGG](https://github.com/AlexandruC5/Project-1/blob/assets/Audio/OGG/Voices/Others/tengai-168%20tengai%20voiceline%20cuando%20la%20palma.ogg)
+* tengai_067 [Tengai] [WAV](https://github.com/AlexandruC5/Project-1/blob/assets/Audio/WAV/Voices/Others/tengai-172%20tengai-ayin.wav) - [OGG](https://github.com/AlexandruC5/Project-1/blob/assets/Audio/OGG/Voices/Others/tengai-172%20tengai-ayin.ogg)
+* tengai_068 [Tengai] [WAV](https://github.com/AlexandruC5/Project-1/blob/assets/Audio/WAV/Voices/Others/tengai-205%20tengai.wav) - [OGG](https://github.com/AlexandruC5/Project-1/blob/assets/Audio/OGG/Voices/Others/tengai-205%20tengai.ogg)
+* tengai_069 [Katana] [WAV](https://github.com/AlexandruC5/Project-1/blob/assets/Audio/WAV/Voices/Others/tengai-169%20katana%20voiceline.wav) - [OGG](https://github.com/AlexandruC5/Project-1/blob/assets/Audio/OGG/Voices/Others/tengai-169%20katana%20voiceline.ogg)
+* tengai_070 [Sho] [WAV](https://github.com/AlexandruC5/Project-1/blob/assets/Audio/WAV/Voices/Others/tengai-204%20sho%20voice.wav) - [OGG](https://github.com/AlexandruC5/Project-1/blob/assets/Audio/OGG/Voices/Others/tengai-204%20sho%20voice.ogg)
+* tengai_071 [Sho] [WAV](https://github.com/AlexandruC5/Project-1/blob/assets/Audio/WAV/Voices/Others/tengai-206%20sho.wav) - [OGG](https://github.com/AlexandruC5/Project-1/blob/assets/Audio/OGG/Voices/Others/tengai-206%20sho.ogg)
+* tengai_072 [Junis] [WAV](https://github.com/AlexandruC5/Project-1/blob/assets/Audio/WAV/Voices/Others/tengai-171%20junis%20voice%20feudal%20town.wav) - [OGG](https://github.com/AlexandruC5/Project-1/blob/assets/Audio/OGG/Voices/Others/tengai-171%20junis%20voice%20feudal%20town.ogg)
 
 
 
@@ -180,151 +180,151 @@ We couldn't recognize the event when this sounds played but we know the author o
 
 ## Menu & Character Selection [WAV](https://github.com/AlexandruC5/Project-1/tree/assets/Audio/WAV/Effects/Menu) - [OGG]()
 
-* tengai_074: Intro Sound
-* tengai_075: Intro Sound 2
-* tengai_076: Coin insertion
-* tengai_077: Change character on the Character Selection screen
+* tengai_073: Intro Sound
+* tengai_074: Intro Sound 2
+* tengai_075: Coin insertion
+* tengai_076: Change character on the Character Selection screen
 
 ## Collect Items [WAV](https://github.com/AlexandruC5/Project-1/tree/assets/Audio/WAV/Effects/Item%20collect) - [OGG]()
 
-* tengai_078: When a character catches a Coin
-* tengai_079: When a character catches a Coin 2
-* tengai_080: When a character catches a Coin 3
-* tengai_081: When a character catches a Bomb
+* tengai_077: When a character catches a Coin
+* tengai_078: When a character catches a Coin 2
+* tengai_079: When a character catches a Coin 3
+* tengai_080: When a character catches a Bomb
 
 
 ## Player shots [WAV](https://github.com/AlexandruC5/Project-1/tree/assets/Audio/WAV/Effects/Player%20shots) - [OGG]()
 
-* tengai_077: Shooting sound Koyori(basaro)
-* tengai_078: Shooting sound Tengai
-* tengai_079: Shooting sound Tengai
-* tengai_080: Shooting sound Tengai 2
-* tengai_081: Shooting sound Katana
-* tengai_082: Shooting sound Katana 2
-* tengai_083: Shooting sound Sho
-* tengai_084: Shooting sound Sho 2
-* tengai_085: Shooting sound Sho 3
-* tengai_085: Shooting sound Sho 4
-* tengai_086: Shooting sound Junis 
-* tengai_087: Shooting sound Junis 2
-* tengai_088: Shooting sound Ayin
-* tengai_089: Shooting sound Ayin 2
+* tengai_081: Shooting sound Koyori(basaro)
+* tengai_082: Shooting sound Tengai
+* tengai_083: Shooting sound Tengai
+* tengai_084: Shooting sound Tengai 2
+* tengai_085: Shooting sound Katana
+* tengai_086: Shooting sound Katana 2
+* tengai_087: Shooting sound Sho
+* tengai_088: Shooting sound Sho 2
+* tengai_089: Shooting sound Sho 3
+* tengai_090: Shooting sound Sho 4
+* tengai_091: Shooting sound Junis 
+* tengai_092: Shooting sound Junis 2
+* tengai_093: Shooting sound Ayin
+* tengai_094: Shooting sound Ayin 2
 
 ## Player shooting effects [WAV](https://github.com/AlexandruC5/Project-1/tree/assets/Audio/WAV/Effects/effects%20shooting%20character) - [OGG]()
 
-* tengai_090: Effect 1
-* tengai_091: Effect 2
-* tengai_092: Effect 3
-* tengai_093: Effect 4
-* tengai_094: Effect 5
-* tengai_095: Effect 6
-* tengai_096: Effect 7
-* tengai_097: Effect 8
-* tengai_098: Effect 9
-* tengai_099: Effect 10
-* tengai_100: Effect 11
-* tengai_101: Effect 12
-* tengai_102: Effect 13
-* tengai_103: Effect 14
-* tengai_104: Effect 15
-* tengai_105: Effect 16
-* tengai_106: Effect 17
-* tengai_107: Effect 18
+* tengai_095: Effect 1
+* tengai_096: Effect 2
+* tengai_097: Effect 3
+* tengai_098: Effect 4
+* tengai_099: Effect 5
+* tengai_100: Effect 6
+* tengai_101: Effect 7
+* tengai_102: Effect 8
+* tengai_103: Effect 9
+* tengai_104: Effect 10
+* tengai_105: Effect 11
+* tengai_106: Effect 12
+* tengai_107: Effect 13
+* tengai_108: Effect 14
+* tengai_109: Effect 15
+* tengai_110: Effect 16
+* tengai_111: Effect 17
+* tengai_112: Effect 18
 
 ## Enemy shots [WAV](https://github.com/AlexandruC5/Project-1/tree/assets/Audio/WAV/Effects/enemy%20shots) - [OGG]()
 
-* tengai_107: Shot 1
-* tengai_108: Shot 2
-* tengai_109: Shot 3
-* tengai_110: Shot 4
-* tengai_111: Shot 5
-* tengai_112: Shot 6
-* tengai_113: Shot 7
+* tengai_113: Shot 1
+* tengai_114: Shot 2
+* tengai_115: Shot 3
+* tengai_116: Shot 4
+* tengai_117: Shot 5
+* tengai_118: Shot 6
+* tengai_119: Shot 7
 
 ## Enemy movement sounds [WAV](https://github.com/AlexandruC5/Project-1/tree/assets/Audio/WAV/Effects/effects%20enemy%20movement) - [OGG]()
 
-* tengai_114: movement 1
-* tengai_115: movement 2
-* tengai_116: movement 3
-* tengai_117: movement 4
-* tengai_118: movement 5
-* tengai_119: movement 6
-* tengai_120: movement 7
-* tengai_121: movement 8
-* tengai_122: movement 9
-* tengai_123: movement 10
-* tengai_124: movement 11
-* tengai_125: movement 12
-* tengai_126: movement 13
+* tengai_120: movement 1
+* tengai_121: movement 2
+* tengai_122: movement 3
+* tengai_123: movement 4
+* tengai_124: movement 5
+* tengai_125: movement 6
+* tengai_126: movement 7
+* tengai_127: movement 8
+* tengai_128: movement 9
+* tengai_129: movement 10
+* tengai_130: movement 11
+* tengai_131: movement 12
+* tengai_132: movement 13
 
 ## Impacts [WAV](https://github.com/AlexandruC5/Project-1/tree/assets/Audio/WAV/Effects/Impacts) - [OGG]()
 
-* tengai_126: impact 1
-* tengai_127: impact 2
-* tengai_128: impact 3
-* tengai_129: impact 4
+* tengai_133: impact 1
+* tengai_134: impact 2
+* tengai_135: impact 3
+* tengai_136: impact 4
 
 ## Collider / Power down sound [WAV](https://github.com/AlexandruC5/Project-1/tree/assets/Audio/WAV/Effects/collider) - [OGG]()
 
-* tengai_130: Collider
+* tengai_137: Collider
 
 ## Explosion [WAV](https://github.com/AlexandruC5/Project-1/tree/assets/Audio/WAV/Effects/explosions) - [OGG]()
 
-* tengai_131: explosion 1
-* tengai_132: explosion 2
-* tengai_133: explosion 3
-* tengai_134: explosion 4
-* tengai_135: explosion 5
-* tengai_136: explosion 6
-* tengai_137: explosion 7
-* tengai_138: explosion 8
-* tengai_139: explosion 9
-* tengai_140: explosion 10
-* tengai_141: explosion 11
-* tengai_142: explosion 12
-* tengai_143: explosion 13
-* tengai_144: explosion 14
-* tengai_145: explosion 15
-* tengai_146: explosion 16
-* tengai_147: explosion 17
-* tengai_148: explosion 18
-* tengai_149: explosion 19
-* tengai_150: explosion 20
-* tengai_151: explosion 21
-* tengai_152: explosion 22
-* tengai_153: explosion 23
+* tengai_138: explosion 1
+* tengai_139: explosion 2
+* tengai_140: explosion 3
+* tengai_141: explosion 4
+* tengai_142: explosion 5
+* tengai_143: explosion 6
+* tengai_144: explosion 7
+* tengai_145: explosion 8
+* tengai_146: explosion 9
+* tengai_147: explosion 10
+* tengai_148: explosion 11
+* tengai_149: explosion 12
+* tengai_150: explosion 13
+* tengai_151: explosion 14
+* tengai_152: explosion 15
+* tengai_153: explosion 16
+* tengai_154: explosion 17
+* tengai_155: explosion 18
+* tengai_156: explosion 19
+* tengai_157: explosion 20
+* tengai_158: explosion 21
+* tengai_159: explosion 22
+* tengai_160: explosion 23
 
 ## Environment sounds [WAV](https://github.com/AlexandruC5/Project-1/tree/assets/Audio/WAV/Effects/Environment) - [OGG]()
 
-* tengai_154: environment 1
-* tengai_155: environment 2
-* tengai_156: environment 3
-* tengai_157: environment 4
-* tengai_158: environment 5
-* tengai_159: environment 6
-* tengai_160: environment 7
-* tengai_161: environment 8
-* tengai_162: environment 9
-* tengai_163: environment 10
-* tengai_164: environment 11
-* tengai_165: environment 12
-* tengai_166: environment 13
+* tengai_161: environment 1
+* tengai_162: environment 2
+* tengai_163: environment 3
+* tengai_164: environment 4
+* tengai_165: environment 5
+* tengai_166: environment 6
+* tengai_167: environment 7
+* tengai_168: environment 8
+* tengai_169: environment 9
+* tengai_170: environment 10
+* tengai_171: environment 11
+* tengai_172: environment 12
+* tengai_173: environment 13
 
 ## Unknown sounds [WAV](https://github.com/AlexandruC5/Project-1/tree/assets/Audio/WAV/Effects/Unknown) - [OGG]()
 
-* tengai_167: unknown 1
-* tengai_168: unknown 2
-* tengai_169: unknown 3
-* tengai_170: unknown 4
-* tengai_171: unknown 5
-* tengai_172: unknown 6
-* tengai_173: unknown 7
-* tengai_174: unknown 8
-* tengai_175: unknown 9
-* tengai_176: unknown 10
-* tengai_177: unknown 11
-* tengai_178: unknown 12
-* tengai_179: unknown 13
+* tengai_174: unknown 1
+* tengai_175: unknown 2
+* tengai_176: unknown 3
+* tengai_177: unknown 4
+* tengai_178: unknown 5
+* tengai_179: unknown 6
+* tengai_180: unknown 7
+* tengai_181: unknown 8
+* tengai_182: unknown 9
+* tengai_183: unknown 10
+* tengai_184: unknown 11
+* tengai_185: unknown 12
+* tengai_186: unknown 13
 
 
 
@@ -341,17 +341,4 @@ We couldn't recognize the event when this sounds played but we know the author o
 
 
 
-Character Selection
-Before playing with one character, this is the sound that sounds when moving left-right.
 
-Collect Items
-Each item collected during gameplay are coins and bombs. In the case of bullets (power ups) do not because sound because characters talk.
-
-Impacts
-This is the sound that each enemy does when it is hit by our shots.
-
-Explosions
-Following, each enemy explodes differently depending on their size.
-
-Character Shots
-Finally, and one of the most characteristic sounds are each character's shooting sounds. Those varies to two different sample per character, in other words, one sound equates two different weapon improvements.
