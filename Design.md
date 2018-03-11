@@ -783,7 +783,9 @@ He shots a Shinto beads at his enemies and he has the support of a hawk as his f
 >*Tengai's bomb attack*
 
 ## Katana
-Katana shoots very small and ineffective lasers. Fortunately, his familiar is a magical spear that multiplies with his power level, creating an effect similar to Options in Gradius. When charged, the spears can be thrown forward with a very short range, but an immense amount of damage, usually killing anything it touches that isn’t at least a mid-boss. His bomb is a screen-filling lightning. Not related to the other robot samurai named Hagane.
+
+Katana fires very small and ineffective lasers but he has the support of his magical
+spear as his familiar that multiplies with his power level and launch an important amount of spears. When spear is charged, they can be thrown forward with a very short range, but an incredible amount of damage. His bomb is a screen-filling lightning.
 
 ![](https://media.giphy.com/media/BctJubZuzantk7joUA/giphy.gif)
 >*Katana's standard attack*
