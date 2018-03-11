@@ -587,10 +587,10 @@ This ending is different because when Ash comes to rescue Marion he falls in lov
 |   Image | Name | Description | Score | Type | Item |
 | --- | ---| --- | ---- | ---- | ----- | 
 | ![](https://raw.githubusercontent.com/CarlosUPC/P1-Game/master/Enemies/Temple/ezgif.com-resize%20(57).bmp) | Green ship | easy enemy to kill with one shot | 100 | hit | none | 
-| ![](https://raw.githubusercontent.com/CarlosUPC/P1-Game/master/Enemies/Forest/ezgif.com-resize%20(67).bmp) | Velociraptor robot | jumps, single small shot | 400 | hit | none | 
-| ![](https://raw.githubusercontent.com/CarlosUPC/P1-Game/master/Enemies/Forest/ezgif.com-resize%20(62).bmp) | Ninja | Shuriken shot/ no shot | 500 | hit | none | 
+| ![](https://raw.githubusercontent.com/CarlosUPC/P1-Game/master/Enemies/Forest/ezgif.com-resize%20(67).bmp) | Velociraptor robot |enemy that jumps with single small shot | 400 | hit | none | 
+| ![](https://raw.githubusercontent.com/CarlosUPC/P1-Game/master/Enemies/Forest/ezgif.com-resize%20(62).bmp) | Ninja | Weak enemy that fires shurikens | 500 | hit | none | 
 | ![](https://raw.githubusercontent.com/CarlosUPC/P1-Game/master/Enemies/Forest/ezgif.com-resize%20(63).bmp) | Big Pagoda | Normal bullet wave shot, high health | 10.000 | hit | bomb | 
-| ![](https://raw.githubusercontent.com/CarlosUPC/P1-Game/master/Enemies/Forest/ezgif.com-resize%20(64).bmp) | Red seed | Low health, small shot| 100 | hit | none | 
+| ![](https://raw.githubusercontent.com/CarlosUPC/P1-Game/master/Enemies/Forest/ezgif.com-resize%20(64).bmp) | Red seed | Low health with small shot burst | 100 | hit | none | 
 | ![](https://raw.githubusercontent.com/CarlosUPC/P1-Game/master/Enemies/Forest/ezgif.com-resize%20(65).bmp) | Worm | single small shot | 4.000 | hit | none | 
 | ![](https://raw.githubusercontent.com/CarlosUPC/P1-Game/master/Enemies/Forest/ezgif.com-resize%20(66).bmp) | Earthworm tank | High health, big bullet waves, medium bullet shot, small bullet shot | 20.000 | hit | power-up |  
 | ![](https://raw.githubusercontent.com/CarlosUPC/P1-Game/master/Enemies/Forest/ezgif.com-resize%20(61).bmp) | BOSS: QUEEN BEE| High health, small, medium and big bullet shot, dron spawn | 30.000 | hit | power-up/bomb | 
@@ -655,11 +655,11 @@ This ending is different because when Ash comes to rescue Marion he falls in lov
 
 |   Image | Name | Description | Score | Type | Item |
 | ---- | ---| --- | ---- | ---- | ----- |
-| ![](https://raw.githubusercontent.com/CarlosUPC/P1-Game/master/Enemies/Temple/ezgif.com-resize%20(57).bmp) | Grenn ship | weak enemy that shots small bullets | 100 | hit | none |
-| ![](https://raw.githubusercontent.com/CarlosUPC/P1-Game/master/Enemies/Water/ezgif.com-resize%20(49).bmp) | Red ship |weak enemy that shots small bullets | 400 | hit | power-up |
-| ![](https://raw.githubusercontent.com/CarlosUPC/P1-Game/master/Enemies/1stR_Mecha/ezgif.com-resize%20(34).bmp) | Green katana| weak green samurai that shots small bullets and dies with two hits | 2.000 | hit | none |
-| ![](https://raw.githubusercontent.com/CarlosUPC/P1-Game/master/Enemies/1stR_Mecha/ezgif.com-resize%20(35).bmp) | Bull | a kind of mechanical bull that shots small bullets slowly | 4.000 | hit | coins |
-| ![](https://raw.githubusercontent.com/CarlosUPC/P1-Game/master/Enemies/1stR_Mecha/ezgif.com-resize%20(36).bmp) | Samurai hornmen| medium health, he shots a burst of three fast and big balls | 16.500 | hit | bomb |
+| ![](https://raw.githubusercontent.com/CarlosUPC/P1-Game/master/Enemies/Temple/ezgif.com-resize%20(57).bmp) | Grenn ship | weak enemy that shoots small bullets | 100 | hit | none |
+| ![](https://raw.githubusercontent.com/CarlosUPC/P1-Game/master/Enemies/Water/ezgif.com-resize%20(49).bmp) | Red ship |weak enemy that shoots small bullets | 400 | hit | power-up |
+| ![](https://raw.githubusercontent.com/CarlosUPC/P1-Game/master/Enemies/1stR_Mecha/ezgif.com-resize%20(34).bmp) | Green katana| weak green samurai that shoots small bullets and dies with two hits | 2.000 | hit | none |
+| ![](https://raw.githubusercontent.com/CarlosUPC/P1-Game/master/Enemies/1stR_Mecha/ezgif.com-resize%20(35).bmp) | Bull | a kind of mechanical bull that shoots small bullets slowly | 4.000 | hit | coins |
+| ![](https://raw.githubusercontent.com/CarlosUPC/P1-Game/master/Enemies/1stR_Mecha/ezgif.com-resize%20(36).bmp) | Samurai hornmen| medium health, he shoots a burst of three fast and big balls | 16.500 | hit | bomb |
 | ![](https://raw.githubusercontent.com/CarlosUPC/P1-Game/master/Enemies/1stR_Mecha/ezgif.com-resize%20(37).bmp) |BOSS:  GIANT SAMURAI BOT| strong samurai robot that uses different patterns to shot in all directions fast fullets and skulls that end up in a burst of two bullets.| 8.000 | hit | power-ups |
 | ![](https://raw.githubusercontent.com/CarlosUPC/P1-Game/master/Enemies/1stR_Mecha/ezgif.com-resize%20(38).bmp)| BOSS:  GIANT SAMURAI BOT phase 2| Helmet remaining to kill. Hight health aand shots more difficult patterns of fast and spherical bullets. | 10.000 | hit | power-ups |
 
@@ -669,12 +669,12 @@ This ending is different because when Ash comes to rescue Marion he falls in lov
 
 |   Image | Name | Description | Score | Type | Item |
 | --- | ---| --- | ---- | ---- | ----- |
-| ![](https://raw.githubusercontent.com/CarlosUPC/P1-Game/master/Enemies/Temple/ezgif.com-resize%20(57).bmp) | Green ship | weak enemy that shots small bullets | 100 | hit | none |
-| ![](https://raw.githubusercontent.com/CarlosUPC/P1-Game/master/Enemies/Water/ezgif.com-resize%20(49).bmp) | Red ship | weak enemy that shots small bullets| 400 | hit | power-up |
-| ![](https://raw.githubusercontent.com/CarlosUPC/P1-Game/master/Enemies/1stR_Final/ezgif.com-resize%20(39).bmp) | Skull Priest| medium health, shots small bullets | 3.000 | hit | none |
-| ![](https://raw.githubusercontent.com/CarlosUPC/P1-Game/master/Enemies/1stR_Final/ezgif.com-resize%20(41).bmp) | Blue Samurai archer| medium healht that shots a quickly burst of three bullets | 4.000 | hit | none |
+| ![](https://raw.githubusercontent.com/CarlosUPC/P1-Game/master/Enemies/Temple/ezgif.com-resize%20(57).bmp) | Green ship | weak enemy that shoots small bullets | 100 | hit | none |
+| ![](https://raw.githubusercontent.com/CarlosUPC/P1-Game/master/Enemies/Water/ezgif.com-resize%20(49).bmp) | Red ship | weak enemy that shoots small bullets| 400 | hit | power-up |
+| ![](https://raw.githubusercontent.com/CarlosUPC/P1-Game/master/Enemies/1stR_Final/ezgif.com-resize%20(39).bmp) | Skull Priest| medium health, shoots small bullets | 3.000 | hit | none |
+| ![](https://raw.githubusercontent.com/CarlosUPC/P1-Game/master/Enemies/1stR_Final/ezgif.com-resize%20(41).bmp) | Blue Samurai archer| medium health that shoots a quickly burst of three bullets | 4.000 | hit | none |
 | ![](https://raw.githubusercontent.com/CarlosUPC/P1-Game/master/Enemies/1stR_Final/ezgif.com-resize%20(42).bmp) | Guardian Ninja | fast enemy that shots a lot of shurikens, difficult to kill because his speed | 5.000 | hit | power-up |
-| ![](https://raw.githubusercontent.com/CarlosUPC/P1-Game/master/Enemies/1stR_Final/ezgif.com-resize%20(45).bmp) | Orange ship | weak enemy that moves forward at the player and shots small bullets | 1.000 | hit | none |
+| ![](https://raw.githubusercontent.com/CarlosUPC/P1-Game/master/Enemies/1stR_Final/ezgif.com-resize%20(45).bmp) | Orange ship | weak enemy that moves forward at the player and shoots small bullets | 1.000 | hit | none |
 | ![](https://raw.githubusercontent.com/CarlosUPC/P1-Game/master/Enemies/1stR_Final/ezgif.com-resize%20(43).bmp) | FINAL BOSS: MECHANICAL DEMON SKULL| Hight healht. He has a lot of bullet patterns that moves in all directions wih different size of bullet | 10.000 | hit | power-up/bomb |
 | ![](https://raw.githubusercontent.com/CarlosUPC/P1-Game/master/Enemies/1stR_Final/ezgif.com-resize%20(44).bmp) |  FINAL BOSS: MECHANICAL DEMON SKULL 2nd phase | In this phase he follows shoting different burst of bullets and throw slowly bombs | 30.000 | hit | power-up/bomb |
 
@@ -688,8 +688,8 @@ This ending is different because when Ash comes to rescue Marion he falls in lov
 |   Image | Name | Description | Score | Type | Item |
 | --- | ---| --- | ---- | ---- | ----- |
 | ![](https://raw.githubusercontent.com/CarlosUPC/P1-Game/master/Enemies/Air/ezgif.com-resize%20(74).bmp) | Samurai archer| Medium bullet shot | 1.000 | hit | none |
-| ![](https://raw.githubusercontent.com/CarlosUPC/P1-Game/master/Enemies/Temple/ezgif.com-resize%20(57).bmp) | Green ship | weak enemy that shots small bullets | 100 | hit | none |
-| ![](https://raw.githubusercontent.com/CarlosUPC/P1-Game/master/Enemies/Water/ezgif.com-resize%20(49).bmp) |Red ship | weak enemy that shots small bullets | 400 | hit | power-up |
+| ![](https://raw.githubusercontent.com/CarlosUPC/P1-Game/master/Enemies/Temple/ezgif.com-resize%20(57).bmp) | Green ship | weak enemy that shoots small bullets | 100 | hit | none |
+| ![](https://raw.githubusercontent.com/CarlosUPC/P1-Game/master/Enemies/Water/ezgif.com-resize%20(49).bmp) |Red ship | weak enemy that shoots small bullets | 400 | hit | power-up |
 | ![](https://raw.githubusercontent.com/CarlosUPC/P1-Game/master/Enemies/1stR_Mecha/ezgif.com-resize%20(34).bmp) | Green katana |  weak green samurai that shots small bullets and dies with two hits | 2.000 | hit | none |
 | ![](https://raw.githubusercontent.com/CarlosUPC/P1-Game/master/Enemies/Castle/ezgif.com-resize%20(30).bmp) | Lantern | fast and weak enemy that shots slow bullets sometimes | 200 | hit | none |
 | ![](https://raw.githubusercontent.com/CarlosUPC/P1-Game/master/Enemies/Temple/ezgif.com-resize%20(55).bmp) | Demon peg-top| Fast movement, high health, single small bullet | 2.500 | hit | coin |
