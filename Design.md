@@ -620,9 +620,9 @@ This ending is different because when Ash comes to rescue Marion he falls in lov
 | ![](https://raw.githubusercontent.com/CarlosUPC/P1-Game/master/Enemies/Feudal%20Town/ezgif.com-resize%20(28).bmp) | double dagger drone | Low health, single small shot | 200 | hit | none |
 | ![](https://github.com/CarlosUPC/P1-Game/blob/master/Enemies/Feudal%20Town/ezgif.com-resize%20(29).bmp) | Samurai cannonmen | Slow, high health, 2 bullet burst shot| 8.000 | hit | bomb |
 | ![](https://raw.githubusercontent.com/CarlosUPC/P1-Game/master/Enemies/Feudal%20Town/ezgif.com-resize%20(27).bmp) |Priest| small shot | 800 | hit | none |
-| ![](https://raw.githubusercontent.com/CarlosUPC/P1-Game/master/Enemies/Feudal%20Town/ezgif.com-resize%20(23).bmp) | Mid-boss: dagger sharpener| shuriken shot in all directions, shuriken shot waves | 8.000 | hit | powe-up |
-| ![](https://raw.githubusercontent.com/CarlosUPC/P1-Game/master/Enemies/Feudal%20Town/ezgif.com-resize%20(24).bmp) | Mid-boss: Red space| High health, spawn red drones, small bullet wave | 20.000 | hit | power-up |
-|![](https://raw.githubusercontent.com/CarlosUPC/P1-Game/master/Enemies/Feudal%20Town/ezgif.com-resize%20(22).bmp) | Mi-boss: straw hat| throws hat, high health, shuriken burst, shuriken wave | 40.000 | hit | power-up |
+| ![](https://raw.githubusercontent.com/CarlosUPC/P1-Game/master/Enemies/Feudal%20Town/ezgif.com-resize%20(23).bmp) | Mid-boss: dagger sharpener| shuriken shot in all directions, shuriken shot waves | 4.000 | hit | powe-up |
+| ![](https://raw.githubusercontent.com/CarlosUPC/P1-Game/master/Enemies/Feudal%20Town/ezgif.com-resize%20(24).bmp) | Mid-boss: Red space| High health, spawn red drones, small bullet wave | 4.000 | hit | power-up |
+|![](https://raw.githubusercontent.com/CarlosUPC/P1-Game/master/Enemies/Feudal%20Town/ezgif.com-resize%20(22).bmp) | Mi-boss: straw hat| throws hat, high health, shuriken burst, shuriken wave | 4.000 | hit | power-up |
 | ![](https://raw.githubusercontent.com/CarlosUPC/P1-Game/master/Enemies/Feudal%20Town/ezgif.com-resize%20(25).bmp) | BOSS: DEVIL'S MANE| Small, medium, big bullets, Punch | 20.000 | hit | power-up |
 | ![](https://raw.githubusercontent.com/CarlosUPC/P1-Game/master/Enemies/Feudal%20Town/ezgif.com-resize%20(26).bmp) |BOSS: DEVIL'S MANE 2nd phase | Medium bullets, spawns towers that shot small bullets | 20.000 | hit | power-up |
 
@@ -687,14 +687,14 @@ This ending is different because when Ash comes to rescue Marion he falls in lov
 |   Image | Name | Description | Score | Type | Item |
 | --- | ---| --- | ---- | ---- | ----- |
 | ![](https://raw.githubusercontent.com/CarlosUPC/P1-Game/master/Enemies/Air/ezgif.com-resize%20(74).bmp) | Samurai archer| --- | ---- | ---- | ----- |
-| ![](https://raw.githubusercontent.com/CarlosUPC/P1-Game/master/Enemies/Temple/ezgif.com-resize%20(57).bmp) | Green ship | --- | ---- | ---- | ----- |
-| ![](https://raw.githubusercontent.com/CarlosUPC/P1-Game/master/Enemies/Water/ezgif.com-resize%20(49).bmp) |Red ship | --- | ---- | ---- | ----- |
-| ![](https://raw.githubusercontent.com/CarlosUPC/P1-Game/master/Enemies/1stR_Mecha/ezgif.com-resize%20(34).bmp) | Green katana | --- | ---- | ---- | ----- |
-| ![](https://raw.githubusercontent.com/CarlosUPC/P1-Game/master/Enemies/Castle/ezgif.com-resize%20(30).bmp) | Lantern | --- | ---- | ---- | ----- |
-| ![](https://raw.githubusercontent.com/CarlosUPC/P1-Game/master/Enemies/Temple/ezgif.com-resize%20(55).bmp) | Demon peg-top| --- | ---- | ---- | ----- |
+| ![](https://raw.githubusercontent.com/CarlosUPC/P1-Game/master/Enemies/Temple/ezgif.com-resize%20(57).bmp) | Green ship | weak enemy that shots small bullets | 100 | hit | none |
+| ![](https://raw.githubusercontent.com/CarlosUPC/P1-Game/master/Enemies/Water/ezgif.com-resize%20(49).bmp) |Red ship | weak enemy that shots small bullets | 400 | hit | power-up |
+| ![](https://raw.githubusercontent.com/CarlosUPC/P1-Game/master/Enemies/1stR_Mecha/ezgif.com-resize%20(34).bmp) | Green katana |  weak green samurai that shots small bullets and dies with two hits | 2.000 | hit | none |
+| ![](https://raw.githubusercontent.com/CarlosUPC/P1-Game/master/Enemies/Castle/ezgif.com-resize%20(30).bmp) | Lantern | fast and weak enemy that shots slow bullets sometimes | 200 | hit | none |
+| ![](https://raw.githubusercontent.com/CarlosUPC/P1-Game/master/Enemies/Temple/ezgif.com-resize%20(55).bmp) | Demon peg-top| Fast movement, high health, single small bullet | 2.500 | hit | coin |
 | ![](https://raw.githubusercontent.com/CarlosUPC/P1-Game/master/Enemies/Temple/ezgif.com-resize%20(58).bmp) | Pagoda |strong turret that shots small bullets when he open his green compartment | 6.000 | hit | none |
-| ![](https://raw.githubusercontent.com/CarlosUPC/P1-Game/master/Enemies/2ndR_Dungeon/ezgif.com-resize%20(77).bmp) |Blue demon | --- | 5.000 | hit | none |
-| ![](https://raw.githubusercontent.com/CarlosUPC/P1-Game/master/Enemies/Air/ezgif.com-resize%20(72).bmp) | Double dagger drone | --- | ---- | ---- | ----- |
+| ![](https://raw.githubusercontent.com/CarlosUPC/P1-Game/master/Enemies/2ndR_Dungeon/ezgif.com-resize%20(77).bmp) |Blue demon | Medium health enemy that he takes four steps back and spits in spherical shape at all directions small bullets | 5.000 | hit | bomb / coins |
+| ![](https://raw.githubusercontent.com/CarlosUPC/P1-Game/master/Enemies/Air/ezgif.com-resize%20(72).bmp) | Double dagger drone | Low health, single small shot | 200 | hit | none |
 | ![](https://raw.githubusercontent.com/CarlosUPC/P1-Game/master/Enemies/2ndR_Dungeon/ezgif.com-resize%20(78).bmp) | BOSS: FEUDAL BUDDHIST SCULTURE | Hight health enemy boss that has several patterns of bullet behaviour and throw sharp tree trunks  | 20.000 | hit | power-ups/bomb |
 | ![](https://raw.githubusercontent.com/CarlosUPC/P1-Game/master/Enemies/2ndR_Dungeon/ezgif.com-resize%20(79).bmp) | BOSS: FEUDAL BUDDHIST SCULTURE 2nd phase| a kind of alien who has a horn where he executes diferent shots of small and fast bullets | 8.000 | hit | power-up/bomb |
 
@@ -718,10 +718,12 @@ This ending is different because when Ash comes to rescue Marion he falls in lov
 
 ## Mid-bosses (Random enemy)
 
+Each one of this enemies appears randomly in each one of first three stages. In these first levels, they are a bit weak with the score gaining of 2.000 points each one of them. When the player arrives in Feudal Town level, this enemies reappear but togheter in the same level this same and stronger than the last time player faced them. That explain why in Feudal Town level the player gain 4.000 points from each other.
+
 |   Image | Name | Description | Score | Type | Item |
 | --- | ---| --- | ---- | ---- | ----- |
-| ![](https://raw.githubusercontent.com/CarlosUPC/P1-Game/master/Enemies/Feudal%20Town/ezgif.com-resize%20(23).bmp) | Knife sharpener| shuriken shot in all directions, shuriken shot waves |  | hit | power-up |
-| ![](https://raw.githubusercontent.com/CarlosUPC/P1-Game/master/Enemies/Feudal%20Town/ezgif.com-resize%20(24).bmp) | Red Space| High health, spawn red drones, small bullet wave |  | hit | power-up |
+| ![](https://raw.githubusercontent.com/CarlosUPC/P1-Game/master/Enemies/Feudal%20Town/ezgif.com-resize%20(23).bmp) | Knife sharpener| shuriken shot in all directions, shuriken shot waves | 2.000 | hit | power-up |
+| ![](https://raw.githubusercontent.com/CarlosUPC/P1-Game/master/Enemies/Feudal%20Town/ezgif.com-resize%20(24).bmp) | Red Space| High health, spawn red drones, small bullet wave | 2.000 | hit | power-up |
 |![](https://raw.githubusercontent.com/CarlosUPC/P1-Game/master/Enemies/Feudal%20Town/ezgif.com-resize%20(22).bmp) | Straw hat|  throws hat, high health, shuriken burst, shuriken wave | 2.000 | hit | power-up |
 
 [Return to enemies](https://github.com/AlexandruC5/Project-1/wiki/Design#enemies)
