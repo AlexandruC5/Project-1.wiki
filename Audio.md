@@ -82,9 +82,9 @@ The last music track sounds when you have finished the playing session and ranki
 
 About the voices, each current character has its own voice sample depending on actions. Those are the following:
 
-**Selected**
+## Selection Character
 
-When you choose this character on the Character Selection 
+When you choose this character on the Character Selection Menu. 
 
 * tengai_021 [Koyori/Miko] [WAV](https://github.com/AlexandruC5/Project-1/blob/assets/Audio/WAV/Voices/Player%20selection/select%20koyori.wav) - [OGG]()
 * tengai_022 [Tengai] [WAV](https://github.com/AlexandruC5/Project-1/blob/assets/Audio/WAV/Voices/Player%20selection/select%20tengai.wav) - [OGG]()
@@ -93,9 +93,9 @@ When you choose this character on the Character Selection
 * tengai_025 [Junis] [WAV](https://github.com/AlexandruC5/Project-1/blob/assets/Audio/WAV/Voices/Player%20selection/select%20junis.wav) - [OGG]()
 * tengai_026 [Ayin] [WAV](https://github.com/AlexandruC5/Project-1/blob/assets/Audio/WAV/Voices/Player%20selection/select%20ayin.wav) - [OGG]()
 
-**Bomb Attack**
+## Bomb Attack
 
-All characters shoot differently with their normal attacks and special attacks and bombs. This sound pops-out when using one bomb.
+This sound pops-out when characters using his special attack (Bomb):
 
 * tengai_027 [Koyori/Miko] [WAV](https://github.com/AlexandruC5/Project-1/tree/assets/Audio/WAV/Voices/bomb%20attack/koyori%20ulti) - [OGG]()
 * tengai_028 [Tengai] [WAV](https://github.com/AlexandruC5/Project-1/blob/assets/Audio/WAV/Voices/bomb%20attack/ulti%20tengai.wav) - [OGG]()
@@ -104,7 +104,7 @@ All characters shoot differently with their normal attacks and special attacks a
 * tengai_031 [Junis] [WAV](https://github.com/AlexandruC5/Project-1/blob/assets/Audio/WAV/Voices/bomb%20attack/junis%20ulti.wav) - [OGG]()
 * tengai_032 [Ayin] [WAV](https://github.com/AlexandruC5/Project-1/blob/assets/Audio/WAV/Voices/bomb%20attack/ulti%20ayin.wav) - [OGG]()
 
-**Power Up**
+## Power Up
 
 To improve your attack you have to pick up "power ups". Each character has its sound when collecting one. This audio is repeated until the forth level of power.
 
@@ -115,9 +115,9 @@ To improve your attack you have to pick up "power ups". Each character has its s
 * tengai_037 [Junis] [WAV](https://github.com/AlexandruC5/Project-1/blob/assets/Audio/WAV/Voices/pick%20power%20up/tengai-165%20junis%20voice.wav) - [OGG]()
 * tengai_038 [Ayin] [WAV](https://github.com/AlexandruC5/Project-1/blob/assets/Audio/WAV/Voices/pick%20power%20up/tengai-166%20ayin%20voice.wav) - [OGG]()
 
-**Getting Hit**
+## Getting Hit
 
-When one fire ball hits the character dies screaming:
+When one bullet hits the character dies screaming:
 
 * tengai_039 [Koyori/Miko] [WAV](https://github.com/AlexandruC5/Project-1/blob/assets/Audio/WAV/Voices/getting%20hit/koyori%20getting%20hit.wav) - [OGG]()
 * tengai_040 [Tengai] [WAV](https://github.com/AlexandruC5/Project-1/blob/assets/Audio/WAV/Voices/getting%20hit/tengai%20getting%20hit.wav) - [OGG]()
@@ -126,9 +126,9 @@ When one fire ball hits the character dies screaming:
 * tengai_043 [Junis] [WAV](https://github.com/AlexandruC5/Project-1/blob/assets/Audio/WAV/Voices/getting%20hit/junis%20getting%20hit.wav) - [OGG]()
 * tengai_044 [Ayin] [WAV](https://github.com/AlexandruC5/Project-1/blob/assets/Audio/WAV/Voices/getting%20hit/ayin%20getting%20hit.wav) - [OGG]()
 
-**Charged Attack**
+## Charged Attack
 
-In this case, these audios are quite hidden because they only appear when charging the simple attack (maintaining "ctrl" button pressed).
+This sounds pop-out when each character  charging the simple attack (maintaining standard attack button pressed).
 
 * tengai_046 [Tengai] [WAV](https://github.com/AlexandruC5/Project-1/blob/assets/Audio/WAV/Voices/attack%20charged/tengai%20cridant%20iccha%20koi.wav) - [OGG]()
 * tengai_047 [Katana] [WAV](https://github.com/AlexandruC5/Project-1/blob/assets/Audio/WAV/Voices/attack%20charged/katana%20voice%20charged.wav) - [OGG]()
@@ -136,7 +136,9 @@ In this case, these audios are quite hidden because they only appear when chargi
 * tengai_049 [Junis] 
 * tengai_050 [Ayin] [WAV](https://github.com/AlexandruC5/Project-1/blob/assets/Audio/WAV/Voices/attack%20charged/ayin%20%20scream.wav) - [OGG]()
 
-**Power Down**
+## Power Down
+
+When the player collides with enemies.
 
 * tengai_051 [Koyori/Miko] [WAV](https://github.com/AlexandruC5/Project-1/blob/assets/Audio/WAV/Voices/lose%20power%20up/koyori%20lvl%20down.wav) - [OGG]()
 * tengai_052 [Tengai] [WAV](https://github.com/AlexandruC5/Project-1/blob/assets/Audio/WAV/Voices/lose%20power%20up/tengai%20lvl%20down.wav) - [OGG]()
@@ -147,6 +149,8 @@ In this case, these audios are quite hidden because they only appear when chargi
 
 **Enemies**
 
+Some of the boss enemies have its own voiceline. this sounds pop-out when the player facing these special bosses.
+
 * tengai_057 [Straw Hat] [WAV](https://github.com/AlexandruC5/Project-1/blob/assets/Audio/WAV/Voices/Enemies/straw%20hat.wav) - [OGG]()
 * tengai_058 [Red Space/Kaen] [WAV](https://github.com/AlexandruC5/Project-1/blob/assets/Audio/WAV/Voices/Enemies/kaen.wav) - [OGG]()
 * tengai_059 [Knife Sharpener] [WAV](https://github.com/AlexandruC5/Project-1/blob/assets/Audio/WAV/Voices/Enemies/duende%20verde.wav) - [OGG]()
@@ -156,6 +160,8 @@ In this case, these audios are quite hidden because they only appear when chargi
 * tengai_063 [Sho's Father] [WAV](https://github.com/AlexandruC5/Project-1/blob/assets/Audio/WAV/Voices/Enemies/boss%20voiceline.wav) - [OGG]()
 
 **Other**
+
+We couldn't recognize the event when this sounds played but we know the author of each sound.
 
 * tengai_064 [Koyori/Miko] [WAV](https://github.com/AlexandruC5/Project-1/blob/assets/Audio/WAV/Voices/Others/koyori%20gritando%20basarooooo.wav) - [OGG]()
 * tengai_065 [Koyori/Miko] [WAV](https://github.com/AlexandruC5/Project-1/blob/assets/Audio/WAV/Voices/Others/tengai-167%20marion-koyori%20%20voice.wav) - [OGG]()
