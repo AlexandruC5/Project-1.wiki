@@ -795,7 +795,7 @@ spear as his familiar that multiplies with his power level and launch an importa
 
 ## Sho
 
-Sho rapidly throws blades directly forward and his familiar is a pair of magic mirrors with the image of his beloved in them. When charged, the mirrors will stay in place wherever the button was released and fire beams forward continually for a few seconds. For his bomb attack, he sends a massive hail of giant swords at his enemies.
+Sho rapidly throws blades that goes forward and he is supported by his familiar who's a pair of magic mirrors with the image of his beloved in them. When the mirrors are  charged, they will stay in place wherever the button was released and fire beams forward continually for a few seconds. For his bomb attack, he sends a massive swarm of giant swords at his enemies.
 
 ![](https://media.giphy.com/media/2aSmqXJvmASIeLS26p/giphy.gif)
 >*Sho's standard attack*
