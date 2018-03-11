@@ -178,14 +178,14 @@ We couldn't recognize the event when this sounds played but we know the author o
 
 # Effects
 
-## Menu & Character Selection [WAV](https://github.com/AlexandruC5/Project-1/tree/assets/Audio/WAV/Effects/Menu) - [OGG]()
+## Menu & Character Selection [WAV](https://github.com/AlexandruC5/Project-1/tree/assets/Audio/WAV/Effects/Menu) - [OGG](https://github.com/AlexandruC5/Project-1/tree/assets/Audio/OGG/Effects/Menu)
 
 * tengai_073: Intro Sound
 * tengai_074: Intro Sound 2
 * tengai_075: Coin insertion
 * tengai_076: Change character on the Character Selection screen
 
-## Collect Items [WAV](https://github.com/AlexandruC5/Project-1/tree/assets/Audio/WAV/Effects/Item%20collect) - [OGG]()
+## Collect Items [WAV](https://github.com/AlexandruC5/Project-1/tree/assets/Audio/WAV/Effects/Item%20collect) - [OGG](https://github.com/AlexandruC5/Project-1/tree/assets/Audio/OGG/Effects/Item%20Collect)
 
 * tengai_077: When a character catches a Coin
 * tengai_078: When a character catches a Coin 2
@@ -193,7 +193,7 @@ We couldn't recognize the event when this sounds played but we know the author o
 * tengai_080: When a character catches a Bomb
 
 
-## Player shots [WAV](https://github.com/AlexandruC5/Project-1/tree/assets/Audio/WAV/Effects/Player%20shots) - [OGG]()
+## Player shots [WAV](https://github.com/AlexandruC5/Project-1/tree/assets/Audio/WAV/Effects/Player%20shots) - [OGG](https://github.com/AlexandruC5/Project-1/tree/assets/Audio/OGG/Effects/Player%20shots)
 
 * tengai_081: Shooting sound Koyori(basaro)
 * tengai_082: Shooting sound Tengai
@@ -210,7 +210,7 @@ We couldn't recognize the event when this sounds played but we know the author o
 * tengai_093: Shooting sound Ayin
 * tengai_094: Shooting sound Ayin 2
 
-## Player shooting effects [WAV](https://github.com/AlexandruC5/Project-1/tree/assets/Audio/WAV/Effects/effects%20shooting%20character) - [OGG]()
+## Player shooting effects [WAV](https://github.com/AlexandruC5/Project-1/tree/assets/Audio/WAV/Effects/effects%20shooting%20character) - [OGG](https://github.com/AlexandruC5/Project-1/tree/assets/Audio/OGG/Effects/effects%20shooting%20character)
 
 * tengai_095: Effect 1
 * tengai_096: Effect 2
@@ -231,7 +231,7 @@ We couldn't recognize the event when this sounds played but we know the author o
 * tengai_111: Effect 17
 * tengai_112: Effect 18
 
-## Enemy shots [WAV](https://github.com/AlexandruC5/Project-1/tree/assets/Audio/WAV/Effects/enemy%20shots) - [OGG]()
+## Enemy shots [WAV](https://github.com/AlexandruC5/Project-1/tree/assets/Audio/WAV/Effects/enemy%20shots) - [OGG](https://github.com/AlexandruC5/Project-1/tree/assets/Audio/OGG/Effects/enemy%20shots)
 
 * tengai_113: Shot 1
 * tengai_114: Shot 2
@@ -241,7 +241,7 @@ We couldn't recognize the event when this sounds played but we know the author o
 * tengai_118: Shot 6
 * tengai_119: Shot 7
 
-## Enemy movement sounds [WAV](https://github.com/AlexandruC5/Project-1/tree/assets/Audio/WAV/Effects/effects%20enemy%20movement) - [OGG]()
+## Enemy movement sounds [WAV](https://github.com/AlexandruC5/Project-1/tree/assets/Audio/WAV/Effects/effects%20enemy%20movement) - [OGG](https://github.com/AlexandruC5/Project-1/tree/assets/Audio/OGG/Effects/effects%20enemy%20movement)
 
 * tengai_120: movement 1
 * tengai_121: movement 2
@@ -257,18 +257,18 @@ We couldn't recognize the event when this sounds played but we know the author o
 * tengai_131: movement 12
 * tengai_132: movement 13
 
-## Impacts [WAV](https://github.com/AlexandruC5/Project-1/tree/assets/Audio/WAV/Effects/Impacts) - [OGG]()
+## Impacts [WAV](https://github.com/AlexandruC5/Project-1/tree/assets/Audio/WAV/Effects/Impacts) - [OGG](https://github.com/AlexandruC5/Project-1/tree/assets/Audio/OGG/Effects/Impacts)
 
 * tengai_133: impact 1
 * tengai_134: impact 2
 * tengai_135: impact 3
 * tengai_136: impact 4
 
-## Collider / Power down sound [WAV](https://github.com/AlexandruC5/Project-1/tree/assets/Audio/WAV/Effects/collider) - [OGG]()
+## Collider / Power down sound [WAV](https://github.com/AlexandruC5/Project-1/tree/assets/Audio/WAV/Effects/collider) - [OGG](https://github.com/AlexandruC5/Project-1/tree/assets/Audio/OGG/Effects/collider)
 
 * tengai_137: Collider
 
-## Explosion [WAV](https://github.com/AlexandruC5/Project-1/tree/assets/Audio/WAV/Effects/explosions) - [OGG]()
+## Explosions [WAV](https://github.com/AlexandruC5/Project-1/tree/assets/Audio/WAV/Effects/explosions) - [OGG](https://github.com/AlexandruC5/Project-1/tree/assets/Audio/OGG/Effects/explosions)
 
 * tengai_138: explosion 1
 * tengai_139: explosion 2
@@ -294,7 +294,7 @@ We couldn't recognize the event when this sounds played but we know the author o
 * tengai_159: explosion 22
 * tengai_160: explosion 23
 
-## Environment sounds [WAV](https://github.com/AlexandruC5/Project-1/tree/assets/Audio/WAV/Effects/Environment) - [OGG]()
+## Environment sounds [WAV](https://github.com/AlexandruC5/Project-1/tree/assets/Audio/WAV/Effects/Environment) - [OGG](https://github.com/AlexandruC5/Project-1/tree/assets/Audio/OGG/Effects/Environment)
 
 * tengai_161: environment 1
 * tengai_162: environment 2
@@ -310,7 +310,7 @@ We couldn't recognize the event when this sounds played but we know the author o
 * tengai_172: environment 12
 * tengai_173: environment 13
 
-## Unknown sounds [WAV](https://github.com/AlexandruC5/Project-1/tree/assets/Audio/WAV/Effects/Unknown) - [OGG]()
+## Unknown sounds [WAV](https://github.com/AlexandruC5/Project-1/tree/assets/Audio/WAV/Effects/Unknown) - [OGG](https://github.com/AlexandruC5/Project-1/tree/assets/Audio/OGG/Effects/Unknown)
 
 * tengai_174: unknown 1
 * tengai_175: unknown 2
