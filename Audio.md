@@ -178,14 +178,14 @@ We couldn't recognize the event when this sounds played but we know the author o
 
 # Effects
 
-## Menu & Character Selection 
+## Menu & Character Selection [WAV](https://github.com/AlexandruC5/Project-1/tree/assets/Audio/WAV/Effects/Menu) - [OGG]()
 
 * tengai_074: Intro Sound
 * tengai_075: Intro Sound 2
 * tengai_076: Coin insertion
 * tengai_077: Change character on the Character Selection screen
 
-## Collect Items
+## Collect Items [WAV]() - [OGG]()
 
 * tengai_078: When a character catches a Coin
 * tengai_079: When a character catches a Coin 2
@@ -193,10 +193,10 @@ We couldn't recognize the event when this sounds played but we know the author o
 * tengai_081: When a character catches a Bomb
 
 
-## Player shots
+## Player shots [WAV](https://github.com/AlexandruC5/Project-1/tree/assets/Audio/WAV/Effects/Player%20shots) - [OGG]()
 
-* tengai_077: Shooting sound Koyori
-* tengai_078: Shooting sound Koyori (basaro)
+* tengai_077: Shooting sound Koyori(basaro)
+* tengai_078: Shooting sound Tengai
 * tengai_079: Shooting sound Tengai
 * tengai_080: Shooting sound Tengai 2
 * tengai_081: Shooting sound Katana
@@ -204,14 +204,127 @@ We couldn't recognize the event when this sounds played but we know the author o
 * tengai_083: Shooting sound Sho
 * tengai_084: Shooting sound Sho 2
 * tengai_085: Shooting sound Sho 3
+* tengai_085: Shooting sound Sho 4
+* tengai_086: Shooting sound Junis 
+* tengai_087: Shooting sound Junis 2
+* tengai_088: Shooting sound Ayin
+* tengai_089: Shooting sound Ayin 2
 
+## Player shooting effects [WAV](https://github.com/AlexandruC5/Project-1/tree/assets/Audio/WAV/Effects/effects%20shooting%20character) - [OGG]()
 
+* tengai_090: Effect 1
+* tengai_091: Effect 2
+* tengai_092: Effect 3
+* tengai_093: Effect 4
+* tengai_094: Effect 5
+* tengai_095: Effect 6
+* tengai_096: Effect 7
+* tengai_097: Effect 8
+* tengai_098: Effect 9
+* tengai_099: Effect 10
+* tengai_100: Effect 11
+* tengai_101: Effect 12
+* tengai_102: Effect 13
+* tengai_103: Effect 14
+* tengai_104: Effect 15
+* tengai_105: Effect 16
+* tengai_106: Effect 17
+* tengai_107: Effect 18
 
+## Enemy shots [WAV](https://github.com/AlexandruC5/Project-1/tree/assets/Audio/WAV/Effects/enemy%20shots) - [OGG]()
 
+* tengai_107: Shot 1
+* tengai_108: Shot 2
+* tengai_109: Shot 3
+* tengai_110: Shot 4
+* tengai_111: Shot 5
+* tengai_112: Shot 6
+* tengai_113: Shot 7
 
+## Enemy movement sounds [WAV](https://github.com/AlexandruC5/Project-1/tree/assets/Audio/WAV/Effects/effects%20enemy%20movement) - [OGG]()
 
+* tengai_114: movement 1
+* tengai_115: movement 2
+* tengai_116: movement 3
+* tengai_117: movement 4
+* tengai_118: movement 5
+* tengai_119: movement 6
+* tengai_120: movement 7
+* tengai_121: movement 8
+* tengai_122: movement 9
+* tengai_123: movement 10
+* tengai_124: movement 11
+* tengai_125: movement 12
+* tengai_126: movement 13
 
+## Impacts [WAV](https://github.com/AlexandruC5/Project-1/tree/assets/Audio/WAV/Effects/Impacts) - [OGG]()
 
+* tengai_126: impact 1
+* tengai_127: impact 2
+* tengai_128: impact 3
+* tengai_129: impact 4
+
+## Collider / Power down sound [WAV](https://github.com/AlexandruC5/Project-1/tree/assets/Audio/WAV/Effects/collider) - [OGG]()
+
+* tengai_130: Collider
+
+## Explosion [WAV](https://github.com/AlexandruC5/Project-1/tree/assets/Audio/WAV/Effects/explosions) - [OGG]()
+
+* tengai_131: explosion 1
+* tengai_132: explosion 2
+* tengai_133: explosion 3
+* tengai_134: explosion 4
+* tengai_135: explosion 5
+* tengai_136: explosion 6
+* tengai_137: explosion 7
+* tengai_138: explosion 8
+* tengai_139: explosion 9
+* tengai_140: explosion 10
+* tengai_141: explosion 11
+* tengai_142: explosion 12
+* tengai_143: explosion 13
+* tengai_144: explosion 14
+* tengai_145: explosion 15
+* tengai_146: explosion 16
+* tengai_147: explosion 17
+* tengai_148: explosion 18
+* tengai_149: explosion 19
+* tengai_150: explosion 20
+* tengai_151: explosion 21
+* tengai_152: explosion 22
+* tengai_153: explosion 23
+
+## Environment sounds [WAV](https://github.com/AlexandruC5/Project-1/tree/assets/Audio/WAV/Effects/Environment) - [OGG]()
+
+* tengai_154: environment 1
+* tengai_155: environment 2
+* tengai_156: environment 3
+* tengai_157: environment 4
+* tengai_158: environment 5
+* tengai_159: environment 6
+* tengai_160: environment 7
+* tengai_161: environment 8
+* tengai_162: environment 9
+* tengai_163: environment 10
+* tengai_164: environment 11
+* tengai_165: environment 12
+* tengai_166: environment 13
+
+## Unknown sounds [WAV](https://github.com/AlexandruC5/Project-1/tree/assets/Audio/WAV/Effects/Unknown) - [OGG]()
+
+* tengai_167: unknown 1
+* tengai_168: unknown 2
+* tengai_169: unknown 3
+* tengai_170: unknown 4
+* tengai_171: unknown 5
+* tengai_172: unknown 6
+* tengai_173: unknown 7
+* tengai_174: unknown 8
+* tengai_175: unknown 9
+* tengai_176: unknown 10
+* tengai_177: unknown 11
+* tengai_178: unknown 12
+* tengai_179: unknown 13
 
 
 
