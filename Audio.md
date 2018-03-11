@@ -147,7 +147,7 @@ When the player collides with enemies.
 * tengai_055 [Junis] [WAV](https://github.com/AlexandruC5/Project-1/blob/assets/Audio/WAV/Voices/lose%20power%20up/junis%20lvl%20down.wav) - [OGG]()
 * tengai_056 [Ayin] [WAV](https://github.com/AlexandruC5/Project-1/blob/assets/Audio/WAV/Voices/lose%20power%20up/ayin%20lvl%20down.wav) - [OGG]()
 
-**Enemies**
+## Enemies
 
 Some of the boss enemies have its own voiceline. this sounds pop-out when the player facing these special bosses.
 
@@ -159,7 +159,7 @@ Some of the boss enemies have its own voiceline. this sounds pop-out when the pl
 * tengai_062 [Sho's Father] [WAV](https://github.com/AlexandruC5/Project-1/blob/assets/Audio/WAV/Voices/Enemies/sho's%20father%20voiceline.wav) - [OGG]()
 * tengai_063 [Sho's Father] [WAV](https://github.com/AlexandruC5/Project-1/blob/assets/Audio/WAV/Voices/Enemies/boss%20voiceline.wav) - [OGG]()
 
-**Other**
+## Other
 
 We couldn't recognize the event when this sounds played but we know the author of each sound.
 
