@@ -822,6 +822,17 @@ The weapons he uses is a bow and infinite arrows. Although his main weapons are 
 ![](https://media.giphy.com/media/3bhequkG7RdGuv92Ma/giphy.gif)
 >*Ayin's bomb attack*
 
+## Marion
+
+The standard attack of Marion is a lighting blue laser with a short range but with the support of his familiar Pomme-Pomme, when she gets a power-up her standard shorts become more powerful. If Marion uses her charged attack, she fires her bunny Pomme-Pomme to enemies.  When Marion uses her bom's attack, she throws a several lighting shooting arcs that moves into different directions.
+
+>Marion's standard attack
+![](https://github.com/CarlosUPC/P1-Game/blob/master/Captura%20de%20pantalla%20(106).png)
+
+>Marion's bomb attack
+
+![](https://github.com/CarlosUPC/P1-Game/blob/master/Captura%20de%20pantalla%20(105).png)
+
 # Controls
 
 The controls of the game are very simple and intuitive which get familiar quickly with the user. At first, on left of arcade machine table, you got a stick to move the player in any direction. In its right side, there are two buttons. A button called "fire" for executing the normal shots when being pressed once and executing a charged shot when being held and released. also there is a "bomb" button for basicly throwing bombs. There is a third button but it doesn't work. At Second, we can see that this game can be played for two players, so that there are on the right side of arcade machine table the controls for the second player exactly the same as player one's controls. At last, there are obviusly a "start" button to start the game and a "coin" button to play again the game after having paid.
