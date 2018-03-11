@@ -606,7 +606,7 @@ This ending is different because when Ash comes to rescue Marion he falls in lov
 | ![](https://raw.githubusercontent.com/CarlosUPC/P1-Game/master/Enemies/Air/ezgif.com-resize%20(69).bmp) | Death's ship |Big bullet shot, high health, has turrets that shot small, medium and small bullets  | 40.000  | hit | power-up | 
 | ![](https://raw.githubusercontent.com/CarlosUPC/P1-Game/master/Enemies/Air/ezgif.com-resize%20(75).bmp) | Balloon |Medium health, small bullet shot | 1.500 | no hit | none | 
 | ![](https://raw.githubusercontent.com/CarlosUPC/P1-Game/master/Enemies/Air/ezgif.com-resize%20(76).bmp) | Crystal Gunner | Small and medium bullet shot | 2.000 | hit | bomb | 
-| ![](https://raw.githubusercontent.com/CarlosUPC/P1-Game/master/Enemies/Air/ezgif.com-resize%20(71).bmp) | BOSS: FLYING LIONBOT | High health, small and medium bullet wave shot | 30.000 | hit | power-up/bomb | 
+| ![](https://raw.githubusercontent.com/CarlosUPC/P1-Game/master/Enemies/Air/ezgif.com-resize%20(71).bmp) | BOSS: FLYING LIONBOT | High health, small and medium bullet wave shot | 20.000 | hit | power-up/bomb | 
 
 [Return to enemies](https://github.com/AlexandruC5/Project-1/wiki/Design#enemies)
 
@@ -633,16 +633,16 @@ This ending is different because when Ash comes to rescue Marion he falls in lov
 
 |   Image | Name | Description | Score | Type | Item |
 | --- | --- | --- | ---- | ---- | ----- | 
-| ![](https://raw.githubusercontent.com/CarlosUPC/P1-Game/master/Enemies/Air/ezgif.com-resize%20(72).bmp) |Double dagger drone | --- | ---- | ---- | ----- |
-| ![](https://raw.githubusercontent.com/CarlosUPC/P1-Game/master/Enemies/Temple/ezgif.com-resize%20(57).bmp) | Green ship| --- | ---- | ---- | ----- |
-| ![](https://raw.githubusercontent.com/CarlosUPC/P1-Game/master/Enemies/Water/ezgif.com-resize%20(49).bmp) |Red ship | --- | ---- | ---- | ----- |
-|![](https://raw.githubusercontent.com/CarlosUPC/P1-Game/master/Enemies/Temple/ezgif.com-resize%20(55).bmp)| Demon peg-top| --- | ---- | ---- | ----- |
-| ![](https://github.com/CarlosUPC/P1-Game/blob/master/Enemies/Feudal%20Town/ezgif.com-resize%20(91).bmp)  | Samurai hornmen| --- | ---- | ---- | ----- |
-| ![](https://github.com/CarlosUPC/P1-Game/blob/master/Enemies/Feudal%20Town/ezgif.com-resize%20(29).bmp)  |Samurai cannonmen | --- | ---- | ---- | ----- |
-| ![](https://raw.githubusercontent.com/CarlosUPC/P1-Game/master/Enemies/Castle/ezgif.com-resize%20(30).bmp) |Lantern | --- | ---- | ---- | ----- |
-| ![](https://raw.githubusercontent.com/CarlosUPC/P1-Game/master/Enemies/Castle/ezgif.com-resize%20(31).bmp)| hand bot | --- | ---- | ---- | ----- |
-| ![](https://raw.githubusercontent.com/CarlosUPC/P1-Game/master/Enemies/Castle/ezgif.com-resize%20(32).bmp)| BOSS: GUARDIAN SCULPTURE | --- | ---- | ---- | ----- |
-| ![](https://github.com/CarlosUPC/P1-Game/blob/master/Enemies/Castle/ezgif.com-resize%20(33).bmp) | BOSS: GUARDIAN SCULPTURE phase 2| --- | ---- | ---- | ----- |
+| ![](https://raw.githubusercontent.com/CarlosUPC/P1-Game/master/Enemies/Air/ezgif.com-resize%20(72).bmp) |Double dagger drone | Low health, single small shot | 200 | no hit | none |
+| ![](https://raw.githubusercontent.com/CarlosUPC/P1-Game/master/Enemies/Temple/ezgif.com-resize%20(57).bmp) | Green ship | easy enemy to kill with one shot | 100 | no hit | none |
+| ![](https://raw.githubusercontent.com/CarlosUPC/P1-Game/master/Enemies/Water/ezgif.com-resize%20(49).bmp) |Red ship | easy enemy to kill with one shot | 400 | no hit | power-up |
+|![](https://raw.githubusercontent.com/CarlosUPC/P1-Game/master/Enemies/Temple/ezgif.com-resize%20(55).bmp)| Demon peg-top| fast enemy who has very resistance and shots one small bullet | 2.500 | hit | coin |
+| ![](https://github.com/CarlosUPC/P1-Game/blob/master/Enemies/Feudal%20Town/ezgif.com-resize%20(91).bmp)  | Samurai hornmen| Medium shot, high health | 16.500 | hit | bomb |
+| ![](https://github.com/CarlosUPC/P1-Game/blob/master/Enemies/Feudal%20Town/ezgif.com-resize%20(29).bmp)  |Samurai cannonmen | Slow, high health, 2 bullet burst shot | 8.000 | hit | bomb |
+| ![](https://raw.githubusercontent.com/CarlosUPC/P1-Game/master/Enemies/Castle/ezgif.com-resize%20(30).bmp) |Lantern | fast and weak enemy that shots slow bullets sometimes | 200 | hit | none |
+| ![](https://raw.githubusercontent.com/CarlosUPC/P1-Game/master/Enemies/Castle/ezgif.com-resize%20(31).bmp)| hand bot | High health, charge at hte player and shots a burst of 4 bullets quickly in each nail | 10.000 | hit and melee | coins |
+| ![](https://raw.githubusercontent.com/CarlosUPC/P1-Game/master/Enemies/Castle/ezgif.com-resize%20(32).bmp)| BOSS: GUARDIAN SCULPTURE | Hight health, if he link its hands he throw a lot of bullets in spiral shape | 25.000 | hit | power-ups/bomb |
+| ![](https://github.com/CarlosUPC/P1-Game/blob/master/Enemies/Castle/ezgif.com-resize%20(33).bmp) | BOSS: GUARDIAN SCULPTURE phase 2| Hight health, he shots waving of spherical bullets over her mouth and waist | 20.000 | hit | power-ups/bomb |
 
 
 [Return to enemies](https://github.com/AlexandruC5/Project-1/wiki/Design#enemies)
