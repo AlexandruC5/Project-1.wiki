@@ -686,7 +686,7 @@ This ending is different because when Ash comes to rescue Marion he falls in lov
 
 |   Image | Name | Description | Score | Type | Item |
 | --- | ---| --- | ---- | ---- | ----- |
-| ![](https://raw.githubusercontent.com/CarlosUPC/P1-Game/master/Enemies/Air/ezgif.com-resize%20(74).bmp) | Samurai archer| --- | ---- | ---- | ----- |
+| ![](https://raw.githubusercontent.com/CarlosUPC/P1-Game/master/Enemies/Air/ezgif.com-resize%20(74).bmp) | Samurai archer| Medium bullet shot | 1.000 | hit | none |
 | ![](https://raw.githubusercontent.com/CarlosUPC/P1-Game/master/Enemies/Temple/ezgif.com-resize%20(57).bmp) | Green ship | weak enemy that shots small bullets | 100 | hit | none |
 | ![](https://raw.githubusercontent.com/CarlosUPC/P1-Game/master/Enemies/Water/ezgif.com-resize%20(49).bmp) |Red ship | weak enemy that shots small bullets | 400 | hit | power-up |
 | ![](https://raw.githubusercontent.com/CarlosUPC/P1-Game/master/Enemies/1stR_Mecha/ezgif.com-resize%20(34).bmp) | Green katana |  weak green samurai that shots small bullets and dies with two hits | 2.000 | hit | none |
