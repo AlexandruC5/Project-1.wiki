@@ -102,7 +102,7 @@ Tengai art mood sets in mainly of science fiction or science fantasy genre that 
 
 # Sprites
 
-We've used the emulator Mame and fraps to record the game and VirtualDub to split the game in frames so we could paste them in Photoshop or Paint.net to cut the necessary sprites.
+We've used the emulator mame and Yabause to obtain the sprites that paste them in Photoshop or Paint.net to cut the necessary pixels.
 
 You can find all the sprites and backgrounds of the game [here](https://github.com/AlexandruC5/Project-1/tree/assets/Art/Sprites).
 
@@ -120,7 +120,7 @@ Finally, in the second loop of the game there is a change in some enemy to a blu
  
 ### Forest
 
-At this stage, it's using a archived tonal contrast with tree's brown color and grass' green color combinated with a degraded green tones fo the background that it gives profundity to game. The stage has a tipical feudal thematic from Japan with the view of traditional japan elements like its temples at the beginning of level. Then, you enter to the forest area where you end up facing the boss of stage who gets a lot of priority with his warm orange color tone that stand out above degraded background. As we mentioned before, this level also have different background color hue.
+At this stage, it's using a archived tonal contrast with tree's brown color and grass' green color combinated with a degraded green tones of the background that it gives profundity to game. The stage has a tipical feudal thematic from Japan with the view of traditional japan elements like its temples at the beginning of level. Then, you enter to the forest area where you end up facing the boss of stage who gets a lot of priority with his warm orange color tone that stand out above degraded background. As we mentioned before, this level also have different background color hue.
 
 
 
@@ -133,7 +133,7 @@ You can check the map of this level.
 
 ### Temple
 
-The Temple's stage is symbolized culturally in a traditional architecture building from feudal Japan that uses at beginning of level a simple palette of grey and brown color's hue to represent it. The enemy colors inside temple have not got contrast with the temple's background because they are colored with a blend of red and orange colors to represent infernal enemies that curiosity fits with its steampunk machine theme. Then, when you enter to the hell area untill battle boss, a variety of red and orange color shades is used that cause a visual enrichment that makes you situate in hell itself.
+The Temple's stage is symbolized culturally in a traditional architecture building from feudal Japan that uses at beginning of level a simple palette of gray and brown color's hue to represent it. The enemy colors inside temple have not got contrast with the temple's background because they are colored with a blend of red and orange colors to represent infernal enemies that curiosity fits with its steampunk machine theme. Then, when you enter to the hell area untill battle boss, a variety of red and orange color shades is used that cause a visual enrichment that makes you situate in hell itself.
 
 
 
@@ -144,7 +144,7 @@ You can check the map of this level.
 
 ### Water
 
-Water Stage represents the typical level with a sea as mainly aspect to stand out. A sea level, it uses great variety of blues to representing the ocean. Some of them degraded and low-saturated to give a sensation of profundity. Most of enemies use a warm color's hue like orange that archieve good tonal contrast and makes the user pay attention to them. When the player dives to the bottom of the ocean the new appeared enemies color change to different tones of grey standing out every time more the coldness and inhumanity of steampunk machine enemies above envornmental elements related to the ocean. It makes you feel that game difficulty is increasing exponentially according to the depth of the ocean.
+Water Stage represents the typical level with a sea as mainly aspect to stand out. A sea level, it uses great variety of blues to representing the ocean. Some of them degraded and low-saturated to give a sensation of profundity. Most of enemies use a warm color's hue like orange that archieve good tonal contrast and makes the user pay attention to them. When the player dives to the bottom of the ocean the new appeared enemies color change to different tones of gray standing out every time more the coldness and inhumanity of steampunk machine enemies above enviornmental elements related to the ocean. It makes you feel that game difficulty is increasing exponentially according to the depth of the ocean.
 
 
 
@@ -156,7 +156,7 @@ You can check the map of this level.
 
 ### Air
 
-At the beginning of this level, the mainly colors are grey representing the clouds and green representing the forest with low saturation that it can contrast with a saturated enemies colors. Later, when the player ascends until cross the clouds, the background colors start to increase in saturation that it gives a scenario with a tonal contrast because most of enemy colors are loud and warm.
+At the beginning of this level, the mainly colors are gray representing the clouds and green representing the forest with low saturation that it can contrast with a saturated enemies colors. Later, when the player ascends until cross the clouds, the background colors start to increase in saturation that it gives a scenario with a tonal contrast because most of enemy colors are loud and warm.
 
 
 
@@ -191,7 +191,7 @@ If the player chooses first route, he will enter to this final levels.
 
 ### Mecha's Stage
 
-In this level, the player starts on the outskirts of the castle and after defeat some first enemies, he ends up entering inside a engineering zone full of steampunk machines and where we can observe so many nuts machines working. It's an industrial workplace using a variety of shades of grey and brown to represent it. The use of colors in this level is a bit different than another ones by using a chromatic palette of browns and especially grey to make more real the place. Also in the final of this level there is a zone with stone walls that uses this time a basic palette of greys to represent it.
+In this level, the player starts on the outskirts of the castle and after defeat some first enemies, he ends up entering inside a engineering zone full of steampunk machines and where we can observe so many nuts machines working. It's an industrial workplace using a variety of shades of gray and brown to represent it. The use of colors in this level is a bit different than another ones by using a chromatic palette of browns and especially gray to make more real the place. Also in the final of this level there is a zone with stone walls that uses this time a basic palette of grays to represent it.
 
 You can check the map of this level.
 
@@ -212,7 +212,7 @@ If the player chooses second route, he will enter to this final levels.
 
 ### Dungeon's Stage
 
-This level has two main parts. The first and  most important part, player enters in a musky dungeon that uses a basic palette of brown tones representing its buildings. It’s all a bit saturated and no color stands out. In second part, the player ends up facing against a difficult boss in a curios passage formed by stone structures using a basic color palette of gray and brown tones to represent it and a red area where this red is quite predominant above other colors as a loud and saturated tone.
+This level has two main parts. The first and most important part, player enters in a musky dungeon that uses a basic palette of brown tones representing its buildings. It’s all a bit saturated and no color stands out. In second part, the player ends up facing against a difficult boss in a curios passage formed by stone structures using a basic color palette of gray and brown tones to represent it and a red area where this red is quite predominant above other colors as a loud and saturated tone.
 
 
 You can check the map of this level.
