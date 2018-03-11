@@ -12,7 +12,7 @@
 
    * [Selection character](https://github.com/AlexandruC5/Project-1/wiki/Audio#selection-character)
    * [Bomb attack](https://github.com/AlexandruC5/Project-1/wiki/Audio#bomb-attack)
-   * [Power Up](https://github.com/AlexandruC5/Project-1/wiki/Audiot#power-up)
+   * [Power Up](https://github.com/AlexandruC5/Project-1/wiki/Audio#power-up)
    * [Getting hit](https://github.com/AlexandruC5/Project-1/wiki/Audio#getting-hit)
    * [Charged attack](https://github.com/AlexandruC5/Project-1/wiki/Audio#charged-attack)
    * [Power Down](https://github.com/AlexandruC5/Project-1/wiki/Audio#power-down)
@@ -25,7 +25,7 @@
    * [Collect Item](https://github.com/AlexandruC5/Project-1/wiki/Audio#collect-items-wav---ogg)
    * [Player shots](https://github.com/AlexandruC5/Project-1/wiki/Audio#player-shots-wav---ogg)
    * [Player shooting effects](https://github.com/AlexandruC5/Project-1/wiki/Audio#player-shooting-effects-wav---ogg)
-   * [Enemy shots](https://github.com/AlexandruC5/Project-1/wiki/Audiot#enemy-shots-wav---ogg)
+   * [Enemy shots](https://github.com/AlexandruC5/Project-1/wiki/Audio#enemy-shots-wav---ogg)
    * [Enemy movement sounds](https://github.com/AlexandruC5/Project-1/wiki/Audio#enemy-movement-sounds-wav---ogg)
    * [Impacts](https://github.com/AlexandruC5/Project-1/wiki/Audio#impacts-wav---ogg)
    * [Collider](https://github.com/AlexandruC5/Project-1/wiki/Audio#collider--power-down-sound-wav---ogg)
