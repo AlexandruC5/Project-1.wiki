@@ -126,6 +126,7 @@ When one fire ball hits the character dies screaming:
 * tengai_044 [Ayin] [WAV]()
 
 **Charged Attack**
+
 In this case, these audios are quite hidden because they only appear when charging the simple attack (maintaining "ctrl" button pressed).
 
 * tengai_045 [Koyori/Miko] [WAV]()
@@ -165,6 +166,7 @@ In this case, these audios are quite hidden because they only appear when chargi
 * tengai_070 [Katana] [WAV]()
 * tengai_071 [Sho] [WAV]()
 * tengai_071 [Sho] [WAV]()
+* tengai_072 [Junis] [WAV]()
 
 
 
