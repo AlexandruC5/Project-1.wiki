@@ -43,14 +43,14 @@ According with our search, The option "Game Level" in first image allows the use
 
 ## In Game
 
-The UI elements that form the HUD of Tengai during the gameplay are the followings: At the top left corner we can see the number of the player (always is located the first player in this corner) with the score and his lifes respectively in his right side. In case that there are two players, the second player is located on the opposite side. Bombs icons are always located bellow the number of player in the case of one player and the case of two players. This icon represents the powerful attack of the character which the user can use it if appears in this zone. At the right bottom we can observe the coins that player has inserted. The start button will be appear on right top corner but in the cooperative mode the sart button doesn't appear because the zone is busy by second player UI icons like his score, lifes, etc.
+The UI elements that form the HUD of Tengai during the gameplay are the followings: At the top left corner we can see the number of the player (always is located the first player in this corner) with the score and his lifes respectively in his right side. In case that there are two players, the second player is located on the opposite side. Bombs icons are always located bellow the number of player in the case of one player and the case of two players. This icon represents the powerful attack of the character which the user can use it if appears in this zone. At the right bottom we can observe the coins that player has inserted. The start button will be appear on right top corner but in the cooperative mode the start button doesn't appear because the zone is busy by second player UI icons like his score, lifes, etc.
 
 
 ![](https://github.com/CarlosUPC/P1-Game/blob/master/docs/UI/ezgif.com-resize%20(21).bmp)
 
 ## Monologue & Team Dialogues
 
-After completing each stage a dialogue box with the character user is playing appears. In this dialogue box the character talks to himself doing in this way a monologue. The cooperative mode has this dialogue box too but in this case, appears the two characters users are playings keeping a conversation which sometimes is a bit humorous.
+After completing each stage a dialogue box with the character user is playing appears. In this dialogue box the character talks to himself doing in this way a monologue. The cooperative mode has this dialogue box too but in this case, appears the two characters users who are keeping a conversation which sometimes is a bit humorous.
 
 ![](https://github.com/CarlosUPC/P1-Game/blob/master/docs/UI/mon%20miko.jpg) ![](https://github.com/CarlosUPC/P1-Game/blob/master/docs/UI/mon2.jpg)
 
