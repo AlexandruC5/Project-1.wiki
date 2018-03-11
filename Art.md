@@ -104,7 +104,7 @@ Tengai art mood sets in mainly of science fiction or science fantasy genre that 
 
 We've used the emulator Mame and fraps to record the game and VirtualDub to split the game in frames so we could paste them in Photoshop or Paint.net to cut the necessary sprites.
 
-You can find all the sprites and backgrounds of the game here.
+You can find all the sprites and backgrounds of the game [here](https://github.com/AlexandruC5/Project-1/tree/assets/Art/Sprites).
 
 # Level Art
 
