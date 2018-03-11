@@ -804,7 +804,8 @@ Sho rapidly throws blades that goes forward and he is supported by his familiar 
 >*Sho's bomb attack*
 
 ## Junis
-Junis is similar to Sho, but she throws kunai and shuriken in a three-way spread. Unfortunately, the spread gives her some really big blind spots and it’s nearly impossible to focus your attack power on a single target long enough to kill it. Her charge attack calls upon Socrates, who breathes flames directly forward. Her bomb attack is a cinematic cherry blossom storm that showcases her preening for the audience.
+
+Junis throws kunais and shurikens in a different three-way. Her charge attack calls her familiar lemur called Socrates, who breathes flames directly forward. Her bomb attack is a cinematic cherry blossom storm. 
 
 ![](https://media.giphy.com/media/27IZf70EK8Ho3Su67Q/giphy.gif)
 >*Junis' standard attack*
@@ -813,7 +814,7 @@ Junis is similar to Sho, but she throws kunai and shuriken in a three-way spread
 >*Junis' bomb attack*
 
 ## Ayin
-Although his main weapons are his arrows, his familiar is a floating sword that shoots energy waves. His special attack shoots out an enlarged projection across the screen.
+The weapons he uses is a bow and infinite arrows. Although his main weapons are his arrows, his familiar is a floating sword that fires energy waves. His special attack shoots out an extended projection across the screen.
 
 ![](https://media.giphy.com/media/enrKfa87nYPBs5zzfX/giphy.gif)
 >*Ayin's standard attack*
