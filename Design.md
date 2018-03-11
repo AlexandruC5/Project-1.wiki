@@ -177,7 +177,7 @@ With Katana following the main route, after defeating the boss, she will proclai
 
 ![](http://www.vgmuseum.com/end/arcade/c/tengkatana-toproute1.png)
 ![](http://www.vgmuseum.com/end/arcade/c/tengkatana-toproute2.png)
-![](http://www.vgmuseum.com/end/arcade/c/tengkatana-toproute4.png)
+![](http://www.vgmuseum.com/end/arcade/c/tengkatana-toproute3.png)
 ![](http://www.vgmuseum.com/end/arcade/c/tengkatana-toproute4.png)
 ![](http://www.vgmuseum.com/end/arcade/c/tengkatana-toproute5.png)
 ![](http://www.vgmuseum.com/end/arcade/c/tengkatana-toproute6.png)
