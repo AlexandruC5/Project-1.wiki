@@ -719,9 +719,9 @@ This ending is different because when Ash comes to rescue Marion he falls in lov
 
 |   Image | Name | Description | Score | Type | Item |
 | --- | ---| --- | ---- | ---- | ----- |
-| ![](https://raw.githubusercontent.com/CarlosUPC/P1-Game/master/Enemies/Feudal%20Town/ezgif.com-resize%20(23).bmp) | Knife sharpener| --- | ---- | ---- | ----- |
-| ![](https://raw.githubusercontent.com/CarlosUPC/P1-Game/master/Enemies/Feudal%20Town/ezgif.com-resize%20(24).bmp) | Red Space| --- | ---- | ---- | ----- |
-|![](https://raw.githubusercontent.com/CarlosUPC/P1-Game/master/Enemies/Feudal%20Town/ezgif.com-resize%20(22).bmp) | Straw hat| --- | ---- | ---- | ----- |
+| ![](https://raw.githubusercontent.com/CarlosUPC/P1-Game/master/Enemies/Feudal%20Town/ezgif.com-resize%20(23).bmp) | Knife sharpener| shuriken shot in all directions, shuriken shot waves |  | hit | power-up |
+| ![](https://raw.githubusercontent.com/CarlosUPC/P1-Game/master/Enemies/Feudal%20Town/ezgif.com-resize%20(24).bmp) | Red Space| High health, spawn red drones, small bullet wave |  | hit | power-up |
+|![](https://raw.githubusercontent.com/CarlosUPC/P1-Game/master/Enemies/Feudal%20Town/ezgif.com-resize%20(22).bmp) | Straw hat|  throws hat, high health, shuriken burst, shuriken wave | 2.000 | hit | power-up |
 
 [Return to enemies](https://github.com/AlexandruC5/Project-1/wiki/Design#enemies)
 
