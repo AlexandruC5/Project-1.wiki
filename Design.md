@@ -704,15 +704,16 @@ This ending is different because when Ash comes to rescue Marion he falls in lov
 
 |   Image | Name | Description | Score | Type | Item |
 | --- | ---| --- | ---- | ---- | ----- |
-| ![](https://github.com/CarlosUPC/P1-Game/blob/master/Enemies/Feudal%20Town/ezgif.com-resize%20(91).bmp) | Samurai hornmen| --- | ---- | ---- | ----- |
-| ![](https://raw.githubusercontent.com/CarlosUPC/P1-Game/master/Enemies/Temple/ezgif.com-resize%20(57).bmp) | Green ship | --- | ---- | ---- | ----- |
-| ![](https://raw.githubusercontent.com/CarlosUPC/P1-Game/master/Enemies/Water/ezgif.com-resize%20(49).bmp) | Red ship | --- | ---- | ---- | ----- |
-| ![](https://raw.githubusercontent.com/CarlosUPC/P1-Game/master/Enemies/Air/ezgif.com-resize%20(74).bmp) |Samurai archer| --- | ---- | ---- | ----- |
-| ![](https://raw.githubusercontent.com/CarlosUPC/P1-Game/master/Enemies/Air/ezgif.com-resize%20(72).bmp) | double dagger drone| --- | ---- | ---- | ----- |
-| ![](https://raw.githubusercontent.com/CarlosUPC/P1-Game/master/Enemies/1stR_Final/ezgif.com-resize%20(45).bmp) | Orange ship | --- | ---- | ---- | ----- |
-| ![](https://raw.githubusercontent.com/CarlosUPC/P1-Game/master/Enemies/1stR_Final/ezgif.com-resize%20(39).bmp) | Skull priest| --- | ---- | ---- | ----- |
-| ![](https://raw.githubusercontent.com/CarlosUPC/P1-Game/master/Enemies/2ndR_Santuary/ezgif.com-resize%20(80).bmp) | FINAL BOSS: ALIEN PARASITE| --- | ---- | ---- | ----- |
-| ![](https://raw.githubusercontent.com/CarlosUPC/P1-Game/master/Enemies/2ndR_Santuary/ezgif.com-resize%20(81).bmp) | FINAL BOSS: ALIEN PARASITE and phase (dinosaur) | --- | ---- | ---- | ----- |
+| ![](https://github.com/CarlosUPC/P1-Game/blob/master/Enemies/Feudal%20Town/ezgif.com-resize%20(91).bmp) | Samurai hornmen| Medium shot, high health | 8.000 | hit | bomb |
+| ![](https://raw.githubusercontent.com/CarlosUPC/P1-Game/master/Enemies/Temple/ezgif.com-resize%20(57).bmp) | Green ship | weak enemy that shots small bullets | 100 | hit | none |
+| ![](https://raw.githubusercontent.com/CarlosUPC/P1-Game/master/Enemies/Water/ezgif.com-resize%20(49).bmp) | Red ship | weak enemy that shots small bullets | 400 | hit | power-up |
+| ![](https://raw.githubusercontent.com/CarlosUPC/P1-Game/master/Enemies/Air/ezgif.com-resize%20(74).bmp) |Samurai archer| Medium bullet shot | 1.000 | hit | bomb |
+| ![](https://raw.githubusercontent.com/CarlosUPC/P1-Game/master/Enemies/Air/ezgif.com-resize%20(72).bmp) | double dagger drone| Low health, single small shot | 200 | hit | none |
+| ![](https://raw.githubusercontent.com/CarlosUPC/P1-Game/master/Enemies/1stR_Final/ezgif.com-resize%20(45).bmp) | Orange ship | weak enemy that moves forward at the player and shots small bullets | 1.000 | hit | none |
+| ![](https://raw.githubusercontent.com/CarlosUPC/P1-Game/master/Enemies/1stR_Final/ezgif.com-resize%20(39).bmp) | Skull priest| a priest above electrical structure that throws small bullets through
+the activation of electric bottom area | 3.000 | hit | ----- |
+| ![](https://raw.githubusercontent.com/CarlosUPC/P1-Game/master/Enemies/2ndR_Santuary/ezgif.com-resize%20(80).bmp) | FINAL BOSS: ALIEN PARASITE| --- | 10.000 | hit | power-up/bomb |
+| ![](https://raw.githubusercontent.com/CarlosUPC/P1-Game/master/Enemies/2ndR_Santuary/ezgif.com-resize%20(81).bmp) | FINAL BOSS: ALIEN PARASITE and phase (dinosaur) | This paraside converts to a monster who splits a lot of bullets burst and has hight health.  | 30.000 | hit | power-up/bomb |
 
 [Return to enemies](https://github.com/AlexandruC5/Project-1/wiki/Design#enemies)
 
