@@ -185,7 +185,7 @@ We couldn't recognize the event when this sounds played but we know the author o
 * tengai_076: Coin insertion
 * tengai_077: Change character on the Character Selection screen
 
-## Collect Items [WAV]() - [OGG]()
+## Collect Items [WAV](https://github.com/AlexandruC5/Project-1/tree/assets/Audio/WAV/Effects/Item%20collect) - [OGG]()
 
 * tengai_078: When a character catches a Coin
 * tengai_079: When a character catches a Coin 2
