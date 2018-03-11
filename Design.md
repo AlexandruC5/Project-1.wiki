@@ -765,6 +765,7 @@ If the player touches an enemy ship, he will drop one power-up shot item and wil
 ## Miko
 
  She still throws ofuda at her enemies, but this time she has with her a strangespirit creature to shot homing bubbles at her enemies. When her shot is charged, the spirit will release a small projectile slowly with where it depends on the potency. Her bomb attack creates a huge sphere of electricity with symbols appears inside it.
+
 ![](https://media.giphy.com/media/e6aJBaaimTnMo1ZOrf/giphy.gif)
 >*Miko's standard attack*
 
